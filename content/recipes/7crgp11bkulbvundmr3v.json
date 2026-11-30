@@ -1,0 +1,42 @@
+{
+  "category": "Hauptgerichte",
+  "createdAt": 1795785036001,
+  "ingredients": [
+    "400 g Hähnchenbrust",
+    "250 g Champignons",
+    "200 g Babyspinat",
+    "250 g Kirschtomaten",
+    "150 g Feta",
+    "3 EL Olivenöl",
+    "1 Knoblauchzehe, Salz, Pfeffer"
+  ],
+  "notes": "Das Öl ist bewusst eingeplant, damit die Fettziele erreicht werden.",
+  "nutrition": {
+    "carbs": 6,
+    "fat": 35,
+    "fiber": 6,
+    "kcal": 620,
+    "protein": 66
+  },
+  "servings": 2,
+  "shelfLifeDays": 2,
+  "source": "Eigenes Rezept",
+  "sourceUrl": null,
+  "steps": [
+    "Hähnchen in Streifen schneiden, Champignons in Scheiben schneiden, Kirschtomaten halbieren, Knoblauch hacken.",
+    "2 EL Öl erhitzen und das Hähnchen 5–6 Minuten goldbraun braten, salzen, pfeffern und herausnehmen.",
+    "Restliches Öl zugeben und die Champignons 4 Minuten scharf anbraten.",
+    "Knoblauch und Kirschtomaten 2 Minuten mitbraten, dann den Spinat unterheben, bis er zusammenfällt.",
+    "Hähnchen zurück in die Pfanne geben, Feta darüberbröseln und servieren."
+  ],
+  "tags": [
+    "herzhaft",
+    "low carb",
+    "proteinreich",
+    "viel Gemüse",
+    "schnell"
+  ],
+  "time": "20 Min.",
+  "title": "Hähnchen-Pfanne mit Spinat, Champignons und Feta",
+  "updatedAt": 1795785036001
+}

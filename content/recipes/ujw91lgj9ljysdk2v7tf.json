@@ -1,0 +1,41 @@
+{
+  "category": "Hauptgerichte",
+  "createdAt": 1795785039211,
+  "ingredients": [
+    "400 g mageres Rinderhack",
+    "1 kleiner Spitzkohl (ca. 500 g)",
+    "1 rote Paprika",
+    "200 g stückige Tomaten",
+    "100 g Feta",
+    "2 EL Olivenöl",
+    "1 TL Kümmel, Paprikapulver, Salz, Pfeffer"
+  ],
+  "notes": "Spitzkohl gart schnell und bleibt leicht süßlich. Isa ca. 40 %, Giuli ca. 60 %.",
+  "nutrition": {
+    "carbs": 17,
+    "fat": 31,
+    "fiber": 9,
+    "kcal": 575,
+    "protein": 56
+  },
+  "servings": 2,
+  "shelfLifeDays": 2,
+  "source": "Eigenes Rezept",
+  "sourceUrl": null,
+  "steps": [
+    "Spitzkohl vierteln, den Strunk entfernen und den Kohl in feine Streifen schneiden. Paprika würfeln.",
+    "1 EL Öl erhitzen und das Hack krümelig braun braten, dann mit Paprikapulver würzen und herausnehmen.",
+    "Restliches Öl erhitzen und Spitzkohl mit Kümmel 5 Minuten anbraten.",
+    "Paprika, Tomaten und Hack zugeben und 6–8 Minuten schmoren, bis der Kohl bissfest ist.",
+    "Mit Salz und Pfeffer abschmecken und den Feta darüberbröseln."
+  ],
+  "tags": [
+    "herzhaft",
+    "low carb",
+    "proteinreich",
+    "viel Gemüse"
+  ],
+  "time": "25 Min.",
+  "title": "Rinderhack-Spitzkohl-Pfanne mit Paprika und Feta",
+  "updatedAt": 1795785039211
+}

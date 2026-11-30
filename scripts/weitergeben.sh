@@ -9,6 +9,7 @@ rm -rf "$out" "dist/$name.zip"
 mkdir -p "$out"
 cp app/lebenskompass.html "$out/"
 cp WEITERGEBEN.md "$out/LIESMICH.md"
+cp WEITERGEBEN.md "$out/LIESMICH.txt"
 python3 - "$out/lebenskompass-rezepte.json" <<'PY'
 import json, glob, os, sys
 recipes = []

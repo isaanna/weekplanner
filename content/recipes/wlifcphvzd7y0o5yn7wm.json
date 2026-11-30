@@ -1,0 +1,41 @@
+{
+  "category": "Hauptgerichte",
+  "createdAt": 1795785032691,
+  "ingredients": [
+    "400 g mageres Rinderhack",
+    "1 Aubergine (ca. 300 g)",
+    "1 rote Paprika",
+    "200 g stückige Tomaten",
+    "125 g Mozzarella (1 Kugel)",
+    "2 EL Olivenöl",
+    "1 Knoblauchzehe, Oregano, Salz, Pfeffer"
+  ],
+  "notes": "Isa nimmt ca. 40 %, Giuli ca. 60 %.",
+  "nutrition": {
+    "carbs": 13,
+    "fat": 32,
+    "fiber": 7,
+    "kcal": 570,
+    "protein": 56
+  },
+  "servings": 2,
+  "shelfLifeDays": 2,
+  "source": "Eigenes Rezept",
+  "sourceUrl": null,
+  "steps": [
+    "Aubergine und Paprika in kleine Würfel schneiden, Knoblauch hacken.",
+    "1 EL Öl erhitzen und die Auberginenwürfel 5 Minuten kräftig anbraten, dann herausnehmen.",
+    "Restliches Öl in die Pfanne geben und das Hack krümelig braun braten.",
+    "Aubergine, Paprika, Knoblauch, Tomaten und Oregano zugeben und 8 Minuten köcheln lassen. Mit Salz und Pfeffer würzen.",
+    "Mozzarella zerzupfen, darauf verteilen und mit Deckel 2–3 Minuten schmelzen lassen."
+  ],
+  "tags": [
+    "herzhaft",
+    "low carb",
+    "proteinreich",
+    "viel Gemüse"
+  ],
+  "time": "25 Min.",
+  "title": "Auberginen-Hack-Pfanne mit Paprika und Mozzarella",
+  "updatedAt": 1795785032691
+}

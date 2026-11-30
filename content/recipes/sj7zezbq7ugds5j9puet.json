@@ -1,0 +1,41 @@
+{
+  "category": "Hauptgerichte",
+  "createdAt": 1795785042501,
+  "ingredients": [
+    "450 g Lachsfilet (3 Stücke à 150 g)",
+    "400 g grüne Bohnen (TK oder frisch)",
+    "1 rote Paprika",
+    "2 EL Olivenöl",
+    "1 Knoblauchzehe",
+    "Paprikapulver, Salz, Pfeffer"
+  ],
+  "notes": "Isa bekommt etwas mehr als ein Filet, Giuli knapp zwei. Ein Spritzer Zitronensaft passt gut dazu.",
+  "nutrition": {
+    "carbs": 13,
+    "fat": 39,
+    "fiber": 8,
+    "kcal": 625,
+    "protein": 50
+  },
+  "servings": 2,
+  "shelfLifeDays": 1,
+  "source": "Eigenes Rezept",
+  "sourceUrl": null,
+  "steps": [
+    "Ofen auf 200 °C vorheizen. Bohnen 4 Minuten in Salzwasser vorgaren und abgießen.",
+    "Paprika in Streifen schneiden, Knoblauch hacken. Bohnen, Paprika und Knoblauch mit 1 EL Öl, Salz und Pfeffer auf einem Blech mischen.",
+    "10 Minuten im Ofen rösten.",
+    "Lachs mit Salz, Pfeffer und Paprikapulver würzen, mit dem restlichen Öl beträufeln und auf das Gemüse legen.",
+    "Weitere 12–15 Minuten garen, bis der Lachs innen gerade durch ist."
+  ],
+  "tags": [
+    "herzhaft",
+    "low carb",
+    "proteinreich",
+    "gesund",
+    "viel Gemüse"
+  ],
+  "time": "30 Min.",
+  "title": "Ofen-Lachs mit grünen Bohnen und Paprika",
+  "updatedAt": 1795785042501
+}
