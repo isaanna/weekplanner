@@ -105,6 +105,11 @@ personal/   Persönlich, nie weitergeben: Regeln/Allergien (settings/brain.json)
 - Handy: Reiter in drei Spalten, Kapitel-Kacheln zweispaltig, alles ohne seitliches Scrollen
 - Startseite: „Hoi, Name“ (Konto ↔ Profil über „Wer bist du?“), Tracking von heute für beide, Zyklusphase von Isa mit Stimmungssatz
 
+## Freigaben (capabilities)
+
+- Die App braucht beim Veröffentlichen genau: `{"db": {}, "sample": {"images": true}, "downloads": true, "user": {}}`
+- Fehlt eine Freigabe, zeigt „Profil & Regeln“ → „Funktionen dieser App“ ✗ und den Satz zum Reparieren; Foto-Knöpfe bleiben sichtbar, aber deaktiviert mit Erklärung
+
 ## Arbeitsweise
 
 - App-URL: https://claude.ai/artifact/NEMo2yd7AXeyKKwiYcJ9Hb

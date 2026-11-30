@@ -345,6 +345,8 @@ ol.steps li { gap: 12px; }
 .phnut { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
 .phnut label { display: grid; gap: 3px; font-family: var(--ui); font-size: 0.75rem; color: var(--muted); }
 .photobox input:not([type=file]) { border: 1.5px solid var(--herb); background: var(--page); border-radius: 6px; padding: 7px 9px; font-family: var(--ui); font-size: 0.95rem; color: var(--ink); width: 100%; min-width: 0; }
+.feat { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-family: var(--ui); font-size: 0.92rem; }
+.capsline { margin: 0; padding: 10px 12px; background: var(--page); border: 1px solid var(--line); border-radius: 8px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.82rem; overflow-wrap: anywhere; user-select: all; }
 .entryact { display: inline-flex; align-items: center; gap: 2px; flex: none; }
 .copyto { border: 1px solid var(--line); background: var(--page); border-radius: 999px; padding: 2px 8px; font-family: var(--ui); font-size: 0.72rem; font-weight: 600; color: var(--accent); white-space: nowrap; }
 .copyto:hover { border-color: var(--accent); }
@@ -1657,7 +1659,13 @@ Regeln:
     return await new Promise(res => c.toBlob(res, "image/jpeg", 0.82));
   }
   function photoBox(pid, date, slot) {
-    if (!sample || !imagesOk) return null;
+    if (!sample || !imagesOk) return h("section", { class: "photobox" },
+      h("div", { class: "row-inline" },
+        h("button", { type: "button", class: "btn", disabled: true }, "Essen fotografieren"),
+        h("button", { type: "button", class: "btn", disabled: true }, "Foto hochladen")),
+      h("p", { class: "hint", style: "margin:0" }, !sample
+        ? "Der Fotoassistent braucht die Freigabe „Claude-Anfragen“. Sie fehlt in dieser App. Siehe „Profil & Regeln“ → „Funktionen dieser App“."
+        : "Der Fotoassistent braucht die Freigabe „Claude-Anfragen mit Bildern“. Sie fehlt in dieser App. Siehe „Profil & Regeln“ → „Funktionen dieser App“."));
     const ph = S.photo || {};
     const box = h("section", { class: "photobox" });
     const pickFile = (e) => { const f = e.target.files[0]; e.target.value = ""; if (f) analyzePhoto(f); };
@@ -1771,8 +1779,33 @@ Gramm für Eiweiß, Kohlenhydrate, Fett, Ballaststoffe; ganze Zahlen. Wenn auf d
       } }, "Regeln speichern")), msg));
     box.append(bringSection());
     box.append(transferSection());
+    box.append(featureSection());
   }
 
+  // ---------- Funktionen dieser App (welche Freigaben beim Veröffentlichen gesetzt wurden) ----------
+  const CAPS_JSON = '{"db": {}, "sample": {"images": true}, "downloads": true, "user": {}}';
+  function featureSection() {
+    const rows = [
+      ["Datenbank (Rezepte, Tracking, Profile speichern)", !!db],
+      ["Claude-Anfragen (Rezepte ordnen, Wochen planen)", !!sample],
+      ["Claude-Anfragen mit Bildern (Fotoassistent, Rezept-Fotos)", !!(sample && imagesOk)],
+      ["Datei-Download (Rezepte exportieren)", !!downloads],
+      ["Benutzer („Hoi, Name“)", !!userId],
+    ];
+    const missing = rows.filter(r => !r[1]);
+    const msg = h("span", { class: "hint", role: "status" });
+    return h("section", { class: "form", style: "margin-top:30px" },
+      h("h3", { class: "sec", style: "margin:0" }, "Funktionen dieser App"),
+      h("ul", { class: "feat" }, rows.map(([l, ok]) => h("li", null, h("b", { class: ok ? "st-ok" : "st-over" }, ok ? "✓" : "✗"), " ", l))),
+      missing.length ? h("div", { class: "panel" },
+        h("p", { class: "hint", style: "margin:0" }, "Einige Funktionen fehlen, weil die App ohne alle Freigaben veröffentlicht wurde. So reparierst du es, ohne Daten zu verlieren: Öffne den Chat mit Claude, in dem die App veröffentlicht wurde, und schreib diesen Satz:"),
+        h("p", { class: "capsline" }, `Bitte veröffentliche dieses Artifact erneut unter derselben Adresse, unverändert, mit capabilities ${CAPS_JSON}.`),
+        h("div", { class: "row-inline" }, h("button", { class: "btn small", type: "button", onclick: async () => {
+          const t = `Bitte veröffentliche dieses Artifact erneut unter derselben Adresse, unverändert, mit capabilities ${CAPS_JSON}.`;
+          try { await navigator.clipboard.writeText(t); msg.textContent = "Kopiert."; } catch { msg.textContent = "Bitte den Satz oben markieren und kopieren."; }
+        } }, "Satz kopieren"), msg))
+        : h("p", { class: "hint", style: "margin:0" }, "Alle Funktionen sind freigeschaltet."));
+  }
   function bringSection() {
     const st = { url: str(S.integrations?.bringHelper) };
     const msg = h("p", { class: "status", role: "status" });
@@ -2184,7 +2217,7 @@ Gramm für Eiweiß, Kohlenhydrate, Fett, Ballaststoffe; ganze Zahlen. Wenn auf d
     try { sample = window.claude ? await window.claude.use("sample") : null; } catch { sample = null; }
     if (sample) { try { const l = await sample.limits(); imagesOk = !!(l && l.images); } catch { imagesOk = false; } }
     try { downloads = window.claude ? await window.claude.use("downloads") : null; } catch { downloads = null; }
-    if (S.view === "settings" && !busyEditing()) renderMain();
+    if ((S.view === "settings" || S.view === "track") && !busyEditing()) renderMain();
     if (!busyEditing() || S.mode === "add" || S.planMode === "new") renderMain();
   })();
 })();

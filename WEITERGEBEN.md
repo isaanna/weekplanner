@@ -18,9 +18,12 @@ Willkommen! Dieses Paket enthält eine eigene, leere Kopie der App „Mein Leben
 2. Die Datei `lebenskompass.html` in den Chat ziehen.
 3. Diesen Text dazuschreiben und abschicken:
 
-   > Bitte veröffentliche diese Datei unverändert als Artifact. Die Seite braucht die Fähigkeiten Datenbank (db), Claude-Anfragen mit Bildern (sample mit images), Datei-Download (downloads) und Benutzer (user).
+   > Bitte veröffentliche diese Datei unverändert als Artifact mit capabilities {"db": {}, "sample": {"images": true}, "downloads": true, "user": {}}.
+
+   Wichtig: genau diese Freigaben, sonst fehlen später Funktionen wie der Fotoassistent.
 
 4. Claude veröffentlicht die App und zeigt dir den Link. Öffne ihn.
+5. Prüfen: **Profil & Regeln** → ganz unten **Funktionen dieser App**. Dort sollte überall ✓ stehen. Steht irgendwo ✗, zeigt die App einen Satz, den du Claude im selben Chat schickst. Claude veröffentlicht die App dann mit allen Freigaben neu, deine Daten bleiben erhalten.
 
 ## 2. Rezepte importieren
 
