@@ -341,6 +341,9 @@ ol.steps li { gap: 12px; }
 .phthumb { width: 84px; height: 84px; object-fit: cover; border-radius: 10px; border: 1px solid var(--line); }
 .phitems { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
 .phitems li { display: flex; justify-content: space-between; gap: 10px; padding: 5px 0; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.phedit { display: grid; gap: 8px; }
+.phitem { display: grid; grid-template-columns: minmax(0, 1fr) 6.5em auto auto; gap: 6px; align-items: center; padding: 4px 0; border-bottom: 1px solid var(--line); }
+.phitem small { font-family: var(--ui); color: var(--muted); white-space: nowrap; font-size: 0.78rem; }
 .phitems small { font-family: var(--ui); color: var(--muted); white-space: nowrap; }
 .phnut { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
 .phnut label { display: grid; gap: 3px; font-family: var(--ui); font-size: 0.75rem; color: var(--muted); }
@@ -386,6 +389,8 @@ ol.steps li { gap: 12px; }
   .pickrow .btn { padding: 6px 12px; font-size: 0.85rem; flex: none; }
   .picklist { max-height: 55vh; }
   .phnut { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .phitem { grid-template-columns: minmax(0, 1fr) auto auto; row-gap: 4px; }
+  .phitem input:first-child { grid-column: 1 / -1; }
   .sumpart { display: block; width: 100%; }
   .sumpart::before { content: ""; margin: 0; }
   .calday { min-height: 52px; padding: 4px 5px; border-radius: 8px; }
@@ -1681,7 +1686,7 @@ Regeln:
         ph.err ? h("p", { class: "status err" }, ph.err) : null].filter(Boolean));
       return box;
     }
-    if (ph.busy) { box.append(h("div", { class: "row-inline" }, ph.preview ? h("img", { class: "phthumb", src: ph.preview, alt: "" }) : null, h("p", { class: "status" }, "Claude schaut sich das Foto an …"))); return box; }
+    if (ph.busy) { box.append(...[h("div", { class: "row-inline" }, ph.preview ? h("img", { class: "phthumb", src: ph.preview, alt: "" }) : null, h("p", { class: "status" }, ph.recalc ? "Claude rechnet mit deiner Korrektur neu …" : "Claude schaut sich das Foto an …"))]); return box; }
     const d = ph.draft;
     const warn = forbiddenHits({ ingredients: arr(d.items).map(i => i.name) });
     box.append(...[
@@ -1691,7 +1696,20 @@ Regeln:
           h("input", { id: "ph-title", value: d.title, oninput: (e) => { d.title = e.target.value; } }),
           d.confidence ? h("small", { class: "hint" }, `Sicherheit der Schätzung: ${d.confidence}`) : null)),
       warn.length ? h("p", { class: "status err" }, `Achtung, laut deinen Regeln verboten: ${warn.join(", ")}.`) : null,
-      arr(d.items).length ? h("ul", { class: "phitems" }, d.items.map(i => h("li", null, h("span", null, i.name), h("small", null, [i.amount, i.kcal ? `${de(i.kcal)} kcal` : ""].filter(Boolean).join(" · "))))) : null,
+      h("div", { class: "phedit" },
+        h("div", { class: "hint", style: "font-weight:600" }, "Erkannt – bei Bedarf korrigieren"),
+        h("div", { class: "phitems" }, arr(d.items).map((i, idx) => h("div", { class: "phitem" },
+          h("input", { id: `ph-iname-${idx}`, "aria-label": "Lebensmittel", value: i.name, oninput: (e) => { i.name = e.target.value; i.changed = true; } }),
+          h("input", { id: `ph-iamt-${idx}`, "aria-label": "Menge", class: "amt", value: i.amount, oninput: (e) => { i.amount = e.target.value; i.changed = true; } }),
+          h("small", null, i.kcal ? `${de(i.kcal)} kcal` : ""),
+          h("button", { type: "button", class: "x", "aria-label": `${i.name} entfernen`, onclick: () => { d.items.splice(idx, 1); d.dirty = true; renderMain(); } }, "×")))),
+        h("button", { type: "button", class: "btn small ghost", style: "justify-self:start", onclick: () => { d.items.push({ name: "", amount: "", kcal: null, changed: true }); renderMain(); setTimeout(() => $(`ph-iname-${d.items.length - 1}`)?.focus(), 30); } }, "+ Bestandteil hinzufügen"),
+        h("label", { class: "hint", for: "ph-corr", style: "display:grid;gap:4px" }, "Korrektur für Claude (optional)",
+          h("input", { id: "ph-corr", placeholder: "z. B. „Das ist Kalbsschulter, nicht Schweinefilet“ oder „nur halbe Portion Kartoffeln“", value: str(d.correction), oninput: (e) => { d.correction = e.target.value; } })),
+        h("div", { class: "row-inline" },
+          h("button", { type: "button", class: "btn primary small", onclick: () => recalcPhoto() }, "Mit Korrektur neu berechnen"),
+          h("span", { class: "hint" }, "Claude passt Bestandteile und Nährwerte an."))),
+      ph.err ? h("p", { class: "status err" }, ph.err) : null,
       d.note ? h("p", { class: "hint" }, d.note) : null,
       h("div", { class: "phnut" }, NUT.map(([k, label, unit]) => h("label", { for: "ph-" + k }, `${label} (${unit})`,
         h("input", { id: "ph-" + k, inputmode: "decimal", value: str(d.nutrition[k] ?? ""), oninput: (e) => { d.nutrition[k] = e.target.value; } })))),
@@ -1707,6 +1725,41 @@ Regeln:
       h("p", { class: "hint" }, "Die Werte sind eine Schätzung aus dem Foto. Prüfe sie kurz, bevor du einträgst. Das Foto selbst wird nicht gespeichert.")].filter(Boolean));
     return box;
   }
+  function draftFrom(out) {
+    const nut = cleanNut(out && out.nutrition) || {};
+    return { title: str(out.title), items: arr(out.items).slice(0, 20).map(i => ({ name: str(i?.name), amount: str(i?.amount), kcal: num(i?.kcal) })),
+      nutrition: Object.fromEntries(NUT.map(([k]) => [k, nut[k] ?? ""])), confidence: ["hoch", "mittel", "niedrig"].includes(out.confidence) ? out.confidence : "", note: str(out.note), correction: "" };
+  }
+  const PHOTO_JSON = `{"title": "kurzer deutscher Name der Mahlzeit", "items": [{"name": string, "amount": "z. B. 150 g oder 1 Stück", "kcal": Zahl}], "nutrition": {"kcal": Zahl, "protein": Zahl, "carbs": Zahl, "fat": Zahl, "fiber": Zahl}, "confidence": "hoch" | "mittel" | "niedrig", "note": "kurz, was unsicher ist"}`;
+  async function recalcPhoto() {
+    const ph = S.photo; if (!ph || !ph.draft) return;
+    const d = ph.draft;
+    const corr = str(d.correction).trim();
+    const items = arr(d.items).filter(i => str(i.name).trim());
+    const changed = items.filter(i => i.changed).length || d.dirty;
+    if (!corr && !changed) { S.photo = { ...ph, err: "Ändere einen Bestandteil oder schreib eine Korrektur, dann rechnet Claude neu." }; renderMain(); return; }
+    S.photo = { ...ph, busy: true, recalc: true, err: "" }; renderMain();
+    try {
+      const out = await ask(`Du bist ein Ernährungsassistent. Du hast eine Mahlzeit ${ph.img ? "auf dem Foto " : ""}bereits geschätzt, die Person hat deine Erkennung korrigiert. Die Angaben der Person sind richtig und haben Vorrang vor dem, was du auf dem Foto zu sehen glaubst.
+
+DEINE BISHERIGE SCHÄTZUNG:
+${JSON.stringify({ title: d.title, items: arr(d.items).map(i => ({ name: i.name, amount: i.amount, kcal: i.kcal })), nutrition: d.nutrition })}
+
+BESTANDTEILE NACH DER KORREKTUR DURCH DIE PERSON (Name und Menge so übernehmen, Nährwerte neu berechnen):
+${JSON.stringify(items.map(i => ({ name: i.name, amount: i.amount })))}
+${corr ? `
+KORREKTUR DER PERSON: ${corr}
+` : ""}${ph.hint ? `HINWEIS VON VORHER: ${ph.hint}
+` : ""}
+Berechne die Nährwerte für die ganze Mahlzeit neu, nach üblichen Nährwerttabellen (BLS/USDA). Passe den Titel an, wenn sich das Gericht dadurch ändert. Fehlende Mengen schätze sinnvoll${ph.img ? " anhand des Fotos" : ""}.
+Antworte ausschließlich mit JSON:
+${PHOTO_JSON}
+Gramm für Eiweiß, Kohlenhydrate, Fett, Ballaststoffe; ganze Zahlen.`, "default", ph.img ? { images: [ph.img] } : null);
+      if (!out || (!str(out.title).trim() && !arr(out.items).length)) throw { code: "empty" };
+      S.photo = { ...ph, busy: false, recalc: false, err: "", draft: { ...draftFrom(out), note: str(out.note) ? str(out.note) : "Mit deiner Korrektur neu berechnet." } };
+    } catch (e) { S.photo = { ...ph, busy: false, recalc: false, err: errText(e, "Die Neuberechnung hat nicht geklappt. Versuch es noch einmal.") }; }
+    renderMain();
+  }
   async function analyzePhoto(file) {
     const hint = str(S.photo?.hint).trim();
     let preview = null; try { preview = URL.createObjectURL(file); } catch {}
@@ -1720,7 +1773,7 @@ ${hint ? `Hinweis der Person: ${hint}\n` : ""}Antworte ausschließlich mit JSON:
 Gramm für Eiweiß, Kohlenhydrate, Fett, Ballaststoffe; ganze Zahlen. Wenn auf dem Foto kein Essen zu erkennen ist: {"title": "", "items": [], "nutrition": {}, "confidence": "niedrig", "note": "Kein Essen erkannt."}`, "default", { images: [img] });
       const nut = cleanNut(out && out.nutrition) || {};
       if (!str(out?.title).trim() && !arr(out?.items).length) { S.photo = { hint, err: str(out?.note) || "Auf dem Foto wurde kein Essen erkannt. Versuch es mit einem anderen Bild." }; }
-      else S.photo = { hint, preview, draft: { title: str(out.title), items: arr(out.items).slice(0, 20).map(i => ({ name: str(i?.name), amount: str(i?.amount), kcal: num(i?.kcal) })), nutrition: Object.fromEntries(NUT.map(([k]) => [k, nut[k] ?? ""])), confidence: ["hoch", "mittel", "niedrig"].includes(out.confidence) ? out.confidence : "", note: str(out.note) } };
+      else S.photo = { hint, preview, img, draft: draftFrom(out) };
     } catch (e) { S.photo = { hint, err: errText(e, "Die Schätzung hat nicht geklappt. Versuch es noch einmal.") }; }
     renderMain();
   }

@@ -279,3 +279,4 @@ Aktueller Inhalt: 83 Rezepte (20 Frühstück, 50 Hauptgerichte, 10 Snacks, 3 eig
 - [x] Fotoassistent: zusätzlich „Foto hochladen“ aus der Mediathek
 - [x] Tracking: Essen von Isa zu Giuli (und umgekehrt) übernehmen, einzeln oder den ganzen Tag
 - [x] Weitergabe: Übersicht „Funktionen dieser App“ mit Reparatur-Satz, Foto-Knöpfe bei fehlender Freigabe sichtbar mit Erklärung, Anleitung mit exakten Freigaben
+- [x] Fotoassistent: Korrektur nach der Erkennung (Bestandteile ändern, Korrektursatz) und Neuberechnung der Nährwerte
