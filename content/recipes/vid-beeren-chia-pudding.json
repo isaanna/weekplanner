@@ -1,0 +1,37 @@
+{
+  "title": "Beeren-Chia-Pudding (leicht)",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "leicht",
+    "vegan",
+    "vegetarisch",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "5 Min. + 3 Std.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "40 g Chiasamen",
+    "400 ml ungesüsster Mandeldrink",
+    "250 g gemischte Beeren (TK)",
+    "1 TL Vanilleextrakt",
+    "Süssungsmittel nach Geschmack"
+  ],
+  "steps": [
+    "Beeren auftauen und mit dem Mandeldrink fein pürieren.",
+    "Chiasamen, Vanille und Süssungsmittel unterrühren.",
+    "In 4 Gläser füllen und mindestens 3 Stunden kalt stellen."
+  ],
+  "notes": "Sehr leichter Snack oder Topping. Mit 150 g Skyr pro Glas wird ein Frühstück daraus.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 80,
+    "protein": 3,
+    "carbs": 8,
+    "fat": 4,
+    "fiber": 6
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

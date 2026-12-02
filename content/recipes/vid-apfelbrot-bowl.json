@@ -1,0 +1,38 @@
+{
+  "title": "Protein-Apfelbrot-Bowl",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch"
+  ],
+  "servings": 1,
+  "time": "25 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "1 Apfel",
+    "50 g Haferflocken",
+    "25 g Proteinpulver Vanille",
+    "1 Ei",
+    "80 g Skyr",
+    "10 g Walnüsse",
+    "Zimt, ½ TL Backpulver"
+  ],
+  "steps": [
+    "Ofen auf 180 °C vorheizen.",
+    "Halben Apfel fein reiben, Rest in Scheiben schneiden.",
+    "Geriebenen Apfel mit Haferflocken, Proteinpulver, Ei, Skyr, Backpulver und Zimt verrühren und in eine kleine Form geben.",
+    "Apfelscheiben und Walnüsse darauflegen und 20 Minuten backen."
+  ],
+  "notes": "Statt Bananenbrot-Bowl (Allergie): mit Apfel.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 563,
+    "protein": 47,
+    "carbs": 58,
+    "fat": 16,
+    "fiber": 10
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

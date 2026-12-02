@@ -1,0 +1,38 @@
+{
+  "title": "Saftige Schoko-Apfel-Brownies",
+  "category": "Backen",
+  "tags": [
+    "süss",
+    "vegetarisch",
+    "einfrierbar"
+  ],
+  "servings": 12,
+  "time": "35 Min.",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "2 Äpfel",
+    "2 Eier",
+    "60 g Dinkel-Vollkornmehl",
+    "30 g Backkakao",
+    "30 g Proteinpulver Schoko",
+    "40 g Zartbitter-Schokodrops",
+    "Süssungsmittel, 1 TL Backpulver"
+  ],
+  "steps": [
+    "Ofen auf 180 °C vorheizen.",
+    "Äpfel fein reiben.",
+    "Mit Eiern, Mehl, Kakao, Proteinpulver, Süssungsmittel und Backpulver verrühren, Schokodrops unterheben.",
+    "In eine Form (20 × 20 cm) streichen und 20 Minuten backen."
+  ],
+  "notes": "Statt Schoko-Bananen-Brownies (Allergie): mit Apfel.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 101,
+    "protein": 7,
+    "carbs": 12,
+    "fat": 3,
+    "fiber": 2
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

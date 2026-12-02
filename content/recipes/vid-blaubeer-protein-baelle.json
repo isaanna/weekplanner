@@ -1,0 +1,36 @@
+{
+  "title": "Blaubeer-Protein-Bälle",
+  "category": "Backen",
+  "tags": [
+    "süss",
+    "vegetarisch"
+  ],
+  "servings": 12,
+  "time": "25 Min.",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "250 g Magerquark",
+    "1 Ei",
+    "120 g Dinkel-Vollkornmehl",
+    "30 g Proteinpulver Vanille",
+    "1 TL Backpulver",
+    "100 g Heidelbeeren",
+    "Süssungsmittel"
+  ],
+  "steps": [
+    "Ofen auf 180 °C vorheizen.",
+    "Quark, Ei, Mehl, Proteinpulver, Backpulver und Süssungsmittel verkneten, Heidelbeeren vorsichtig unterheben.",
+    "12 Bällchen formen und 18–20 Minuten backen."
+  ],
+  "notes": "Portion = 1 Ball.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 83,
+    "protein": 7,
+    "carbs": 12,
+    "fat": 1,
+    "fiber": 1
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Intensiver Schoko-Cheesecake",
+  "category": "Desserts",
+  "tags": [
+    "süss",
+    "leicht",
+    "vegetarisch"
+  ],
+  "servings": 12,
+  "time": "60 Min. + kühlen",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "500 g Magerquark",
+    "200 g Light-Frischkäse",
+    "3 Eier",
+    "30 g Backkakao",
+    "20 g Proteinpulver Schoko",
+    "1 Päckchen Schoko-Puddingpulver",
+    "Süssungsmittel"
+  ],
+  "steps": [
+    "Ofen auf 160 °C vorheizen, Springform mit Backpapier auslegen.",
+    "Alle Zutaten glatt rühren und einfüllen.",
+    "45 Minuten backen und im Ofen auskühlen lassen.",
+    "Über Nacht kalt stellen."
+  ],
+  "notes": "Banane aus dem Original weggelassen (Allergie).",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 105,
+    "protein": 11,
+    "carbs": 8,
+    "fat": 3,
+    "fiber": 1
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

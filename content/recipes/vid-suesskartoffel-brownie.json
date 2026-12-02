@@ -1,0 +1,38 @@
+{
+  "title": "Gesunder Süsskartoffel-Brownie",
+  "category": "Backen",
+  "tags": [
+    "süss",
+    "vegetarisch",
+    "einfrierbar"
+  ],
+  "servings": 8,
+  "time": "45 Min.",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "400 g Süsskartoffeln",
+    "3 Eier",
+    "40 g Proteinpulver Schoko",
+    "30 g Backkakao",
+    "60 g gemahlene Mandeln",
+    "50 g Zartbitterschokolade",
+    "Süssungsmittel, 1 TL Backpulver"
+  ],
+  "steps": [
+    "Süsskartoffeln schälen, würfeln, 15 Minuten weich kochen und pürieren.",
+    "Ofen auf 180 °C vorheizen.",
+    "Püree mit Eiern, Proteinpulver, Kakao, Mandeln, Süssungsmittel und Backpulver verrühren, gehackte Schokolade unterheben.",
+    "In eine Form (20 × 20 cm) streichen und 25 Minuten backen."
+  ],
+  "notes": "Portion = 1 grosses Stück (⅛).",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 320,
+    "protein": 26,
+    "carbs": 27,
+    "fat": 12,
+    "fiber": 6
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

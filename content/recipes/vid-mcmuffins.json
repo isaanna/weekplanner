@@ -1,0 +1,37 @@
+{
+  "title": "Protein-McMuffins zum Frühstück",
+  "category": "Frühstück",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "schnell"
+  ],
+  "servings": 2,
+  "time": "15 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "2 Vollkorn-Toastbrötchen (English Muffins)",
+    "2 Eier",
+    "2 Scheiben Putenschinken",
+    "2 Scheiben Light-Cheddar",
+    "1 Tomate",
+    "Salat"
+  ],
+  "steps": [
+    "Brötchen halbieren und toasten.",
+    "Eier in Dessertringen oder einer kleinen Pfanne als flache Spiegeleier braten.",
+    "Schinken kurz anbraten.",
+    "Brötchen mit Salat, Tomate, Schinken, Ei und Cheddar belegen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 276,
+    "protein": 22,
+    "carbs": 27,
+    "fat": 9,
+    "fiber": 4
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

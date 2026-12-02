@@ -1,0 +1,37 @@
+{
+  "title": "Protein Cookie Dough Baked Oats",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch"
+  ],
+  "servings": 1,
+  "time": "25 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "50 g Haferflocken",
+    "25 g Proteinpulver Vanille",
+    "1 Ei",
+    "100 g Skyr",
+    "60 ml Milch (1,5 %)",
+    "10 g Erdnussmus",
+    "10 g Zartbitter-Schokodrops"
+  ],
+  "steps": [
+    "Ofen auf 180 °C vorheizen.",
+    "Alles bis auf die Schokodrops verrühren und in eine kleine Form geben.",
+    "Schokodrops darauf streuen und 20 Minuten backen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 513,
+    "protein": 44,
+    "carbs": 48,
+    "fat": 16,
+    "fiber": 6
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

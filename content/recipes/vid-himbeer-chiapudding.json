@@ -1,0 +1,38 @@
+{
+  "title": "Darmfreundlicher Himbeer-Chiapudding",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "gesund",
+    "vegetarisch",
+    "meal-prep-tauglich"
+  ],
+  "servings": 1,
+  "time": "5 Min. + über Nacht",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "25 g Chiasamen",
+    "150 ml Kefir",
+    "150 g Skyr",
+    "100 g Himbeeren (TK)",
+    "10 g Leinsamen geschrotet",
+    "1 TL Honig"
+  ],
+  "steps": [
+    "Himbeeren antauen lassen und mit einer Gabel zerdrücken.",
+    "Mit Chiasamen, Kefir, Skyr, Leinsamen und Honig verrühren.",
+    "Über Nacht oder mindestens 2 Stunden kalt stellen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 387,
+    "protein": 31,
+    "carbs": 36,
+    "fat": 13,
+    "fiber": 15
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

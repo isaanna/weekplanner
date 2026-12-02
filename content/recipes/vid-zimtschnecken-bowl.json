@@ -1,0 +1,39 @@
+{
+  "title": "Protein-Zimtschnecken-Bowl",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "Vollkorn"
+  ],
+  "servings": 1,
+  "time": "25 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "50 g Haferflocken",
+    "25 g Proteinpulver Vanille",
+    "1 Ei",
+    "100 ml Milch (1,5 %)",
+    "1 TL Zimt",
+    "50 g Magerquark",
+    "1 TL Ahornsirup"
+  ],
+  "steps": [
+    "Ofen auf 180 °C vorheizen.",
+    "Haferflocken, Proteinpulver, Ei und Milch verrühren und in eine kleine Form geben.",
+    "Zimt mit Ahornsirup und 1 EL Wasser verrühren und als Spirale auf den Teig ziehen.",
+    "20 Minuten backen, mit Quark als Frosting servieren."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 444,
+    "protein": 43,
+    "carbs": 46,
+    "fat": 10,
+    "fiber": 6
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

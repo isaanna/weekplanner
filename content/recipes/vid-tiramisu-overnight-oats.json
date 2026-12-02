@@ -1,0 +1,39 @@
+{
+  "title": "Tiramisu-Overnight-Oats",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "meal-prep-tauglich"
+  ],
+  "servings": 1,
+  "time": "5 Min. + über Nacht",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "50 g Haferflocken",
+    "60 ml kalter Espresso",
+    "50 ml Milch (1,5 %)",
+    "200 g Skyr",
+    "20 g Proteinpulver Vanille",
+    "1 Löffelbiskuit",
+    "5 g Backkakao"
+  ],
+  "steps": [
+    "Haferflocken mit Espresso und Milch mischen.",
+    "Skyr mit Proteinpulver verrühren.",
+    "Im Glas schichten: Hafer, Skyrcreme, zerbröselter Biskuit, Skyrcreme.",
+    "Mit Kakao bestäuben und über Nacht kalt stellen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 444,
+    "protein": 53,
+    "carbs": 42,
+    "fat": 7,
+    "fiber": 6
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Gebackene Apfel-French-Toast-Bowl",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch"
+  ],
+  "servings": 1,
+  "time": "25 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "2 Scheiben Vollkorntoast",
+    "1 Ei",
+    "100 ml Milch (1,5 %)",
+    "15 g Proteinpulver Vanille",
+    "1 Apfel",
+    "80 g Magerquark",
+    "Zimt"
+  ],
+  "steps": [
+    "Ofen auf 180 °C vorheizen.",
+    "Toast würfeln und in eine kleine Form geben.",
+    "Ei, Milch, Proteinpulver und Zimt verquirlen und darübergiessen.",
+    "Apfel in dünne Spalten schneiden, darauflegen und mit Zimt bestreuen.",
+    "20 Minuten backen und mit Quark servieren."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 429,
+    "protein": 34,
+    "carbs": 55,
+    "fat": 8,
+    "fiber": 8
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

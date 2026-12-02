@@ -1,0 +1,37 @@
+{
+  "title": "Protein-Schoko-Brötchen",
+  "category": "Backen",
+  "tags": [
+    "süss",
+    "vegetarisch",
+    "einfrierbar"
+  ],
+  "servings": 8,
+  "time": "35 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "250 g Dinkel-Vollkornmehl",
+    "250 g Magerquark",
+    "1 Ei",
+    "1 Päckchen Backpulver",
+    "40 g Zartbitter-Schokodrops",
+    "Süssungsmittel, 1 Prise Salz"
+  ],
+  "steps": [
+    "Ofen auf 180 °C vorheizen.",
+    "Mehl, Quark, Ei, Backpulver, Salz und etwas Süssungsmittel zu einem Teig kneten, Schokodrops unterkneten.",
+    "8 Brötchen formen, auf ein Blech setzen und einschneiden.",
+    "20–25 Minuten goldbraun backen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 201,
+    "protein": 11,
+    "carbs": 30,
+    "fat": 4,
+    "fiber": 4
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

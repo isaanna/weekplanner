@@ -1,0 +1,38 @@
+{
+  "title": "Apfelkuchen-Baked-Oats",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch"
+  ],
+  "servings": 1,
+  "time": "30 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "60 g Haferflocken",
+    "1 Apfel",
+    "25 g Proteinpulver Vanille",
+    "1 Ei",
+    "100 g Skyr",
+    "80 ml Milch (1,5 %)",
+    "10 g Mandelblättchen, Zimt"
+  ],
+  "steps": [
+    "Ofen auf 180 °C vorheizen.",
+    "Halben Apfel reiben, Rest in Spalten schneiden.",
+    "Haferflocken, geriebenen Apfel, Proteinpulver, Ei, Skyr, Milch und Zimt verrühren und in eine Form geben.",
+    "Apfelspalten und Mandeln darauflegen und 25 Minuten backen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 576,
+    "protein": 43,
+    "carbs": 67,
+    "fat": 15,
+    "fiber": 11
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

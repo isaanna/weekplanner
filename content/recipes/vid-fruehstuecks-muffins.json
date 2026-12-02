@@ -1,0 +1,39 @@
+{
+  "title": "Proteinreiche Frühstücks-Muffins",
+  "category": "Frühstück",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "low carb",
+    "meal-prep-tauglich"
+  ],
+  "servings": 6,
+  "time": "30 Min.",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "8 Eier",
+    "150 g Hüttenkäse",
+    "100 g Putenschinkenwürfel",
+    "1 rote Paprika",
+    "100 g Babyspinat",
+    "40 g geriebener Light-Käse",
+    "Salz, Pfeffer, Paprika"
+  ],
+  "steps": [
+    "Ofen auf 180 °C vorheizen, Muffinblech einfetten.",
+    "Paprika fein würfeln, Spinat hacken.",
+    "Eier mit Hüttenkäse und Gewürzen verquirlen, Gemüse und Schinken unterrühren.",
+    "In 12 Mulden füllen, mit Käse bestreuen und 20 Minuten backen."
+  ],
+  "notes": "Portion = 2 Muffins.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 268,
+    "protein": 30,
+    "carbs": 6,
+    "fat": 14,
+    "fiber": 2
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

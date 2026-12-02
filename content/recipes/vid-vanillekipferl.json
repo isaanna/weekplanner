@@ -1,0 +1,38 @@
+{
+  "title": "Gesunde Protein-Vanillekipferl",
+  "category": "Backen",
+  "tags": [
+    "süss",
+    "vegetarisch",
+    "einfrierbar"
+  ],
+  "servings": 30,
+  "time": "35 Min.",
+  "shelfLifeDays": 21,
+  "ingredients": [
+    "100 g gemahlene Mandeln",
+    "100 g Dinkelmehl",
+    "20 g Proteinpulver Vanille",
+    "80 g Butter",
+    "40 g Erythrit",
+    "1 Eigelb",
+    "Puder-Erythrit mit Vanille"
+  ],
+  "steps": [
+    "Alles ausser dem Puder-Erythrit rasch zu einem Teig verkneten und 30 Minuten kühlen.",
+    "Kleine Kipferl formen und auf ein Blech setzen.",
+    "Bei 175 °C 10–12 Minuten hell backen.",
+    "Noch warm im Vanille-Puder-Erythrit wälzen."
+  ],
+  "notes": "Portion = 1 Kipferl.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 50,
+    "protein": 2,
+    "carbs": 2,
+    "fat": 4,
+    "fiber": 1
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Mealprep-Abnehm-Pizzabowl",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "low carb",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "30 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "500 g Hähnchenbrust",
+    "500 g passierte Tomaten",
+    "2 Paprika",
+    "200 g Champignons",
+    "100 g Putenschinken",
+    "2 Kugeln Light-Mozzarella",
+    "Oregano, Basilikum, Knoblauch"
+  ],
+  "steps": [
+    "Ofen auf 200 °C vorheizen.",
+    "Hähnchen klein würfeln und in eine Form geben.",
+    "Paprika und Champignons klein schneiden, mit Schinken dazugeben.",
+    "Passierte Tomaten mit Gewürzen darübergiessen und vermengen.",
+    "Mozzarella darüberzupfen und 25 Minuten backen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 398,
+    "protein": 53,
+    "carbs": 20,
+    "fat": 12,
+    "fiber": 4
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Sushi-Bowl mit Thunfisch",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "gesund"
+  ],
+  "servings": 2,
+  "time": "25 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "150 g Sushireis (oder Vollkornreis)",
+    "1 Dose Thunfisch im eigenen Saft (150 g)",
+    "150 g Edamame (TK)",
+    "1 Möhre",
+    "½ Avocado",
+    "100 g Skyr + 1 TL Sriracha",
+    "Sojasauce, Reisessig, Sesam"
+  ],
+  "steps": [
+    "Reis kochen und mit 1 EL Reisessig abschmecken.",
+    "Edamame kurz kochen, Möhre in feine Streifen schneiden, Avocado in Scheiben.",
+    "Thunfisch mit Skyr und Sriracha mischen.",
+    "Reis in Schalen geben, Toppings darauf verteilen, mit Sojasauce und Sesam servieren."
+  ],
+  "notes": "Gurke weggelassen.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 477,
+    "protein": 36,
+    "carbs": 58,
+    "fat": 11,
+    "fiber": 9
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

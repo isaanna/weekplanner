@@ -1,0 +1,38 @@
+{
+  "title": "Protein-Porridge mit Beeren",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "Vollkorn",
+    "schnell"
+  ],
+  "servings": 1,
+  "time": "10 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "60 g Haferflocken",
+    "200 ml Milch (1,5 %)",
+    "25 g Proteinpulver Vanille",
+    "100 g Skyr",
+    "100 g gemischte Beeren",
+    "10 g Walnüsse"
+  ],
+  "steps": [
+    "Haferflocken mit Milch aufkochen und 3 Minuten unter Rühren köcheln.",
+    "Vom Herd nehmen, Proteinpulver mit etwas Wasser glatt rühren und unterrühren.",
+    "Mit Skyr, Beeren und Walnüssen toppen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 459,
+    "protein": 42,
+    "carbs": 48,
+    "fat": 11,
+    "fiber": 9
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

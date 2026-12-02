@@ -287,3 +287,4 @@ Aktueller Inhalt: 83 Rezepte (20 Frühstück, 50 Hauptgerichte, 10 Snacks, 3 eig
 - [x] Sammel-Import: viele Screenshots auf einmal hochladen, Claude ordnet die Bilder den Rezepten zu (auch über Paketgrenzen hinweg), Liste zum Abhaken, Doppelte werden erkannt und nicht vorausgewählt
 - [x] 39 weitere Gerichte (Liste aus einer Fitness-Rezept-App) als eigene, leichte Rezepte geschrieben: Vollkorn, mageres Fleisch, Skyr/Quark statt Rahm, ohne Zwiebeln und Gurke
 - [x] Regel ergänzt: Zwiebelpulver ist erlaubt
+- [x] 101 weitere Rezepte zu den Rezeptnamen aus einem Femify-Video (Doppelte weggelassen; Bananen durch Apfel, Brokkoli/Blumenkohl durch Erbsen, Bohnen, Spinat oder Kürbis ersetzt; keine Datteln; Zucchini nur vereinzelt)

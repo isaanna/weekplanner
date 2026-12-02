@@ -1,0 +1,41 @@
+{
+  "title": "High-Protein-Kürbissuppe",
+  "category": "Suppen",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "gesund",
+    "leicht",
+    "meal-prep-tauglich",
+    "einfrierbar"
+  ],
+  "servings": 4,
+  "time": "30 Min.",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "1 Hokkaido (ca. 1 kg)",
+    "2 Kartoffeln",
+    "800 ml Gemüsebrühe",
+    "400 g Magerquark",
+    "100 g rote Linsen",
+    "3 cm Ingwer",
+    "Curry, Muskat, Zwiebelpulver"
+  ],
+  "steps": [
+    "Kürbis entkernen und würfeln, Kartoffeln schälen und würfeln, Ingwer hacken.",
+    "Mit Linsen und Brühe aufkochen und 20 Minuten köcheln.",
+    "Vom Herd nehmen, Quark dazugeben und fein pürieren.",
+    "Mit Curry, Muskat und Salz abschmecken."
+  ],
+  "notes": "Mit Hähnchenwürfeln wird ein Hauptgericht daraus.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 270,
+    "protein": 22,
+    "carbs": 41,
+    "fat": 2,
+    "fiber": 7
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

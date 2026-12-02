@@ -1,0 +1,39 @@
+{
+  "title": "Lachs-Pastasalat mit Erbsen",
+  "category": "Vorspeisen & Salate",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "Vollkorn",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "20 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "300 g Vollkorn-Fusilli",
+    "400 g Lachsfilet ohne Haut",
+    "200 g TK-Erbsen",
+    "100 g Babyspinat",
+    "250 g Skyr",
+    "1 Bio-Zitrone",
+    "Dill, Senf, Pfeffer"
+  ],
+  "steps": [
+    "Nudeln kochen, in den letzten 3 Minuten die Erbsen dazugeben, abschrecken.",
+    "Lachs salzen und bei 200 °C 12 Minuten im Ofen garen, in Stücke zupfen.",
+    "Skyr mit Zitronensaft und -abrieb, Dill und 1 TL Senf verrühren.",
+    "Nudeln, Erbsen, Spinat und Dressing mischen, Lachs vorsichtig unterheben."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 588,
+    "protein": 44,
+    "carbs": 67,
+    "fat": 16,
+    "fiber": 11
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

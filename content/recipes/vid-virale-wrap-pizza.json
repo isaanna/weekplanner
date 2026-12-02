@@ -1,0 +1,36 @@
+{
+  "title": "Virale Wrap-Pizza (Doppeldecker)",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "schnell"
+  ],
+  "servings": 1,
+  "time": "15 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "2 Vollkornwraps",
+    "60 g passierte Tomaten",
+    "60 g Light-Mozzarella",
+    "50 g Hähnchenbrustaufschnitt",
+    "1 Tomate",
+    "Basilikum, Oregano"
+  ],
+  "steps": [
+    "Einen Wrap mit der Hälfte der Tomaten bestreichen, die Hälfte des Käses darauf und mit dem zweiten Wrap abdecken.",
+    "Restliche Tomaten, Hähnchenaufschnitt, Tomatenscheiben und Käse darauf verteilen.",
+    "Bei 200 °C 8–10 Minuten backen, mit Basilikum bestreuen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 466,
+    "protein": 39,
+    "carbs": 48,
+    "fat": 13,
+    "fiber": 8
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

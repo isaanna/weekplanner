@@ -1,0 +1,38 @@
+{
+  "title": "Protein-Waffeln",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 2,
+  "time": "15 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "2 Eier",
+    "250 g Magerquark",
+    "80 g Dinkel-Vollkornmehl",
+    "30 g Proteinpulver Vanille",
+    "100 ml Milch (1,5 %)",
+    "1 TL Backpulver",
+    "150 g Beeren"
+  ],
+  "steps": [
+    "Alle Zutaten ausser den Beeren glatt rühren.",
+    "Waffeleisen fetten und den Teig portionsweise goldbraun backen.",
+    "Mit Beeren servieren."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 462,
+    "protein": 47,
+    "carbs": 48,
+    "fat": 9,
+    "fiber": 6
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

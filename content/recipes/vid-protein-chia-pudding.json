@@ -1,0 +1,37 @@
+{
+  "title": "Cremiger Protein-Chia-Pudding",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "vegetarisch",
+    "schnell",
+    "meal-prep-tauglich"
+  ],
+  "servings": 1,
+  "time": "5 Min. + 2 Std.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "20 g Chiasamen",
+    "150 ml Milch (1,5 %)",
+    "100 g Skyr",
+    "1 TL Vanilleextrakt",
+    "1 TL Honig",
+    "50 g Beeren"
+  ],
+  "steps": [
+    "Chiasamen mit Milch, Skyr, Vanille und Honig verrühren.",
+    "Nach 10 Minuten nochmals umrühren und mindestens 2 Stunden kalt stellen.",
+    "Mit Beeren servieren."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 200,
+    "protein": 18,
+    "carbs": 18,
+    "fat": 6,
+    "fiber": 8
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Protein-Oreo-Crumbl-Cookies",
+  "category": "Backen",
+  "tags": [
+    "süss",
+    "vegetarisch"
+  ],
+  "servings": 10,
+  "time": "25 Min.",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "80 g Haferflocken (fein)",
+    "30 g Proteinpulver Schoko",
+    "15 g Backkakao",
+    "1 Ei",
+    "50 g Skyr",
+    "4 Oreo-Kekse",
+    "80 g Light-Frischkäse + Süssungsmittel"
+  ],
+  "steps": [
+    "Ofen auf 180 °C vorheizen.",
+    "Haferflocken, Proteinpulver, Kakao, Ei und Skyr verkneten, 2 zerbröselte Oreos unterheben.",
+    "10 Cookies formen und 10 Minuten backen.",
+    "Frischkäse mit Süssungsmittel verrühren, auf die kalten Cookies streichen und mit restlichen Oreo-Bröseln bestreuen."
+  ],
+  "notes": "Portion = 1 Cookie.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 170,
+    "protein": 12,
+    "carbs": 19,
+    "fat": 5,
+    "fiber": 2
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

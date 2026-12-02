@@ -1,0 +1,37 @@
+{
+  "title": "Cremiger Cheesecake zum Abnehmen",
+  "category": "Desserts",
+  "tags": [
+    "süss",
+    "leicht",
+    "vegetarisch"
+  ],
+  "servings": 12,
+  "time": "60 Min. + kühlen",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "750 g Magerquark",
+    "200 g Light-Frischkäse",
+    "3 Eier",
+    "1 Päckchen Vanillepuddingpulver",
+    "1 Bio-Zitrone (Abrieb)",
+    "Süssungsmittel"
+  ],
+  "steps": [
+    "Ofen auf 160 °C vorheizen, Springform (24 cm) mit Backpapier auslegen.",
+    "Alle Zutaten glatt rühren und einfüllen.",
+    "50 Minuten backen, im ausgeschalteten Ofen auskühlen lassen.",
+    "Über Nacht kalt stellen."
+  ],
+  "notes": "Ohne Boden, dadurch sehr leicht.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 122,
+    "protein": 12,
+    "carbs": 12,
+    "fat": 3,
+    "fiber": 0
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

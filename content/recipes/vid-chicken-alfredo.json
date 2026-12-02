@@ -1,0 +1,39 @@
+{
+  "title": "Leichtes Chicken Alfredo",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "Vollkorn",
+    "schnell"
+  ],
+  "servings": 4,
+  "time": "25 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "300 g Vollkorn-Fettuccine",
+    "600 g Hähnchenbrust",
+    "300 ml Milch (1,5 %)",
+    "150 g Light-Frischkäse",
+    "40 g Parmesan",
+    "200 g TK-Erbsen",
+    "Knoblauch, Muskat, Petersilie"
+  ],
+  "steps": [
+    "Pasta kochen, in den letzten 3 Minuten die Erbsen mitkochen.",
+    "Hähnchen in Streifen schneiden, würzen und anbraten.",
+    "Milch und Frischkäse mit Knoblauch einrühren, kurz aufkochen und Parmesan unterrühren.",
+    "Pasta und Erbsen untermischen und mit Petersilie servieren."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 506,
+    "protein": 56,
+    "carbs": 50,
+    "fat": 9,
+    "fiber": 10
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

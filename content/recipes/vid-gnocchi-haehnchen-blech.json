@@ -1,0 +1,40 @@
+{
+  "title": "Gnocchi-Hähnchen-Blech mit grünen Bohnen",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "gesund",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "35 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "600 g Gnocchi (Kühlregal)",
+    "500 g Hähnchenbrust",
+    "300 g grüne Bohnen",
+    "250 g Kirschtomaten",
+    "1 rote Paprika",
+    "150 g Skyr",
+    "Paprika, Knoblauch, Rosmarin"
+  ],
+  "steps": [
+    "Ofen auf 200 °C vorheizen.",
+    "Hähnchen würfeln, Paprika in Stücke schneiden, Bohnen halbieren.",
+    "Alles mit Gnocchi und Tomaten auf einem Blech mit wenig Öl und Gewürzen mischen.",
+    "25 Minuten backen, nach der Hälfte wenden.",
+    "Mit Knoblauch-Skyr servieren."
+  ],
+  "notes": "Brokkoli aus dem Original durch grüne Bohnen ersetzt.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 410,
+    "protein": 44,
+    "carbs": 45,
+    "fat": 6,
+    "fiber": 7
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

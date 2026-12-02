@@ -1,0 +1,40 @@
+{
+  "title": "Gerösteter Kürbis-Orzo-Salat",
+  "category": "Vorspeisen & Salate",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "viel Gemüse",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "35 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "250 g Orzo",
+    "600 g Hokkaido",
+    "500 g Hähnchenbrust",
+    "100 g Feta light",
+    "100 g Babyspinat",
+    "200 g Skyr + Zitronensaft",
+    "Paprika, Kreuzkümmel, Knoblauch"
+  ],
+  "steps": [
+    "Ofen auf 200 °C vorheizen. Kürbis würfeln, mit wenig Öl und Gewürzen 25 Minuten rösten.",
+    "Orzo kochen und abtropfen lassen.",
+    "Hähnchen würfeln und braten.",
+    "Skyr mit Zitrone, Knoblauch und Salz verrühren.",
+    "Alles mit Spinat mischen und mit Feta bestreuen."
+  ],
+  "notes": "Statt Blumenkohl mit geröstetem Kürbis.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 568,
+    "protein": 51,
+    "carbs": 68,
+    "fat": 10,
+    "fiber": 7
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

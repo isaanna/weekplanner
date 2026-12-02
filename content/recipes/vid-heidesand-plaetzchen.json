@@ -1,0 +1,37 @@
+{
+  "title": "Zuckerfreie Heidesand-Plätzchen",
+  "category": "Backen",
+  "tags": [
+    "süss",
+    "vegetarisch",
+    "einfrierbar"
+  ],
+  "servings": 30,
+  "time": "35 Min.",
+  "shelfLifeDays": 14,
+  "ingredients": [
+    "125 g Butter",
+    "60 g Erythrit",
+    "1 Päckchen Vanillezucker (zuckerfrei)",
+    "150 g Dinkelmehl",
+    "50 g gemahlene Mandeln",
+    "1 Prise Salz"
+  ],
+  "steps": [
+    "Butter bräunen, abkühlen lassen und fest werden lassen (Kühlschrank, ca. 30 Minuten).",
+    "Mit Erythrit und Vanille cremig rühren, Mehl, Mandeln und Salz unterkneten.",
+    "Zu 2 Rollen formen, 30 Minuten kühlen und in Scheiben schneiden.",
+    "Bei 175 °C 10–12 Minuten hell backen."
+  ],
+  "notes": "Portion = 1 Plätzchen.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 69,
+    "protein": 1,
+    "carbs": 5,
+    "fat": 5,
+    "fiber": 1
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

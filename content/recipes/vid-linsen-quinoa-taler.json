@@ -1,0 +1,40 @@
+{
+  "title": "Linsen-Quinoa-Taler",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "vegetarisch",
+    "gesund",
+    "meal-prep-tauglich",
+    "einfrierbar"
+  ],
+  "servings": 10,
+  "time": "35 Min.",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "100 g rote Linsen",
+    "60 g Quinoa",
+    "1 Möhre",
+    "1 Ei",
+    "30 g Haferflocken",
+    "50 g Feta light",
+    "Kreuzkümmel, Paprika, Knoblauch"
+  ],
+  "steps": [
+    "Linsen und Quinoa zusammen in 400 ml Wasser 15 Minuten weich kochen und abkühlen lassen.",
+    "Möhre fein raspeln.",
+    "Mit Ei, Haferflocken, zerbröseltem Feta und Gewürzen verkneten.",
+    "10 Taler formen und in wenig Öl 3–4 Minuten pro Seite braten (oder 20 Minuten bei 200 °C backen)."
+  ],
+  "notes": "Portion = 1 Taler. Für ein Hauptgericht 4 Taler mit Skyr-Dip und Salat.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 93,
+    "protein": 6,
+    "carbs": 13,
+    "fat": 2,
+    "fiber": 3
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Protein-Blueberry-Cheesecake-Bowl",
+  "category": "Desserts",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "meal-prep-tauglich"
+  ],
+  "servings": 1,
+  "time": "25 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "250 g Magerquark",
+    "1 Ei",
+    "20 g Proteinpulver Vanille",
+    "1 EL Speisestärke",
+    "100 g Heidelbeeren",
+    "1 Butterkeks",
+    "Zitronenabrieb, Süssungsmittel"
+  ],
+  "steps": [
+    "Ofen auf 180 °C vorheizen.",
+    "Quark, Ei, Proteinpulver, Stärke, Zitrone und Süssungsmittel glatt rühren.",
+    "In eine kleine Form geben, Heidelbeeren darauf, Keks darüberbröseln.",
+    "20 Minuten backen, warm oder kalt essen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 371,
+    "protein": 48,
+    "carbs": 29,
+    "fat": 7,
+    "fiber": 3
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

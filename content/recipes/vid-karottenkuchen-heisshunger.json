@@ -1,0 +1,39 @@
+{
+  "title": "Protein-Karottenkuchen gegen Heisshunger",
+  "category": "Backen",
+  "tags": [
+    "süss",
+    "vegetarisch",
+    "einfrierbar"
+  ],
+  "servings": 12,
+  "time": "50 Min.",
+  "shelfLifeDays": 5,
+  "ingredients": [
+    "300 g Möhren",
+    "150 g Dinkel-Vollkornmehl",
+    "50 g gemahlene Mandeln",
+    "3 Eier",
+    "150 g Skyr",
+    "1 Päckchen Backpulver",
+    "Zimt, Süssungsmittel"
+  ],
+  "steps": [
+    "Ofen auf 175 °C vorheizen, Kastenform auslegen.",
+    "Möhren fein raspeln.",
+    "Eier mit Süssungsmittel schaumig rühren, Skyr unterrühren.",
+    "Mehl, Mandeln, Backpulver und Zimt unterheben, dann die Möhren.",
+    "40 Minuten backen (Stäbchenprobe)."
+  ],
+  "notes": "Portion = 1 Scheibe.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 103,
+    "protein": 6,
+    "carbs": 11,
+    "fat": 4,
+    "fiber": 2
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

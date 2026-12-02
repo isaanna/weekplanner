@@ -1,0 +1,37 @@
+{
+  "title": "Blueberry-Cheesecake-French-Toast",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 2,
+  "time": "15 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "2 Scheiben Vollkorntoast",
+    "1 Ei",
+    "50 ml Milch (1,5 %)",
+    "100 g Magerquark",
+    "1 TL Vanillezucker oder Süssungsmittel",
+    "80 g Heidelbeeren",
+    "Zimt"
+  ],
+  "steps": [
+    "Ei mit Milch und Zimt verquirlen, Toast darin wenden.",
+    "Quark mit Süssungsmittel verrühren und in die Mitte der Toasts streichen, Heidelbeeren hineindrücken.",
+    "Im Airfryer oder Ofen bei 180 °C 10 Minuten backen, bis die Creme gestockt ist."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 195,
+    "protein": 17,
+    "carbs": 23,
+    "fat": 4,
+    "fiber": 4
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

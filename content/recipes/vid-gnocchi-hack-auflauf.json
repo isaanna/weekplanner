@@ -1,0 +1,38 @@
+{
+  "title": "Cremiger Gnocchi-Hack-Auflauf",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "35 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "600 g Gnocchi (Kühlregal)",
+    "500 g Rinderhack (mager)",
+    "500 g passierte Tomaten",
+    "150 g Light-Frischkäse",
+    "200 g Babyspinat",
+    "60 g geriebener Light-Käse",
+    "Knoblauch, Oregano, Zwiebelpulver"
+  ],
+  "steps": [
+    "Ofen auf 200 °C vorheizen.",
+    "Hack anbraten und würzen, passierte Tomaten und Frischkäse einrühren.",
+    "Spinat unterheben und Gnocchi (roh) dazugeben.",
+    "In eine Form füllen, mit Käse bestreuen und 20 Minuten backen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 456,
+    "protein": 47,
+    "carbs": 44,
+    "fat": 10,
+    "fiber": 5
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

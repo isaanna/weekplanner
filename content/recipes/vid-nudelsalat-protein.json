@@ -1,0 +1,39 @@
+{
+  "title": "Proteinreicher Nudelsalat",
+  "category": "Vorspeisen & Salate",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "20 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "300 g Vollkorn-Fusilli",
+    "300 g Putenschinken",
+    "4 Eier",
+    "200 g TK-Erbsen",
+    "200 g Mais",
+    "300 g Skyr + 1 EL Senf",
+    "Paprikapulver, Petersilie, Zwiebelpulver"
+  ],
+  "steps": [
+    "Nudeln kochen, Erbsen in den letzten 3 Minuten mitkochen, abschrecken.",
+    "Eier 9 Minuten kochen, schälen und würfeln.",
+    "Schinken in Streifen schneiden.",
+    "Skyr mit Senf, Gewürzen und etwas Nudelwasser zum Dressing rühren.",
+    "Alles mischen und durchziehen lassen."
+  ],
+  "notes": "Klassischer Nudelsalat ohne Gurken und Mayo.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 614,
+    "protein": 52,
+    "carbs": 72,
+    "fat": 13,
+    "fiber": 11
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

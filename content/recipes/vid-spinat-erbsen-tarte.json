@@ -1,0 +1,39 @@
+{
+  "title": "Spinat-Erbsen-Tarte",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "vegetarisch",
+    "viel Gemüse"
+  ],
+  "servings": 4,
+  "time": "50 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "120 g Dinkel-Vollkornmehl",
+    "250 g Magerquark",
+    "4 Eier",
+    "300 g TK-Blattspinat (aufgetaut)",
+    "200 g TK-Erbsen",
+    "100 g Feta light",
+    "50 g Parmesan, Muskat"
+  ],
+  "steps": [
+    "Mehl mit 100 g Quark, 1 Ei und Salz verkneten, in eine Tarteform drücken und bei 180 °C 10 Minuten vorbacken.",
+    "Spinat gut ausdrücken.",
+    "3 Eier mit restlichem Quark, Parmesan und Muskat verquirlen, Spinat und Erbsen unterheben.",
+    "Auf den Boden geben, Feta darüberbröseln und 30 Minuten backen."
+  ],
+  "notes": "Statt Brokkoli-Tarte: mit Spinat und Erbsen.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 465,
+    "protein": 40,
+    "carbs": 38,
+    "fat": 17,
+    "fiber": 9
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

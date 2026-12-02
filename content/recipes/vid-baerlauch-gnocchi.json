@@ -1,0 +1,38 @@
+{
+  "title": "Bärlauch-Gnocchi Mealprep",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "25 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "800 g Gnocchi (Kühlregal)",
+    "400 g Hähnchenbrust",
+    "30 g frischer Bärlauch (oder 2 EL Bärlauchpesto)",
+    "200 ml Cremefine 7 %",
+    "100 g Light-Frischkäse",
+    "250 g Kirschtomaten",
+    "30 g Parmesan"
+  ],
+  "steps": [
+    "Gnocchi in einer Pfanne mit wenig Öl goldbraun braten, herausnehmen.",
+    "Hähnchen in Streifen anbraten, Tomaten halbieren und kurz mitbraten.",
+    "Cremefine und Frischkäse einrühren, Bärlauch fein hacken und dazugeben.",
+    "Gnocchi zurückgeben, Parmesan unterrühren und in Mealprep-Dosen verteilen."
+  ],
+  "notes": "Ausserhalb der Bärlauchzeit mit Knoblauch und Basilikum.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 555,
+    "protein": 38,
+    "carbs": 69,
+    "fat": 14,
+    "fiber": 5
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Protein Lemon Tarte",
+  "category": "Desserts",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch"
+  ],
+  "servings": 4,
+  "time": "45 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "120 g Dinkel-Vollkornmehl",
+    "40 g leichte Butter",
+    "500 g Magerquark",
+    "3 Eier",
+    "30 g Proteinpulver Vanille",
+    "2 Bio-Zitronen",
+    "Süssungsmittel"
+  ],
+  "steps": [
+    "Ofen auf 180 °C vorheizen. Mehl, Butter, 2 EL kaltes Wasser und Süssungsmittel verkneten und in eine Tarteform drücken. 10 Minuten vorbacken.",
+    "Quark, Eier, Proteinpulver, Abrieb und Saft der Zitronen und Süssungsmittel glatt rühren.",
+    "Auf den Boden geben und 25 Minuten backen, bis die Füllung gestockt ist."
+  ],
+  "notes": "Grosse Portion (¼). Als Dessert auf 8 Stücke teilen.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 517,
+    "protein": 51,
+    "carbs": 49,
+    "fat": 13,
+    "fiber": 5
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

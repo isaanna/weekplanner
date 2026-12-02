@@ -1,0 +1,40 @@
+{
+  "title": "Tex-Mex-Bowl mit Rinderhack",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "gesund",
+    "viel Gemüse",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "25 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "150 g Vollkornreis",
+    "400 g Rinderhack (mager)",
+    "1 Dose schwarze Bohnen (240 g abgetropft)",
+    "200 g Mais",
+    "2 Paprika",
+    "250 g Kirschtomaten",
+    "150 g Skyr, Kreuzkümmel, Paprika, Chili"
+  ],
+  "steps": [
+    "Reis kochen.",
+    "Hack anbraten, Paprika würfeln und mitbraten, kräftig würzen.",
+    "Bohnen und Mais dazugeben und 3 Minuten mitbraten.",
+    "Mit Reis, Tomaten und einem Klecks Skyr anrichten."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 403,
+    "protein": 33,
+    "carbs": 50,
+    "fat": 8,
+    "fiber": 11
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

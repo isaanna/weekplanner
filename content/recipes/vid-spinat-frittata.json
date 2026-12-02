@@ -1,0 +1,39 @@
+{
+  "title": "Spinat-Frittata mit Feta",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "low carb",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 2,
+  "time": "20 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "6 Eier",
+    "150 g Hüttenkäse",
+    "200 g Babyspinat",
+    "1 rote Paprika",
+    "50 g Feta light",
+    "Muskat, Salz, Pfeffer"
+  ],
+  "steps": [
+    "Ofen auf 200 °C vorheizen.",
+    "Paprika würfeln und in einer ofenfesten Pfanne kurz anbraten, Spinat zusammenfallen lassen.",
+    "Eier mit Hüttenkäse und Gewürzen verquirlen und darübergiessen.",
+    "Feta darüberbröseln, 2 Minuten stocken lassen und 10 Minuten im Ofen fertig backen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 362,
+    "protein": 42,
+    "carbs": 10,
+    "fat": 17,
+    "fiber": 3
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

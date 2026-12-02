@@ -1,0 +1,38 @@
+{
+  "title": "Proteinreiche One-Pot-Pasta mit Pesto",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "Vollkorn",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "25 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "300 g Vollkorn-Bandnudeln",
+    "400 g Hähnchenbrust",
+    "800 ml Gemüsebrühe",
+    "250 g Kirschtomaten",
+    "100 g Babyspinat",
+    "60 g grünes Pesto",
+    "100 g Light-Frischkäse"
+  ],
+  "steps": [
+    "Hähnchen würfeln und in einem grossen Topf in wenig Öl anbraten.",
+    "Nudeln, Brühe und halbierte Tomaten dazugeben und offen 10–12 Minuten köcheln, oft umrühren.",
+    "Spinat, Pesto und Frischkäse unterrühren und abschmecken."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 491,
+    "protein": 40,
+    "carbs": 54,
+    "fat": 13,
+    "fiber": 9
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

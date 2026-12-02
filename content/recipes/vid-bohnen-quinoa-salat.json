@@ -1,0 +1,41 @@
+{
+  "title": "Warmer Grüne-Bohnen-Quinoa-Salat",
+  "category": "Vorspeisen & Salate",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "gesund",
+    "viel Gemüse",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "30 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "200 g Quinoa",
+    "500 g Hähnchenbrust",
+    "400 g grüne Bohnen",
+    "250 g Kirschtomaten",
+    "100 g Feta light",
+    "200 g Skyr + Zitronensaft",
+    "Knoblauch, Paprika, Petersilie"
+  ],
+  "steps": [
+    "Quinoa nach Packungsangabe kochen.",
+    "Bohnen halbieren und 7 Minuten in Salzwasser kochen.",
+    "Hähnchen würzen, braten und in Streifen schneiden.",
+    "Skyr mit Zitrone, Knoblauch und Salz verrühren.",
+    "Alles warm mischen, Tomaten und Feta dazugeben und mit Petersilie bestreuen."
+  ],
+  "notes": "Statt Brokkoli mit grünen Bohnen.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 470,
+    "protein": 46,
+    "carbs": 49,
+    "fat": 10,
+    "fiber": 9
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

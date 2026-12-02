@@ -1,0 +1,38 @@
+{
+  "title": "Gesunde Big-Mac-Tacos",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "schnell"
+  ],
+  "servings": 4,
+  "time": "20 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "8 kleine Vollkorn-Tortillas",
+    "400 g Rinderhack (mager)",
+    "60 g Light-Cheddar",
+    "½ Eisbergsalat",
+    "2 Tomaten",
+    "150 g Skyr + 1 EL Senf + 1 EL Ketchup",
+    "Paprika, Zwiebelpulver, Salz"
+  ],
+  "steps": [
+    "Hack dünn auf die Tortillas streichen und würzen.",
+    "Mit der Hackseite nach unten in einer Pfanne 3 Minuten braten, wenden und Cheddar daraufgeben.",
+    "Skyr mit Senf, Ketchup und Zwiebelpulver verrühren.",
+    "Mit Salat, Tomate und Sosse füllen und zusammenklappen."
+  ],
+  "notes": "Portion = 2 Tacos. Gewürzgurken und Zwiebeln weggelassen.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 428,
+    "protein": 34,
+    "carbs": 42,
+    "fat": 14,
+    "fiber": 6
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

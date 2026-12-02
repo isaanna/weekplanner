@@ -1,0 +1,37 @@
+{
+  "title": "Kinderschokolade-Overnight-Oats",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "meal-prep-tauglich"
+  ],
+  "servings": 1,
+  "time": "5 Min. + über Nacht",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "50 g Haferflocken",
+    "150 g Skyr",
+    "20 g Proteinpulver Schoko",
+    "100 ml Milch (1,5 %)",
+    "1 Riegel Kinderschokolade (12 g)",
+    "5 g Backkakao"
+  ],
+  "steps": [
+    "Haferflocken, Skyr, Proteinpulver, Kakao und Milch verrühren.",
+    "Schokolade hacken, die Hälfte unterrühren, Rest darüberstreuen.",
+    "Über Nacht kalt stellen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 419,
+    "protein": 34,
+    "carbs": 46,
+    "fat": 11,
+    "fiber": 6
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

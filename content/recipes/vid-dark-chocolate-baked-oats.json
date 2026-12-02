@@ -1,0 +1,39 @@
+{
+  "title": "Ultra Dark Chocolate Baked Oats",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "Vollkorn"
+  ],
+  "servings": 1,
+  "time": "25 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "50 g Haferflocken",
+    "20 g Proteinpulver Schoko",
+    "10 g Backkakao",
+    "1 Ei",
+    "100 g Skyr",
+    "80 ml Milch (1,5 %)",
+    "10 g Zartbitterschokolade (85 %)"
+  ],
+  "steps": [
+    "Ofen auf 180 °C vorheizen.",
+    "Haferflocken, Proteinpulver, Kakao, Ei, Skyr und Milch verrühren und in eine kleine ofenfeste Form geben.",
+    "Schokolade grob hacken, in die Mitte drücken und 20 Minuten backen.",
+    "Warm aus der Form löffeln."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 451,
+    "protein": 45,
+    "carbs": 38,
+    "fat": 13,
+    "fiber": 8
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Gewinner-Frühstück: Skyr-Bowl mit Beeren und Granola",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 1,
+  "time": "5 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "250 g Skyr",
+    "15 g Proteinpulver Vanille",
+    "150 g gemischte Beeren",
+    "40 g Knusper-Granola",
+    "10 g Walnüsse",
+    "1 TL Leinsamen"
+  ],
+  "steps": [
+    "Skyr mit Proteinpulver glatt rühren.",
+    "In eine Schale geben und mit Beeren, Granola, Walnüssen und Leinsamen toppen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 507,
+    "protein": 43,
+    "carbs": 50,
+    "fat": 15,
+    "fiber": 10
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

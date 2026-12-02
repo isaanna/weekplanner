@@ -1,0 +1,39 @@
+{
+  "title": "Tiramisu-Cheesecake (gebacken)",
+  "category": "Desserts",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch"
+  ],
+  "servings": 8,
+  "time": "60 Min. + kühlen",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "500 g Magerquark",
+    "200 g Light-Frischkäse",
+    "3 Eier",
+    "40 g Proteinpulver Vanille",
+    "10 Löffelbiskuits",
+    "100 ml kalter Espresso",
+    "Süssungsmittel, Backkakao"
+  ],
+  "steps": [
+    "Ofen auf 160 °C vorheizen, Springform (20 cm) mit Backpapier auslegen.",
+    "Löffelbiskuits kurz in Espresso tunken und den Boden damit auslegen.",
+    "Quark, Frischkäse, Eier, Proteinpulver und Süssungsmittel glatt rühren und darauf geben.",
+    "45 Minuten backen, im Ofen auskühlen lassen und über Nacht kühlen.",
+    "Vor dem Servieren dick mit Kakao bestäuben."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 268,
+    "protein": 30,
+    "carbs": 21,
+    "fat": 7,
+    "fiber": 1
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Proteinreicher Nudelsalat im Glas",
+  "category": "Vorspeisen & Salate",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "20 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "250 g Vollkorn-Fusilli",
+    "400 g Hähnchenbrust",
+    "200 g Mais",
+    "250 g Kirschtomaten",
+    "1 Paprika",
+    "250 g Skyr + Zitronensaft",
+    "Eisbergsalat, Kräuter, Knoblauch"
+  ],
+  "steps": [
+    "Nudeln kochen und abschrecken.",
+    "Hähnchen würzen, braten und würfeln.",
+    "Skyr mit Zitrone, Knoblauch, Kräutern und Salz verrühren.",
+    "In Gläser schichten: Dressing unten, dann Nudeln, Hähnchen, Mais, Tomaten, Paprika und Salat oben. Vor dem Essen schütteln."
+  ],
+  "notes": "Gurke weggelassen.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 413,
+    "protein": 41,
+    "carbs": 49,
+    "fat": 6,
+    "fiber": 8
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

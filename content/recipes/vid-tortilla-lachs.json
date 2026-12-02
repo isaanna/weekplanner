@@ -1,0 +1,39 @@
+{
+  "title": "Vollkorn-Tortilla mit Lachs",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "gesund",
+    "schnell"
+  ],
+  "servings": 2,
+  "time": "15 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "2 Vollkorn-Tortillas",
+    "200 g Räucherlachs",
+    "150 g Light-Frischkäse",
+    "100 g Skyr",
+    "1 Bio-Zitrone",
+    "100 g Babyspinat",
+    "Dill, Pfeffer"
+  ],
+  "steps": [
+    "Frischkäse mit Skyr, Dill, Zitronenabrieb und Pfeffer verrühren.",
+    "Tortillas damit bestreichen.",
+    "Mit Spinat und Lachs belegen und fest einrollen.",
+    "Halbieren oder in Scheiben schneiden."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 553,
+    "protein": 42,
+    "carbs": 47,
+    "fat": 22,
+    "fiber": 8
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

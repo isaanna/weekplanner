@@ -1,0 +1,38 @@
+{
+  "title": "Schnelle Protein-Pancakes mit Apfel",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 1,
+  "time": "15 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "1 Apfel",
+    "1 Ei",
+    "40 g Haferflocken (fein)",
+    "20 g Proteinpulver Vanille",
+    "80 g Magerquark",
+    "½ TL Backpulver",
+    "Zimt"
+  ],
+  "steps": [
+    "Apfel fein reiben.",
+    "Mit Ei, Haferflocken, Proteinpulver, Quark, Backpulver und Zimt verrühren.",
+    "In einer beschichteten Pfanne mit wenig Öl kleine Pancakes 2 Minuten pro Seite backen."
+  ],
+  "notes": "Banane aus dem Original durch Apfel ersetzt (Allergie).",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 467,
+    "protein": 41,
+    "carbs": 53,
+    "fat": 10,
+    "fiber": 8
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

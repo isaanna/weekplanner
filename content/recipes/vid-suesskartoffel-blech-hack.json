@@ -1,0 +1,41 @@
+{
+  "title": "Süsskartoffel-Blech mit Rinderhack",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "gesund",
+    "viel Gemüse",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "40 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "800 g Süsskartoffeln",
+    "500 g Rinderhack (mager)",
+    "2 Paprika",
+    "1 Dose Kidneybohnen (240 g abgetropft)",
+    "60 g Feta light",
+    "150 g Skyr",
+    "Paprika, Kreuzkümmel, Knoblauch"
+  ],
+  "steps": [
+    "Ofen auf 200 °C vorheizen.",
+    "Süsskartoffeln in Spalten schneiden, mit wenig Öl und Gewürzen aufs Blech geben und 20 Minuten backen.",
+    "Hack mit Paprikawürfeln anbraten und würzen, Bohnen dazugeben.",
+    "Hackmischung aufs Blech geben, Feta darüberbröseln und 10 Minuten weiterbacken.",
+    "Mit Skyr servieren."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 478,
+    "protein": 41,
+    "carbs": 49,
+    "fat": 13,
+    "fiber": 12
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

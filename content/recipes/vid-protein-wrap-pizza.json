@@ -1,0 +1,37 @@
+{
+  "title": "Protein-Wrap-Pizza",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "schnell"
+  ],
+  "servings": 1,
+  "time": "15 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "1 Protein- oder Vollkornwrap",
+    "60 g passierte Tomaten",
+    "30 g Putenschinken",
+    "40 g Light-Mozzarella",
+    "50 g Champignons",
+    "Rucola, Oregano"
+  ],
+  "steps": [
+    "Ofen oder Airfryer auf 200 °C vorheizen.",
+    "Wrap mit passierten Tomaten bestreichen und mit Oregano würzen.",
+    "Mit Schinken, Pilzen und Mozzarella belegen.",
+    "8–10 Minuten backen und mit Rucola belegen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 334,
+    "protein": 24,
+    "carbs": 37,
+    "fat": 10,
+    "fiber": 5
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

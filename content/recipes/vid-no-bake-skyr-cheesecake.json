@@ -1,0 +1,38 @@
+{
+  "title": "Leichter No-Bake-Skyr-Cheesecake",
+  "category": "Desserts",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch"
+  ],
+  "servings": 8,
+  "time": "20 Min. + 4 Std.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "100 g Butterkekse",
+    "40 g leichte Butter",
+    "500 g Skyr",
+    "200 g Light-Frischkäse",
+    "30 g Proteinpulver Vanille",
+    "6 Blatt Gelatine",
+    "Zitronensaft, Süssungsmittel, Beeren"
+  ],
+  "steps": [
+    "Kekse zerbröseln, mit geschmolzener Butter mischen und in eine Springform (20 cm) drücken.",
+    "Gelatine einweichen, ausdrücken und in 3 EL heissem Zitronensaft auflösen.",
+    "Skyr, Frischkäse, Proteinpulver und Süssungsmittel verrühren, Gelatine zügig unterrühren.",
+    "Auf den Boden streichen und mindestens 4 Stunden kühlen. Mit Beeren servieren."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 250,
+    "protein": 30,
+    "carbs": 19,
+    "fat": 6,
+    "fiber": 1
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

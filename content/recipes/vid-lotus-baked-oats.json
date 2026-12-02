@@ -1,0 +1,38 @@
+{
+  "title": "Lotus-Biscoff-Baked-Oats",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch"
+  ],
+  "servings": 1,
+  "time": "25 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "50 g Haferflocken",
+    "25 g Proteinpulver Vanille",
+    "1 Ei",
+    "100 g Skyr",
+    "60 ml Milch (1,5 %)",
+    "1 Lotus-Keks",
+    "10 g Lotus-Aufstrich"
+  ],
+  "steps": [
+    "Ofen auf 180 °C vorheizen.",
+    "Haferflocken, Proteinpulver, Ei, Skyr und Milch verrühren und in eine kleine Form geben.",
+    "Aufstrich in die Mitte setzen, Keks darüberbröseln.",
+    "20 Minuten backen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 440,
+    "protein": 43,
+    "carbs": 40,
+    "fat": 12,
+    "fiber": 5
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

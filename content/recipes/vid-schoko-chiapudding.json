@@ -1,0 +1,37 @@
+{
+  "title": "Schoko-Chia-Pudding in 60 Sekunden",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 1,
+  "time": "2 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "20 g Chiasamen",
+    "150 g Skyr",
+    "100 ml Milch (1,5 %)",
+    "10 g Backkakao",
+    "15 g Proteinpulver Schoko",
+    "15 g Knusper-Granola"
+  ],
+  "steps": [
+    "Chiasamen, Skyr, Milch, Kakao und Proteinpulver kräftig verrühren.",
+    "1 Minute stehen lassen, nochmals rühren (wird mit der Zeit dicker).",
+    "Mit Granola toppen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 336,
+    "protein": 29,
+    "carbs": 32,
+    "fat": 10,
+    "fiber": 10
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

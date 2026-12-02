@@ -1,0 +1,38 @@
+{
+  "title": "Griechischer Auflauf mit Feta",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "45 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "250 g Orzo (Kritharaki)",
+    "500 g Putenhack",
+    "500 g passierte Tomaten",
+    "1 Aubergine",
+    "100 g Feta light",
+    "250 g Skyr",
+    "Oregano, Zimt, Knoblauch"
+  ],
+  "steps": [
+    "Ofen auf 200 °C vorheizen.",
+    "Hack und Auberginenwürfel anbraten, mit Oregano, einer Prise Zimt und Knoblauch würzen.",
+    "Passierte Tomaten, 300 ml Wasser und Orzo (roh) einrühren und in eine Form geben.",
+    "Feta darüberbröseln, 25 Minuten backen und mit Knoblauch-Skyr servieren."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 486,
+    "protein": 44,
+    "carbs": 53,
+    "fat": 11,
+    "fiber": 7
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

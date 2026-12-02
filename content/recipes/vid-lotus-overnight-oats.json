@@ -1,0 +1,38 @@
+{
+  "title": "Lotus-Biscoff-Overnight-Oats",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "meal-prep-tauglich"
+  ],
+  "servings": 1,
+  "time": "5 Min. + über Nacht",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "50 g Haferflocken",
+    "150 g Skyr",
+    "15 g Proteinpulver Vanille",
+    "100 ml Milch (1,5 %)",
+    "10 g Lotus-Aufstrich",
+    "1 Lotus-Keks",
+    "Zimt"
+  ],
+  "steps": [
+    "Haferflocken, Skyr, Proteinpulver, Milch und Zimt verrühren.",
+    "Aufstrich leicht erwärmen und als Schicht daraufgeben, Keks darüberbröseln.",
+    "Über Nacht kalt stellen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 408,
+    "protein": 29,
+    "carbs": 48,
+    "fat": 11,
+    "fiber": 5
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

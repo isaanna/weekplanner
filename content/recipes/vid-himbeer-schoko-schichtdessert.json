@@ -1,0 +1,39 @@
+{
+  "title": "Proteinreiches Himbeer-Schoko-Schichtdessert",
+  "category": "Desserts",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "meal-prep-tauglich"
+  ],
+  "servings": 1,
+  "time": "10 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "250 g Magerquark",
+    "150 g Skyr",
+    "20 g Proteinpulver Schoko",
+    "10 g Backkakao",
+    "150 g Himbeeren (TK)",
+    "2 Butterkekse",
+    "10 g Zartbitterschokolade"
+  ],
+  "steps": [
+    "Quark, Skyr, Proteinpulver und Kakao cremig rühren.",
+    "Himbeeren antauen lassen und leicht zerdrücken.",
+    "Kekse zerbröseln.",
+    "Im Glas schichten: Brösel, Schokocreme, Himbeeren, Creme. Mit geraspelter Schokolade bestreuen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 551,
+    "protein": 50,
+    "carbs": 58,
+    "fat": 13,
+    "fiber": 10
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

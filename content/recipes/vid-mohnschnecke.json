@@ -1,0 +1,38 @@
+{
+  "title": "High-Protein-Mohnschnecke",
+  "category": "Backen",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch"
+  ],
+  "servings": 4,
+  "time": "30 Min. + 1 Std. gehen",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "200 g Dinkelmehl",
+    "150 g Magerquark",
+    "30 g Proteinpulver Vanille",
+    "1 Päckchen Trockenhefe",
+    "60 ml lauwarme Milch",
+    "60 g Mohnback (fertig)",
+    "100 g Skyr + Süssungsmittel für den Guss"
+  ],
+  "steps": [
+    "Mehl, Quark, Proteinpulver, Hefe und Milch zu einem glatten Teig kneten und 1 Stunde gehen lassen.",
+    "Rechteckig ausrollen, Mohnback daraufstreichen, aufrollen und in 4 grosse Schnecken schneiden.",
+    "Bei 180 °C 20 Minuten backen.",
+    "Skyr mit Süssungsmittel verrühren und auf die warmen Schnecken geben."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 381,
+    "protein": 29,
+    "carbs": 55,
+    "fat": 5,
+    "fiber": 5
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

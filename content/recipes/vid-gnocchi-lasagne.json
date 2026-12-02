@@ -1,0 +1,40 @@
+{
+  "title": "Gnocchi-Mealprep-Lasagne",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "meal-prep-tauglich",
+    "einfrierbar"
+  ],
+  "servings": 4,
+  "time": "40 Min.",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "600 g Gnocchi (Kühlregal)",
+    "400 g Rinderhack (mager)",
+    "500 g passierte Tomaten",
+    "250 g Magerquark",
+    "100 ml Milch (1,5 %)",
+    "1 Kugel Light-Mozzarella",
+    "Oregano, Knoblauch, Muskat"
+  ],
+  "steps": [
+    "Ofen auf 200 °C vorheizen.",
+    "Hack anbraten, mit passierten Tomaten und Gewürzen 5 Minuten köcheln.",
+    "Quark mit Milch, Muskat und Salz glatt rühren.",
+    "In einer Form schichten: Gnocchi, Hacksauce, Quarkcreme, wiederholen.",
+    "Mozzarella zerzupfen, darüberlegen und 25 Minuten backen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 461,
+    "protein": 36,
+    "carbs": 54,
+    "fat": 11,
+    "fiber": 5
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

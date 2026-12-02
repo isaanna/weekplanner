@@ -1,0 +1,39 @@
+{
+  "title": "Taco-Bowl mit Putenhack",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "gesund",
+    "viel Gemüse"
+  ],
+  "servings": 4,
+  "time": "25 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "150 g Vollkornreis",
+    "500 g Putenhack",
+    "1 Dose Kidneybohnen (240 g abgetropft)",
+    "½ Eisbergsalat",
+    "250 g Kirschtomaten",
+    "1 Avocado",
+    "150 g Skyr, Tacogewürz"
+  ],
+  "steps": [
+    "Reis kochen.",
+    "Hack anbraten und mit Tacogewürz und etwas Wasser würzen, Bohnen dazugeben.",
+    "Salat in Streifen schneiden, Tomaten halbieren, Avocado würfeln.",
+    "Alles in Schalen anrichten und mit Skyr toppen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 442,
+    "protein": 36,
+    "carbs": 45,
+    "fat": 13,
+    "fiber": 11
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

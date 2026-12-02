@@ -1,0 +1,37 @@
+{
+  "title": "Protein-Schichtdessert mit Himbeeren",
+  "category": "Desserts",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 1,
+  "time": "10 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "150 g Magerquark",
+    "100 g Skyr",
+    "10 g Proteinpulver Vanille",
+    "120 g Himbeeren",
+    "1 Butterkeks",
+    "Süssungsmittel"
+  ],
+  "steps": [
+    "Quark, Skyr, Proteinpulver und Süssungsmittel glatt rühren.",
+    "Himbeeren leicht zerdrücken.",
+    "Im Glas Creme und Himbeeren abwechselnd schichten und mit Keksbröseln bestreuen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 244,
+    "protein": 25,
+    "carbs": 29,
+    "fat": 3,
+    "fiber": 6
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

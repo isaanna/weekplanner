@@ -1,0 +1,39 @@
+{
+  "title": "Low-Calorie Gnocchi-Auflauf mit Gemüse",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "vegetarisch",
+    "viel Gemüse",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "35 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "600 g Gnocchi (Kühlregal)",
+    "500 g passierte Tomaten",
+    "2 Paprika",
+    "1 Zucchini",
+    "250 g Magerquark",
+    "1 Kugel Light-Mozzarella",
+    "Oregano, Knoblauch"
+  ],
+  "steps": [
+    "Ofen auf 200 °C vorheizen.",
+    "Paprika und Zucchini würfeln und mit wenig Öl 5 Minuten anbraten.",
+    "Mit passierten Tomaten, Quark und Gewürzen verrühren und Gnocchi (roh) untermischen.",
+    "In eine Form geben, Mozzarella darüberzupfen und 25 Minuten backen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 424,
+    "protein": 32,
+    "carbs": 56,
+    "fat": 8,
+    "fiber": 8
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

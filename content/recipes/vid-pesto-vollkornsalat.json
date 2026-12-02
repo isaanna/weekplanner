@@ -1,0 +1,39 @@
+{
+  "title": "Pesto-Vollkorn-Nudelsalat mit Hähnchen",
+  "category": "Vorspeisen & Salate",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "Vollkorn",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "20 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "300 g Vollkorn-Penne",
+    "500 g Hähnchenbrust",
+    "60 g grünes Pesto",
+    "200 g Skyr",
+    "250 g Kirschtomaten",
+    "1 Kugel Light-Mozzarella",
+    "Rucola"
+  ],
+  "steps": [
+    "Nudeln kochen und abschrecken.",
+    "Hähnchen würzen, braten und würfeln.",
+    "Pesto mit Skyr verrühren.",
+    "Nudeln, Hähnchen, Tomaten, Mozzarellastücke und Pesto-Skyr mischen und mit Rucola servieren."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 521,
+    "protein": 50,
+    "carbs": 51,
+    "fat": 13,
+    "fiber": 8
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

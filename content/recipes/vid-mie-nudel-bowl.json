@@ -1,0 +1,40 @@
+{
+  "title": "Asiatische Mie-Nudel-Bowl",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "viel Gemüse",
+    "schnell"
+  ],
+  "servings": 4,
+  "time": "25 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "250 g Vollkorn-Mie-Nudeln",
+    "500 g Hähnchenbrust",
+    "2 Paprika",
+    "2 Möhren",
+    "200 g Zuckerschoten",
+    "4 EL Sojasauce (salzarm) + 1 EL Erdnussmus",
+    "Ingwer, Knoblauch, Chili, Limette"
+  ],
+  "steps": [
+    "Nudeln nach Packungsangabe kochen.",
+    "Hähnchen in Streifen anbraten, herausnehmen.",
+    "Gemüse in feinen Streifen 4 Minuten im Wok braten.",
+    "Sojasauce mit Erdnussmus, Ingwer, Knoblauch und Limettensaft verrühren.",
+    "Nudeln, Hähnchen und Sauce dazugeben und durchschwenken."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 429,
+    "protein": 37,
+    "carbs": 50,
+    "fat": 9,
+    "fiber": 8
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

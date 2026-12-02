@@ -1,0 +1,38 @@
+{
+  "title": "Abnehm-Quiche mit Schinken und Lauch",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "50 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "120 g Dinkel-Vollkornmehl",
+    "150 g Magerquark + 4 Eier",
+    "200 g Kochschinken",
+    "2 Stangen Lauch",
+    "150 g Hüttenkäse",
+    "100 ml Milch (1,5 %)",
+    "60 g geriebener Light-Käse, Muskat"
+  ],
+  "steps": [
+    "Mehl mit 100 g Quark, 1 Ei und etwas Salz verkneten, in eine Quicheform drücken und bei 180 °C 10 Minuten vorbacken.",
+    "Lauch in Ringe schneiden und kurz andünsten, Schinken würfeln.",
+    "3 Eier mit restlichem Quark, Hüttenkäse, Milch und Muskat verquirlen.",
+    "Lauch und Schinken auf dem Boden verteilen, Eiermasse darübergiessen, Käse darüber und 30 Minuten backen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 554,
+    "protein": 47,
+    "carbs": 51,
+    "fat": 18,
+    "fiber": 6
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

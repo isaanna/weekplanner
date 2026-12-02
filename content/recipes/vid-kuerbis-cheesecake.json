@@ -1,0 +1,38 @@
+{
+  "title": "High-Protein-Kürbis-Cheesecake",
+  "category": "Desserts",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch"
+  ],
+  "servings": 8,
+  "time": "60 Min. + kühlen",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "300 g Hokkaido (gekocht und püriert)",
+    "500 g Magerquark",
+    "150 g Light-Frischkäse",
+    "3 Eier",
+    "30 g Proteinpulver Vanille",
+    "8 Butterkekse",
+    "Zimt, Ingwer, Muskat, Süssungsmittel"
+  ],
+  "steps": [
+    "Ofen auf 160 °C vorheizen. Kekse zerbröseln und als Boden in eine mit Backpapier ausgelegte Springform drücken.",
+    "Kürbispüree, Quark, Frischkäse, Eier, Proteinpulver, Gewürze und Süssungsmittel glatt rühren.",
+    "Auf den Boden geben und 50 Minuten backen.",
+    "Im Ofen auskühlen lassen und kalt stellen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 280,
+    "protein": 27,
+    "carbs": 25,
+    "fat": 8,
+    "fiber": 2
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

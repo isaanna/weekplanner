@@ -1,0 +1,40 @@
+{
+  "title": "Süsskartoffel-Hackfleisch-Bowl",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "gesund",
+    "viel Gemüse",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "35 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "800 g Süsskartoffeln",
+    "500 g Rinderhack (mager)",
+    "1 Dose Kidneybohnen (240 g abgetropft)",
+    "200 g Mais",
+    "250 g Kirschtomaten",
+    "200 g Skyr",
+    "1 Avocado, Paprika, Kreuzkümmel, Knoblauch"
+  ],
+  "steps": [
+    "Süsskartoffeln würfeln, mit wenig Öl und Paprika mischen und bei 200 °C 25 Minuten backen.",
+    "Hack anbraten, mit Kreuzkümmel und Knoblauch würzen, Bohnen und Mais kurz mitbraten.",
+    "Skyr mit Knoblauch und Salz verrühren.",
+    "Alles in Schalen anrichten, mit Tomaten und Avocado belegen und mit Skyr toppen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 628,
+    "protein": 50,
+    "carbs": 66,
+    "fat": 18,
+    "fiber": 15
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Proteinreicher Salat in 10 Minuten",
+  "category": "Vorspeisen & Salate",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "gesund",
+    "schnell"
+  ],
+  "servings": 2,
+  "time": "10 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "300 g Hähnchenbrustaufschnitt oder gegrilltes Hähnchen",
+    "1 Dose Kidneybohnen (240 g abgetropft)",
+    "200 g Mais",
+    "250 g Kirschtomaten",
+    "100 g Feta light",
+    "150 g Skyr + 1 TL Senf",
+    "Eisbergsalat, Zitronensaft"
+  ],
+  "steps": [
+    "Salat in Streifen schneiden, Tomaten halbieren, Hähnchen in Stücke zupfen.",
+    "Bohnen und Mais abspülen.",
+    "Skyr mit Senf, Zitronensaft und Salz verrühren.",
+    "Alles mischen und Feta darüberbröseln."
+  ],
+  "notes": "Gurke weggelassen.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 483,
+    "protein": 57,
+    "carbs": 44,
+    "fat": 9,
+    "fiber": 12
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

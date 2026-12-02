@@ -1,0 +1,37 @@
+{
+  "title": "Protein-Pancake-Bowl",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch"
+  ],
+  "servings": 1,
+  "time": "25 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "40 g Dinkel-Vollkornmehl",
+    "20 g Proteinpulver Vanille",
+    "1 Ei",
+    "100 g Magerquark",
+    "60 ml Milch (1,5 %)",
+    "½ TL Backpulver",
+    "60 g Heidelbeeren"
+  ],
+  "steps": [
+    "Ofen auf 180 °C vorheizen.",
+    "Alle Zutaten ausser den Beeren glatt rühren und in eine kleine Form geben.",
+    "Beeren darauf verteilen und 20 Minuten backen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 369,
+    "protein": 36,
+    "carbs": 40,
+    "fat": 7,
+    "fiber": 5
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

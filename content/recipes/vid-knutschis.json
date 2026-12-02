@@ -1,0 +1,39 @@
+{
+  "title": "Protein-Knutschis mit Tomatensauce",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "vegetarisch"
+  ],
+  "servings": 4,
+  "time": "40 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "300 g Magerquark",
+    "1 Ei",
+    "150 g Dinkelmehl",
+    "50 g Parmesan",
+    "500 g passierte Tomaten",
+    "100 g Babyspinat",
+    "Knoblauch, Basilikum, Muskat"
+  ],
+  "steps": [
+    "Quark, Ei, Mehl, die Hälfte des Parmesans, Salz und Muskat zu einem weichen Teig verkneten.",
+    "Teig zu Rollen formen und in kleine Stücke (Knutschis) schneiden.",
+    "In siedendem Salzwasser 3–4 Minuten ziehen lassen, bis sie oben schwimmen.",
+    "Passierte Tomaten mit Knoblauch und Basilikum 10 Minuten köcheln, Spinat einrühren.",
+    "Knutschis in der Sauce schwenken und mit restlichem Parmesan bestreuen."
+  ],
+  "notes": "Knutschis sind kleine Quark-Nocken, ähnlich Gnocchi.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 538,
+    "protein": 38,
+    "carbs": 67,
+    "fat": 13,
+    "fiber": 6
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

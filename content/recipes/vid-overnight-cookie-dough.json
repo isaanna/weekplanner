@@ -1,0 +1,37 @@
+{
+  "title": "Proteinreicher Overnight Cookie Dough",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "meal-prep-tauglich"
+  ],
+  "servings": 1,
+  "time": "5 Min. + über Nacht",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "30 g Haferflocken (fein)",
+    "150 g Skyr",
+    "15 g Proteinpulver Vanille",
+    "10 g Erdnussmus",
+    "40 ml Milch (1,5 %)",
+    "8 g Zartbitter-Schokodrops"
+  ],
+  "steps": [
+    "Alles bis auf die Schokodrops cremig verrühren.",
+    "Schokodrops unterheben.",
+    "Über Nacht kalt stellen und wie Keksteig löffeln."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 233,
+    "protein": 35,
+    "carbs": 10,
+    "fat": 6,
+    "fiber": 3
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

@@ -1,0 +1,37 @@
+{
+  "title": "High-Protein Kinder Pingui",
+  "category": "Desserts",
+  "tags": [
+    "süss",
+    "vegetarisch"
+  ],
+  "servings": 6,
+  "time": "30 Min. + 2 Std. kühlen",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "2 Eier",
+    "40 g Dinkelmehl",
+    "20 g Backkakao",
+    "30 g Proteinpulver Schoko",
+    "250 g Magerquark",
+    "100 g Light-Frischkäse",
+    "40 g Zartbitterschokolade, Süssungsmittel"
+  ],
+  "steps": [
+    "Ofen auf 180 °C vorheizen. Eier mit Süssungsmittel schaumig schlagen, Mehl, Kakao und Proteinpulver unterheben.",
+    "Dünn auf ein Blech (ca. 20 × 30 cm) streichen und 8 Minuten backen, auskühlen lassen und halbieren.",
+    "Quark mit Frischkäse und Süssungsmittel verrühren und auf eine Hälfte streichen, zweite Hälfte darauf.",
+    "Schokolade schmelzen, darüberstreichen, 2 Stunden kühlen und in 6 Riegel schneiden."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 242,
+    "protein": 18,
+    "carbs": 20,
+    "fat": 10,
+    "fiber": 3
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

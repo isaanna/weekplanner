@@ -1,0 +1,38 @@
+{
+  "title": "Carrot-Cake-Overnight-Oats",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "meal-prep-tauglich"
+  ],
+  "servings": 1,
+  "time": "10 Min. + über Nacht",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "50 g Haferflocken",
+    "1 Möhre",
+    "150 g Skyr",
+    "20 g Proteinpulver Vanille",
+    "100 ml Milch (1,5 %)",
+    "10 g Walnüsse",
+    "Zimt, Muskat"
+  ],
+  "steps": [
+    "Möhre fein raspeln.",
+    "Mit Haferflocken, Skyr, Proteinpulver, Milch und Gewürzen verrühren.",
+    "Über Nacht kalt stellen, mit gehackten Walnüssen servieren."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 467,
+    "protein": 47,
+    "carbs": 47,
+    "fat": 10,
+    "fiber": 8
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

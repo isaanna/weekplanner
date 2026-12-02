@@ -1,0 +1,38 @@
+{
+  "title": "Hähnchen-Kebab-Spiesse mit Skyr-Dip",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "low carb",
+    "gesund"
+  ],
+  "servings": 4,
+  "time": "30 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "600 g Hähnchenbrust",
+    "2 Paprika",
+    "250 g Kirschtomaten",
+    "250 g Skyr",
+    "1 Bio-Zitrone",
+    "Knoblauch, Paprika, Kreuzkümmel, Oregano"
+  ],
+  "steps": [
+    "Hähnchen würfeln, mit Zitronensaft, 2 EL Skyr und den Gewürzen marinieren.",
+    "Paprika in Stücke schneiden und abwechselnd mit Hähnchen und Tomaten auf Spiesse stecken.",
+    "Im Airfryer bei 200 °C 12–14 Minuten oder im Ofen 20 Minuten garen.",
+    "Restlichen Skyr mit Knoblauch, Zitronenabrieb und Salz verrühren und dazu servieren."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 303,
+    "protein": 45,
+    "carbs": 20,
+    "fat": 5,
+    "fiber": 3
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Apfelkuchen-Schichtdessert",
+  "category": "Desserts",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "meal-prep-tauglich"
+  ],
+  "servings": 2,
+  "time": "15 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "2 Äpfel",
+    "300 g Magerquark",
+    "150 g Skyr",
+    "25 g Proteinpulver Vanille",
+    "4 Butterkekse",
+    "10 g Mandelblättchen",
+    "Zimt, Süssungsmittel"
+  ],
+  "steps": [
+    "Äpfel würfeln und mit Zimt und 3 EL Wasser 6 Minuten weich dünsten.",
+    "Quark, Skyr, Proteinpulver und Süssungsmittel cremig rühren.",
+    "Kekse zerbröseln und Mandeln in der Pfanne rösten.",
+    "Im Glas schichten: Brösel, Creme, Äpfel, Creme, Mandeln."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 468,
+    "protein": 44,
+    "carbs": 53,
+    "fat": 9,
+    "fiber": 6
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Herbstlicher Pilz-Spinat-Auflauf mit Hähnchen",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "low carb",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "40 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "600 g Hähnchenbrust",
+    "500 g Champignons",
+    "300 g Babyspinat",
+    "200 g Light-Frischkäse",
+    "200 ml Milch (1,5 %)",
+    "60 g geriebener Light-Käse",
+    "Knoblauch, Thymian, Muskat"
+  ],
+  "steps": [
+    "Ofen auf 200 °C vorheizen.",
+    "Hähnchen würfeln und in eine Form geben.",
+    "Pilze in Scheiben anbraten, Spinat zusammenfallen lassen und beides darauf verteilen.",
+    "Frischkäse mit Milch und Gewürzen glatt rühren und darübergiessen.",
+    "Mit Käse bestreuen und 25 Minuten backen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 395,
+    "protein": 58,
+    "carbs": 12,
+    "fat": 13,
+    "fiber": 4
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

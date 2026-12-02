@@ -1,0 +1,38 @@
+{
+  "title": "Karottenkuchen-Bowl",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch"
+  ],
+  "servings": 1,
+  "time": "25 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "1 Möhre",
+    "50 g Haferflocken",
+    "25 g Proteinpulver Vanille",
+    "1 Ei",
+    "60 ml Milch (1,5 %)",
+    "60 g Light-Frischkäse + 1 TL Honig",
+    "Zimt, Muskat, ½ TL Backpulver"
+  ],
+  "steps": [
+    "Ofen auf 180 °C vorheizen.",
+    "Möhre fein raspeln und mit Haferflocken, Proteinpulver, Ei, Milch, Backpulver und Gewürzen verrühren.",
+    "In eine kleine Form geben und 20 Minuten backen.",
+    "Frischkäse mit Honig verrühren und als Frosting daraufgeben."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 426,
+    "protein": 42,
+    "carbs": 40,
+    "fat": 11,
+    "fiber": 7
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Einfacher Karottenkuchen mit Frischkäse-Topping",
+  "category": "Desserts",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch"
+  ],
+  "servings": 4,
+  "time": "45 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "250 g Möhren",
+    "100 g Haferflocken (fein)",
+    "3 Eier",
+    "40 g Proteinpulver Vanille",
+    "250 g Magerquark",
+    "150 g Light-Frischkäse",
+    "Zimt, Backpulver, Süssungsmittel"
+  ],
+  "steps": [
+    "Ofen auf 180 °C vorheizen.",
+    "Möhren raspeln und mit Haferflocken, Eiern, Proteinpulver, 100 g Quark, Zimt und Backpulver verrühren.",
+    "In eine kleine Form geben und 30 Minuten backen.",
+    "Restlichen Quark mit Frischkäse und Süssungsmittel verrühren und auf den kalten Kuchen streichen."
+  ],
+  "notes": "Grosse Portion (¼ Kuchen).",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 508,
+    "protein": 53,
+    "carbs": 47,
+    "fat": 12,
+    "fiber": 6
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Protein-Schokoladeneis",
+  "category": "Desserts",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch"
+  ],
+  "servings": 2,
+  "time": "10 Min. + 4 Std.",
+  "shelfLifeDays": 14,
+  "ingredients": [
+    "400 g Skyr",
+    "30 g Proteinpulver Schoko",
+    "15 g Backkakao",
+    "100 ml Milch (1,5 %)",
+    "20 g Zartbitterschokolade",
+    "Süssungsmittel"
+  ],
+  "steps": [
+    "Skyr, Proteinpulver, Kakao, Milch und Süssungsmittel glatt rühren.",
+    "Gehackte Schokolade unterheben.",
+    "In eine flache Dose füllen und 4 Stunden einfrieren, in der ersten Stunde zweimal durchrühren.",
+    "Vor dem Servieren 10 Minuten antauen lassen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 260,
+    "protein": 32,
+    "carbs": 20,
+    "fat": 6,
+    "fiber": 3
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

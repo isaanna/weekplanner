@@ -1,0 +1,39 @@
+{
+  "title": "Proteinreicher Marmorkuchen",
+  "category": "Backen",
+  "tags": [
+    "süss",
+    "vegetarisch",
+    "einfrierbar"
+  ],
+  "servings": 16,
+  "time": "60 Min.",
+  "shelfLifeDays": 5,
+  "ingredients": [
+    "200 g Dinkelmehl",
+    "50 g Proteinpulver Vanille",
+    "4 Eier",
+    "250 g Magerquark",
+    "80 g Erythrit",
+    "15 g Backkakao",
+    "1 Päckchen Backpulver"
+  ],
+  "steps": [
+    "Ofen auf 175 °C vorheizen, Kastenform auslegen.",
+    "Eier mit Erythrit schaumig schlagen, Quark unterrühren, Mehl, Proteinpulver und Backpulver unterheben.",
+    "Ein Drittel des Teigs mit Kakao und 2 EL Wasser verrühren.",
+    "Hellen und dunklen Teig abwechselnd einfüllen und mit einer Gabel marmorieren.",
+    "45 Minuten backen."
+  ],
+  "notes": "Portion = 1 Scheibe.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 93,
+    "protein": 8,
+    "carbs": 11,
+    "fat": 2,
+    "fiber": 1
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Kalorienarme Zitronen-Mohn-Tarte",
+  "category": "Desserts",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch"
+  ],
+  "servings": 4,
+  "time": "50 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "100 g Haferflocken (fein)",
+    "1 Ei + 2 Eier",
+    "500 g Magerquark",
+    "250 g Skyr",
+    "30 g Proteinpulver Vanille",
+    "1 Bio-Zitrone",
+    "15 g Mohn, Süssungsmittel"
+  ],
+  "steps": [
+    "Ofen auf 180 °C vorheizen. Haferflocken mit 1 Ei und etwas Süssungsmittel zu einem Boden verkneten und in eine Tarteform drücken. 8 Minuten vorbacken.",
+    "Quark, Skyr, 2 Eier, Proteinpulver, Zitronenabrieb und -saft, Mohn und Süssungsmittel verrühren.",
+    "Auf den Boden geben und 30 Minuten backen.",
+    "Auskühlen lassen und kalt servieren."
+  ],
+  "notes": "Grosse Portion (¼ Tarte). Als Dessert auf 8 Stücke teilen.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 532,
+    "protein": 55,
+    "carbs": 51,
+    "fat": 12,
+    "fiber": 5
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

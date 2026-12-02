@@ -1,0 +1,38 @@
+{
+  "title": "Schüttel-Pizza aus dem Ofen",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "low carb"
+  ],
+  "servings": 4,
+  "time": "30 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "6 Eier",
+    "250 g Magerquark",
+    "50 g Dinkelmehl",
+    "100 g Putenschinkenwürfel",
+    "1 Paprika",
+    "200 g Champignons",
+    "80 g geriebener Light-Käse, Oregano"
+  ],
+  "steps": [
+    "Ofen auf 200 °C vorheizen, Blech mit Backpapier auslegen.",
+    "Eier, Quark, Mehl und Gewürze in einer Dose kräftig schütteln.",
+    "Paprika und Pilze klein schneiden.",
+    "Teig aufs Blech giessen, mit Gemüse, Schinken und Käse belegen und 20 Minuten backen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 297,
+    "protein": 33,
+    "carbs": 14,
+    "fat": 12,
+    "fiber": 3
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

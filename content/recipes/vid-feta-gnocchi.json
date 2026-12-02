@@ -1,0 +1,38 @@
+{
+  "title": "Feta-Gnocchi Mealprep",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "35 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "600 g Gnocchi (Kühlregal)",
+    "400 g Hähnchenbrust",
+    "150 g Feta light",
+    "400 g Kirschtomaten",
+    "2 Paprika",
+    "100 g Babyspinat",
+    "Oregano, Knoblauch, Chili"
+  ],
+  "steps": [
+    "Ofen auf 200 °C vorheizen.",
+    "Tomaten, Paprikastücke und gewürfeltes Hähnchen in eine Form geben, Feta in die Mitte legen, würzen und mit wenig Öl beträufeln.",
+    "25 Minuten backen.",
+    "Feta zerdrücken, Gnocchi in einer Pfanne goldbraun braten und mit dem Spinat unterheben."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 442,
+    "protein": 44,
+    "carbs": 46,
+    "fat": 9,
+    "fiber": 5
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Chia-Pudding mit Skyr und Apfel",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "meal-prep-tauglich"
+  ],
+  "servings": 1,
+  "time": "5 Min. + über Nacht",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "25 g Chiasamen",
+    "150 ml Milch (1,5 %)",
+    "200 g Skyr",
+    "1 Apfel",
+    "10 g Haselnüsse",
+    "Zimt"
+  ],
+  "steps": [
+    "Chiasamen mit Milch und Zimt verrühren und über Nacht quellen lassen.",
+    "Skyr unterrühren.",
+    "Apfel würfeln und mit gehackten Haselnüssen darauf geben."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 375,
+    "protein": 34,
+    "carbs": 35,
+    "fat": 11,
+    "fiber": 13
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

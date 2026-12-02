@@ -1,0 +1,38 @@
+{
+  "title": "Gnocchi-Bowl mit Hähnchen und Pesto",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "30 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "600 g Gnocchi (Kühlregal)",
+    "600 g Hähnchenbrust",
+    "250 g Kirschtomaten",
+    "200 g grüne Bohnen",
+    "50 g grünes Pesto",
+    "150 g Skyr",
+    "Rucola, Knoblauch"
+  ],
+  "steps": [
+    "Gnocchi in wenig Öl goldbraun braten.",
+    "Hähnchen würfeln und anbraten, Bohnen 6 Minuten kochen.",
+    "Pesto mit Skyr verrühren.",
+    "Gnocchi, Hähnchen, Bohnen, Tomaten und Rucola in Schalen anrichten und mit Pesto-Skyr toppen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 550,
+    "protein": 53,
+    "carbs": 58,
+    "fat": 12,
+    "fiber": 6
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

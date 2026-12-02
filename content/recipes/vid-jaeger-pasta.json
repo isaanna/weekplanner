@@ -1,0 +1,40 @@
+{
+  "title": "Protein-Jäger-Pasta",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "Vollkorn",
+    "schnell"
+  ],
+  "servings": 4,
+  "time": "25 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "300 g Vollkorn-Spaghetti",
+    "400 g Schweinefilet",
+    "500 g Champignons",
+    "200 ml Cremefine 7 %",
+    "100 g Light-Frischkäse",
+    "1 EL Tomatenmark",
+    "Paprika, Thymian, Petersilie"
+  ],
+  "steps": [
+    "Pasta kochen.",
+    "Schweinefilet in Streifen schneiden und in wenig Öl scharf anbraten, herausnehmen.",
+    "Champignons kräftig anbraten, Tomatenmark kurz mitrösten.",
+    "Cremefine, Frischkäse und 100 ml Nudelwasser einrühren, Fleisch zurückgeben.",
+    "Pasta untermischen und mit Petersilie servieren."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 426,
+    "protein": 47,
+    "carbs": 39,
+    "fat": 9,
+    "fiber": 9
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

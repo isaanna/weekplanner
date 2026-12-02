@@ -1,0 +1,39 @@
+{
+  "title": "Hähnchenauflauf mit Vollkornnudeln",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "Vollkorn",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "40 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "250 g Vollkorn-Fusilli",
+    "500 g Hähnchenbrust",
+    "500 g passierte Tomaten",
+    "200 g TK-Erbsen",
+    "1 Paprika",
+    "150 g Light-Frischkäse",
+    "60 g geriebener Light-Käse, Oregano"
+  ],
+  "steps": [
+    "Ofen auf 200 °C vorheizen. Nudeln 2 Minuten kürzer kochen.",
+    "Hähnchen würfeln und mit Paprika anbraten.",
+    "Passierte Tomaten und Frischkäse einrühren, Erbsen dazugeben.",
+    "Mit den Nudeln mischen, in eine Form geben, mit Käse bestreuen und 20 Minuten backen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 409,
+    "protein": 42,
+    "carbs": 44,
+    "fat": 7,
+    "fiber": 9
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

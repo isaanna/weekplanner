@@ -1,0 +1,37 @@
+{
+  "title": "High-Protein-Lotus-Crumble-Cookies",
+  "category": "Backen",
+  "tags": [
+    "süss",
+    "vegetarisch"
+  ],
+  "servings": 10,
+  "time": "25 Min.",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "80 g Haferflocken (fein)",
+    "40 g Proteinpulver Vanille",
+    "1 Ei",
+    "40 g Skyr",
+    "30 g Lotus-Aufstrich",
+    "3 Lotus-Kekse",
+    "1 TL Backpulver"
+  ],
+  "steps": [
+    "Ofen auf 180 °C vorheizen.",
+    "Haferflocken, Proteinpulver, Ei, Skyr, die Hälfte des Aufstrichs und Backpulver verkneten.",
+    "10 dicke Cookies formen und 10–12 Minuten backen.",
+    "Abkühlen lassen, mit restlichem Aufstrich bestreichen und Kekse darüberbröseln."
+  ],
+  "notes": "Portion = 1 Cookie.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 172,
+    "protein": 12,
+    "carbs": 18,
+    "fat": 6,
+    "fiber": 2
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Zuckerfreies Knusper-Granola",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "vegan",
+    "vegetarisch",
+    "Vollkorn",
+    "meal-prep-tauglich"
+  ],
+  "servings": 10,
+  "time": "30 Min.",
+  "shelfLifeDays": 21,
+  "ingredients": [
+    "250 g Haferflocken",
+    "60 g Mandeln (gehackt)",
+    "40 g Kürbiskerne",
+    "30 g Leinsamen",
+    "1 Apfel (gerieben)",
+    "2 EL Kokosöl (geschmolzen)",
+    "Zimt, 1 Prise Salz"
+  ],
+  "steps": [
+    "Ofen auf 160 °C vorheizen.",
+    "Alle Zutaten gut vermengen und flach auf einem Blech mit Backpapier verteilen.",
+    "25 Minuten backen, nach der Hälfte wenden.",
+    "Vollständig auskühlen lassen (wird dann knusprig) und luftdicht lagern."
+  ],
+  "notes": "Portion = 40 g. Statt Datteln oder Zucker süsst der Apfel. Hält luftdicht 3 Wochen.",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 181,
+    "protein": 6,
+    "carbs": 21,
+    "fat": 8,
+    "fiber": 4
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

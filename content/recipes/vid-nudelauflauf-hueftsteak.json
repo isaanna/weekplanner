@@ -1,0 +1,38 @@
+{
+  "title": "Protein-Nudelauflauf mit Hüftsteak",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "40 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "300 g Vollkorn-Penne",
+    "500 g Rinderhüftsteak",
+    "300 g Champignons",
+    "2 Paprika",
+    "250 g Magerquark + 200 ml Milch (1,5 %)",
+    "60 g geriebener Light-Käse",
+    "Paprika, Knoblauch, Thymian"
+  ],
+  "steps": [
+    "Ofen auf 200 °C vorheizen. Pasta 2 Minuten kürzer als angegeben kochen.",
+    "Steak in Streifen schneiden und scharf anbraten, herausnehmen. Pilze und Paprika anbraten.",
+    "Quark mit Milch und Gewürzen glatt rühren.",
+    "Pasta, Fleisch, Gemüse und Quarksosse mischen, in eine Form geben, mit Käse bestreuen und 15 Minuten backen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 508,
+    "protein": 58,
+    "carbs": 51,
+    "fat": 8,
+    "fiber": 9
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

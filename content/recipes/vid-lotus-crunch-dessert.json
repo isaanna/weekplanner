@@ -1,0 +1,37 @@
+{
+  "title": "Lotus-Crunch-Dessert",
+  "category": "Desserts",
+  "tags": [
+    "süss",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 2,
+  "time": "10 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "250 g Magerquark",
+    "150 g Skyr",
+    "20 g Lotus-Aufstrich",
+    "4 Lotus-Kekse",
+    "20 g Cornflakes (ungesüsst)",
+    "Zimt, Süssungsmittel"
+  ],
+  "steps": [
+    "Quark, Skyr, Süssungsmittel und Zimt cremig rühren.",
+    "Aufstrich leicht erwärmen.",
+    "Kekse und Cornflakes grob zerbröseln.",
+    "Creme in Gläser füllen, mit Aufstrich beträufeln und mit dem Crunch bestreuen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 323,
+    "protein": 25,
+    "carbs": 36,
+    "fat": 9,
+    "fiber": 1
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

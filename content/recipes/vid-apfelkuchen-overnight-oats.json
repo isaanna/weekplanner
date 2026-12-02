@@ -1,0 +1,38 @@
+{
+  "title": "Apfelkuchen-Overnight-Oats",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "meal-prep-tauglich"
+  ],
+  "servings": 1,
+  "time": "10 Min. + über Nacht",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "50 g Haferflocken",
+    "1 Apfel",
+    "150 g Skyr",
+    "20 g Proteinpulver Vanille",
+    "100 ml Milch (1,5 %)",
+    "1 Butterkeks",
+    "Zimt"
+  ],
+  "steps": [
+    "Apfel würfeln und mit Zimt und etwas Wasser 4 Minuten dünsten.",
+    "Haferflocken, Skyr, Proteinpulver und Milch verrühren.",
+    "Im Glas mit den Äpfeln schichten, Keks darüberbröseln und über Nacht kalt stellen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 441,
+    "protein": 40,
+    "carbs": 54,
+    "fat": 7,
+    "fiber": 8
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}

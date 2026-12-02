@@ -1,0 +1,38 @@
+{
+  "title": "Schnelle Apfelstrudel-Bowl",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch"
+  ],
+  "servings": 1,
+  "time": "20 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "1 Apfel",
+    "40 g Haferflocken",
+    "150 g Magerquark",
+    "20 g Proteinpulver Vanille",
+    "10 g Rosinen",
+    "10 g Mandelblättchen",
+    "Zimt"
+  ],
+  "steps": [
+    "Apfel würfeln und mit Zimt und 2 EL Wasser 5 Minuten weich dünsten.",
+    "Haferflocken in einer Pfanne ohne Fett mit den Mandeln goldbraun rösten.",
+    "Quark mit Proteinpulver verrühren.",
+    "Quarkcreme, warme Äpfel, Rosinen und Knusperhafer in eine Schale schichten."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version nach einem Rezeptnamen aus Femify)",
+  "nutrition": {
+    "kcal": 449,
+    "protein": 40,
+    "carbs": 50,
+    "fat": 10,
+    "fiber": 8
+  },
+  "createdAt": 1796210257573,
+  "updatedAt": 1796210257573
+}
