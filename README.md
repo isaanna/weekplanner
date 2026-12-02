@@ -21,6 +21,7 @@ Die App ist eine einzelne HTML-Seite, die als Artifact auf claude.ai läuft:
 - **WhatsApp / E-Mail:** Text kopieren → „+ Rezept einfügen“ → einfügen → „Mit Claude ordnen“.
 - **Instagram / Website:** Link ins Feld „Link zum Original“ eintragen und zusätzlich die Bildunterschrift einfügen oder Screenshots hochladen. Die Seite kann fremde Webseiten nicht selbst öffnen; der Link wird als Quelle gespeichert.
 - **Foto:** Kochbuchseite, Zettel oder Screenshot hochladen.
+- **Sammel-Import:** „+ Rezept einfügen“ → „Sammel-Import öffnen“ → viele Screenshots auf einmal wählen. Claude erkennt alle Rezepte, du hakst ab, welche ins Kochbuch sollen. Doppelte sind nicht vorausgewählt.
 - **Über Claude im Chat:** Rezepte schicken, Claude trägt sie direkt in die Datenbank ein.
 
 ## Einkaufsliste in Bring!

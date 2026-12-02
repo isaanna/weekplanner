@@ -281,3 +281,7 @@ Aktueller Inhalt: 83 Rezepte (20 Frühstück, 50 Hauptgerichte, 10 Snacks, 3 eig
 - [x] Weitergabe: Übersicht „Funktionen dieser App“ mit Reparatur-Satz, Foto-Knöpfe bei fehlender Freigabe sichtbar mit Erklärung, Anleitung mit exakten Freigaben
 - [x] Fotoassistent: Korrektur nach der Erkennung (Bestandteile ändern, Korrektursatz) und Neuberechnung der Nährwerte
 - [x] Alle Rezepte in Schweizer Schreibweise (ss statt ß), Schlagwort „süss“, Regel für neue Rezepte in App und CLAUDE.md
+
+# Runde 12 – Rezepte in Mengen übernehmen
+- [x] 36 Rezepte aus Rezepte.docx (Femify-Screenshots) als einzelne Rezepte eingetragen: Zwiebeln, Lauchzwiebeln und Gurke weggelassen bzw. ersetzt und in den Notizen vermerkt, kcal/Eiweiss aus der Vorlage, übrige Nährwerte geschätzt
+- [x] Sammel-Import: viele Screenshots auf einmal hochladen, Claude ordnet die Bilder den Rezepten zu (auch über Paketgrenzen hinweg), Liste zum Abhaken, Doppelte werden erkannt und nicht vorausgewählt

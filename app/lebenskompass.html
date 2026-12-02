@@ -129,6 +129,18 @@ fieldset { border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px
 legend { font-family: var(--ui); font-size: 0.9rem; color: var(--muted); padding: 0 4px; }
 .drop { border: 2px dashed var(--line); border-radius: 8px; padding: 16px; display: grid; gap: 10px; background: var(--paper); }
 .drop.over { border-color: var(--accent); }
+.bulkhint { margin-top: 14px; display: grid; gap: 10px; justify-items: start; }
+.bulklist { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 0; }
+.bulklist > li { border-bottom: 1px solid var(--line); padding: 10px 0; }
+.bulklist > li.saved { opacity: .7; }
+.bulkrow { display: flex; gap: 10px; align-items: flex-start; }
+.bulkrow input { width: 20px; height: 20px; margin-top: 2px; flex: none; accent-color: #5A473A; }
+.bulklist .hint { margin: 4px 0 0 30px; }
+.bulkrow label { display: block; margin: 0; font-weight: normal; }
+.bulkrow label .hint { margin: 0; display: inline; }
+.bulklist .hint.warn { color: #79685A; font-weight: 600; }
+.bulklist details { margin: 6px 0 0 30px; font-size: .92em; }
+.bulklist summary { cursor: pointer; color: #6B5747; }
 .drop textarea, .drop input { background: var(--page) !important; }
 input, textarea, select { background-color: var(--page); }
 .row-inline select, .row-inline input { border-color: var(--herb) !important; }
@@ -459,7 +471,7 @@ ol.steps li { gap: 12px; }
     editProfile: null, settingsMsg: "",
   };
   let downloads = null, cycleCol = null, userId = null;
-  let db = null, col = null, plansCol = null, profCol = null, trackCol = null, sample = null, imagesOk = false, unsubTrack = null;
+  let db = null, col = null, plansCol = null, profCol = null, trackCol = null, sample = null, imagesOk = false, imgMax = 4, unsubTrack = null;
 
   const $ = (id) => document.getElementById(id);
   function h(tag, attrs, ...kids) {
@@ -935,6 +947,9 @@ ${JSON.stringify({ title: r.title, servings: r.servings, ingredients: r.ingredie
         if (e.dataTransfer.files.length && imagesOk) { files.files = e.dataTransfer.files; tidy(files); }
         else { const t = e.dataTransfer.getData("text"); if (t) { if (/^https:\/\//.test(t.trim())) { d.link = t.trim(); $("f-link").value = d.link; } else { d.raw = t; $("f-raw").value = t; } } } });
       wrap.append(drop, h("p", { class: "hint" }, "Prüfe danach die Felder und korrigiere, was nicht passt."));
+      if (imagesOk) wrap.append(h("div", { class: "panel bulkhint" },
+        h("p", { class: "hint", style: "margin:0" }, "Viele Screenshots auf einmal, z. B. aus einer anderen Rezept-App? Der Sammel-Import erkennt mehrere Rezepte in einem Durchgang."),
+        h("button", { class: "btn", type: "button", onclick: startBulk }, "Sammel-Import öffnen")));
     } else {
       wrap.append(field("Link zum Original (optional)", "link", { type: "url" }));
     }
@@ -993,6 +1008,123 @@ ${d.raw || "(kein Text – siehe Bilder)"}`;
       S.status = "Fertig sortiert. Prüfe die Felder und trage es ins Buch ein."; S.statusErr = false;
     } catch (e) { S.statusErr = true; S.status = errText(e, "Das Rezept ließ sich nicht automatisch ordnen. Fülle die Felder bitte selbst aus."); }
     S.busy = false; renderMain();
+  }
+
+  // ---------- Sammel-Import (viele Screenshots → mehrere Rezepte) ----------
+  const normTitle = (t) => str(t).toLowerCase().replace(/ß/g, "ss").replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue")
+    .replace(/\bprotein\b|\bhigh\b/g, "").replace(/[^a-z0-9]/g, "");
+  function dupOf(title, extra) {
+    const n = normTitle(title); if (n.length < 3) return null;
+    const hit = [...S.recipes, ...(extra || [])].find(r => { const m = normTitle(r.title); return m && (m === n || (Math.min(m.length, n.length) >= 8 && (m.includes(n) || n.includes(m)))); });
+    return hit ? hit.title : null;
+  }
+  function startBulk() { S.view = "book"; S.mode = "bulk"; S.bulk = { files: [], items: [], running: false, done: 0, status: "", err: false, saved: 0 }; setHash("rezepte"); render(); }
+  function renderBulk(sh) {
+    const B = S.bulk || (S.bulk = { files: [], items: [], running: false, done: 0, status: "", err: false, saved: 0 });
+    const wrap = h("div", { class: "form" });
+    wrap.append(h("div", { class: "eyebrow" }, "Sammel-Import"),
+      h("h2", { class: "title", style: "margin:4px 0 8px" }, "Viele Rezepte auf einmal"),
+      h("p", { class: "lead" }, "Wähle alle Screenshots aus (z. B. pro Rezept einen von den Zutaten und einen von der Zubereitung, in der richtigen Reihenfolge). Claude ordnet die Bilder den Rezepten zu, beachtet deine Regeln und zeigt dir eine Liste zum Abhaken."));
+    if (!sample || !imagesOk) { wrap.append(h("p", { class: "status err" }, "Bilder lesen ist in dieser Ansicht nicht verfügbar. Prüfe unter „Profil & Regeln“ → „Funktionen dieser App“.")); sh.append(backLink("Zurück", () => { S.mode = "read"; render(); }), wrap); return; }
+    const files = h("input", { type: "file", id: "b-img", accept: "image/*", multiple: true, disabled: B.running,
+      onchange: (e) => { B.files = [...e.target.files].sort((a, b) => a.name.localeCompare(b.name, "de", { numeric: true })); B.items = []; B.done = 0; B.saved = 0; B.status = ""; renderMain(); } });
+    const drop = h("div", { class: "drop" },
+      h("label", { for: "b-img" }, "Screenshots auswählen (Mediathek oder Dateien, mehrere möglich)", files),
+      h("p", { class: "hint" }, B.files.length ? `${B.files.length} ${B.files.length === 1 ? "Bild" : "Bilder"} ausgewählt. Sie werden nach Dateiname sortiert und in Paketen zu ${imgMax} Bildern gelesen.` : "Noch keine Bilder ausgewählt."),
+      h("div", { class: "row-inline" },
+        h("button", { class: "btn primary", type: "button", disabled: B.running || !B.files.length, onclick: runBulk }, B.running ? `Claude liest … ${B.done}/${B.files.length}` : (B.items.length ? "Nochmals erkennen" : "Rezepte erkennen")),
+        B.running ? h("button", { class: "btn", type: "button", onclick: () => { B.stop = true; } }, "Anhalten") : null),
+      h("p", { class: `status${B.err ? " err" : ""}`, role: "status" }, B.status));
+    wrap.append(drop);
+    if (B.items.length) {
+      const sel = B.items.filter(it => it.on && !it.saved);
+      wrap.append(h("div", { class: "trackhead", style: "margin-top:18px" },
+        h("h3", { class: "sec", style: "margin:0" }, `${B.items.length} ${B.items.length === 1 ? "Rezept" : "Rezepte"} erkannt`),
+        h("div", { class: "row-inline" },
+          h("button", { class: "btn small", type: "button", onclick: () => { B.items.forEach(it => { if (!it.saved) it.on = !it.dup; }); renderMain(); } }, "Alle neuen wählen"),
+          h("button", { class: "btn small", type: "button", onclick: () => { B.items.forEach(it => { it.on = false; }); renderMain(); } }, "Keine"))));
+      wrap.append(h("ul", { class: "bulklist" }, B.items.map((it, i) => {
+        const n = it.rec.nutrition || {};
+        const cb = h("input", { type: "checkbox", id: "b-" + i, checked: it.on, disabled: it.saved || B.running, onchange: (e) => { it.on = e.target.checked; renderMain(); } });
+        return h("li", { class: it.saved ? "saved" : "" },
+          h("div", { class: "bulkrow" }, cb,
+            h("label", { for: "b-" + i },
+              h("strong", null, it.rec.title),
+              h("span", { class: "hint" }, ` · ${it.rec.category}${n.kcal ? ` · ${n.kcal} kcal · ${n.protein || 0} g Eiweiss pro Portion` : ""}${it.rec.servings ? ` · ${it.rec.servings} Portionen` : ""}`))),
+          it.saved ? h("p", { class: "hint ok" }, "✓ Im Kochbuch") : null,
+          it.dup ? h("p", { class: "hint warn" }, `Schon im Kochbuch: „${it.dup}“. Wird übersprungen, ausser du hakst es an.`) : null,
+          it.rec.notes ? h("p", { class: "hint" }, it.rec.notes) : null,
+          h("details", null, h("summary", null, `${it.rec.ingredients.length} Zutaten, ${it.rec.steps.length} Schritte`),
+            h("ul", null, it.rec.ingredients.map(x => h("li", null, x))),
+            h("ol", null, it.rec.steps.map(x => h("li", null, x)))));
+      })));
+      wrap.append(h("div", { class: "actions" },
+        h("button", { class: "btn primary", type: "button", disabled: B.running || !sel.length, onclick: saveBulk }, `${sel.length} ${sel.length === 1 ? "Rezept" : "Rezepte"} ins Kochbuch`),
+        B.saved ? h("span", { class: "hint ok" }, `${B.saved} eingetragen.`) : null));
+    }
+    sh.append(backLink("Zurück", () => { S.mode = "read"; S.bulk = null; render(); }), wrap);
+  }
+  async function runBulk() {
+    const B = S.bulk; if (!B || !B.files.length || B.running) return;
+    B.running = true; B.stop = false; B.items = []; B.done = 0; B.saved = 0; B.err = false; B.status = "Claude liest die ersten Bilder …"; renderMain();
+    const brain = brainText();
+    const shape = `{"recipes": [ { "firstImage": Zahl, "lastImage": Zahl, "complete": true/false, "recipe": ${RECIPE_SHAPE} } ]}`;
+    let start = 0, guard = 0;
+    while (start < B.files.length && !B.stop && guard++ < 200) {
+      const batch = B.files.slice(start, start + imgMax);
+      const prompt = `Du bekommst ${batch.length} Screenshots (Bild 1 bis ${batch.length}, in dieser Reihenfolge) aus einer Rezept-App oder Rezeptseiten. Ein Rezept kann über mehrere aufeinanderfolgende Bilder verteilt sein (z. B. ein Bild Zutaten, ein Bild Zubereitung, oder Kopfbereich und Liste getrennt). Bilder mit gleichem Titel gehören zum selben Rezept.
+Erkenne jedes Rezept und antworte ausschliesslich mit JSON in genau dieser Form:
+${shape}
+Regeln:
+- "firstImage"/"lastImage": welche Bilder (1-basiert) zu diesem Rezept gehören.
+- "complete": false nur beim letzten Rezept, wenn ihm sichtbar noch etwas fehlt (z. B. nur Zutaten ohne Zubereitung) und es im nächsten Bild weitergehen könnte; sonst true.
+- Alles auf Deutsch in Schweizer Schreibweise (immer ss statt ß).
+- Jede Zutat als eigene Zeile, Menge zuerst, Ziffern statt Wörter. Mengen exakt aus den Bildern übernehmen, nichts erfinden.
+- Schritte als kurze, vollständige Sätze, einer pro Eintrag, ohne Nummerierung.
+- Stehen im Bild kcal und Eiweiss pro Portion und die Portionenzahl, übernimm diese Werte und schätze nur Kohlenhydrate, Fett und Ballaststoffe dazu. Ist ein angegebener Wert offensichtlich falsch, schätze selbst und schreib es in "notes".
+- "source": App bzw. Autor, falls sichtbar; sonst "".
+- Bilder ohne Rezept ignorieren.
+${NUT_RULES}
+${brain ? `\nHAUSREGELN DIESES KOCHBUCHS:\n${brain}\nKommt eine verbotene Zutat vor: Wenn sie verzichtbar ist, lass sie weg und passe die Schritte an; sonst ersetze sie durch etwas Passendes. Schreib in "notes", was du weggelassen oder ersetzt hast.` : ""}`;
+      let out;
+      try { out = await ask(prompt, "default", { images: batch }); }
+      catch (e) { B.err = true; B.status = errText(e, `Bilder ${start + 1}–${start + batch.length} liessen sich nicht lesen.`) + (B.items.length ? " Die bisher erkannten Rezepte kannst du trotzdem eintragen." : ""); break; }
+      let list = arr(out && out.recipes).filter(x => x && x.recipe && str(x.recipe.title).trim());
+      let next = start + batch.length;
+      const last = list[list.length - 1];
+      if (last && last.complete === false && next < B.files.length) {
+        const f = Math.max(1, Math.round(num(last.firstImage)) || 1);
+        if (f > 1) { list = list.slice(0, -1); next = start + f - 1; }
+      }
+      for (const x of list) {
+        const rec = recordFrom(x.recipe);
+        if (!rec.ingredients.length && !rec.steps.length) continue;
+        const prev = B.items.map(it => it.rec);
+        const dupInBatch = prev.find(r => normTitle(r.title) === normTitle(rec.title));
+        if (dupInBatch) continue;
+        const dup = dupOf(rec.title);
+        B.items.push({ rec, on: !dup, dup, saved: false });
+      }
+      start = next; B.done = Math.min(start, B.files.length);
+      B.status = B.done < B.files.length ? `${B.items.length} ${B.items.length === 1 ? "Rezept" : "Rezepte"} erkannt, lese weiter …` : "";
+      renderMain();
+    }
+    B.running = false;
+    if (!B.err) B.status = B.items.length ? `Fertig: ${B.items.length} ${B.items.length === 1 ? "Rezept" : "Rezepte"} erkannt. Prüfe die Liste und trage die gewünschten ein.` : "Auf den Bildern wurde kein Rezept erkannt.";
+    if (B.stop && !B.err) B.status = `Angehalten nach ${B.done} von ${B.files.length} Bildern. ` + B.status;
+    renderMain();
+  }
+  async function saveBulk() {
+    const B = S.bulk; if (!B || !col) return;
+    B.running = true; B.status = "Trage ein …"; B.err = false; renderMain();
+    let ok = 0, fail = 0;
+    for (const it of B.items.filter(x => x.on && !x.saved)) {
+      try { const rec = { ...it.rec, createdAt: Date.now() }; const ref = await col.add(rec); if (!S.recipes.some(r => r.id === ref.id)) S.recipes.push({ id: ref.id, ...rec }); it.saved = true; it.on = false; ok++; }
+      catch { fail++; }
+    }
+    B.saved += ok; B.running = false;
+    B.status = fail ? `${ok} eingetragen, ${fail} fehlgeschlagen. Versuch es noch einmal.` : `${ok} ${ok === 1 ? "Rezept" : "Rezepte"} ins Kochbuch eingetragen.`; B.err = !!fail;
+    renderMain();
   }
 
   const lines = (s) => str(s).split("\n").map(x => x.replace(/^\s*(?:[-•*]|\d+[.)])\s*/, "").trim()).filter(Boolean);
@@ -2167,7 +2299,7 @@ Gramm für Eiweiß, Kohlenhydrate, Fett, Ballaststoffe; ganze Zahlen. Wenn auf d
     if (!bookViews) {
       const box = $("full"); box.replaceChildren();
       if (S.view === "home") renderHome(box);
-      else if (S.view === "book") { if (S.mode === "add" || S.mode === "edit") renderForm(box); else if (S.sel && current()) renderRecipe(box); else renderBrowse(box); }
+      else if (S.view === "book") { if (S.mode === "bulk") renderBulk(box); else if (S.mode === "add" || S.mode === "edit") renderForm(box); else if (S.sel && current()) renderRecipe(box); else renderBrowse(box); }
       else if (S.view === "track") renderTrack(box);
       else if (S.view === "cycle") renderCycle(box);
       else renderSettings(box);
@@ -2270,7 +2402,7 @@ Gramm für Eiweiß, Kohlenhydrate, Fett, Ballaststoffe; ganze Zahlen. Wenn auf d
   (async () => {
     await ready;
     try { sample = window.claude ? await window.claude.use("sample") : null; } catch { sample = null; }
-    if (sample) { try { const l = await sample.limits(); imagesOk = !!(l && l.images); } catch { imagesOk = false; } }
+    if (sample) { try { const l = await sample.limits(); imagesOk = !!(l && l.images); imgMax = Math.max(1, Math.min(8, (l && l.images && l.images.maxCount) || 4)); } catch { imagesOk = false; } }
     try { downloads = window.claude ? await window.claude.use("downloads") : null; } catch { downloads = null; }
     if ((S.view === "settings" || S.view === "track") && !busyEditing()) renderMain();
     if (!busyEditing() || S.mode === "add" || S.planMode === "new") renderMain();
