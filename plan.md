@@ -288,3 +288,8 @@ Aktueller Inhalt: 83 Rezepte (20 Frühstück, 50 Hauptgerichte, 10 Snacks, 3 eig
 - [x] 39 weitere Gerichte (Liste aus einer Fitness-Rezept-App) als eigene, leichte Rezepte geschrieben: Vollkorn, mageres Fleisch, Skyr/Quark statt Rahm, ohne Zwiebeln und Gurke
 - [x] Regel ergänzt: Zwiebelpulver ist erlaubt
 - [x] 101 weitere Rezepte zu den Rezeptnamen aus einem Femify-Video (Doppelte weggelassen; Bananen durch Apfel, Brokkoli/Blumenkohl durch Erbsen, Bohnen, Spinat oder Kürbis ersetzt; keine Datteln; Zucchini nur vereinzelt)
+
+# Runde 13 – Kochbuch-Übersicht
+- [x] Vier Schnellkacheln oben: Favoriten (gemeinsames Herz), Meal-Prep, Schnell, Passt zur Phase
+- [x] Hauptgerichte mit 8 Unterkacheln (Kartoffeln, Pasta & Gnocchi, Aufläufe & Blech, Bowls/Wraps/Burger, Pfannen & Currys, Fisch, Vegetarisch, Alle)
+- [x] Beilagen und Saucen zu einem Kapitel zusammengelegt, damit die Übersicht genau 8 Kacheln hat; „Süsses“ statt „Süßes“

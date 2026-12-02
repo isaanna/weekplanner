@@ -259,6 +259,12 @@ h2.title { font-size: clamp(1.9rem, 4.6vw, 2.8rem); letter-spacing: -0.005em; li
 .results { display: grid; gap: 14px; margin-top: 18px; }
 .door { background: var(--tile); color: var(--tile-ink); border: 0; border-radius: var(--radius); }
 .chapter, .chapterhead { background: var(--tile-cat); color: var(--tile-ink); border: 0; border-radius: var(--radius); }
+.chapter.top, .chapterhead.top { background: #A69482; }
+.chapter.alle { background: #C7B9AC; }
+.chapters.tops { margin-bottom: 6px; }
+.favbtn { font: inherit; font-family: var(--ui); background: var(--paper); color: var(--ink); border: 1px solid #79685A; border-radius: 999px; padding: 4px 12px; cursor: pointer; }
+.favbtn.on { background: #5A473A; color: #FAF6F1; border-color: #5A473A; }
+.favmark { font-size: .95rem; color: #6B5747; }
 .rlist { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
 .rlist li { border-bottom: 1px solid var(--line); }
 .rrow { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px; background: none; border: 0; text-align: left; padding: 14px 6px; color: var(--ink); }
@@ -449,7 +455,7 @@ ol.steps li { gap: 12px; }
 <script>
 (() => {
   // ---------- Struktur (keine Inhalte – alle Inhalte kommen aus der Datenbank) ----------
-  const CATS = ["Frühstück", "Vorspeisen & Salate", "Suppen", "Hauptgerichte", "Beilagen", "Saucen", "Snacks", "Backen", "Desserts", "Getränke", "Sonstiges"];
+  const CATS = ["Frühstück", "Vorspeisen & Salate", "Suppen", "Hauptgerichte", "Beilagen & Saucen", "Snacks", "Backen", "Desserts", "Getränke", "Sonstiges"];
   const TAGS = ["herzhaft", "süss", "gesund", "leicht", "viel Gemüse", "proteinreich", "Vollkorn", "low carb", "vegetarisch", "vegan", "schnell", "meal-prep-tauglich", "einfrierbar"];
   // Schweizer Schreibweise: "süss" statt "süß" (alte Daten werden angepasst)
   const normTag = (t) => String(t ?? "").replace(/ß/g, "ss");
@@ -467,7 +473,7 @@ ol.steps li { gap: 12px; }
     sel: null, mode: "read", q: "", tag: null, scale: null, draft: null, confirmDel: false,
     busy: false, status: "", statusErr: false, trackMsg: "",
     planSel: null, planMode: "read", brief: "", feedback: "", planBusy: false, planStatus: "", planErr: false, confirmPlanDel: false, adoptMsg: "",
-    chapter: null, photo: null, copyMsg: "", trackMode: null, trackDay: null, cycleDays: {}, cycleCfg: null, cycleMoods: null, cycleMonth: null, cycleSel: null, me: null, weekStart: null, pick: null, confirmWeekDel: false, pickQ: "", person: "all",
+    chapter: null, sub: null, favs: {}, photo: null, copyMsg: "", trackMode: null, trackDay: null, cycleDays: {}, cycleCfg: null, cycleMoods: null, cycleMonth: null, cycleSel: null, me: null, weekStart: null, pick: null, confirmWeekDel: false, pickQ: "", person: "all",
     editProfile: null, settingsMsg: "",
   };
   let downloads = null, cycleCol = null, userId = null;
@@ -688,15 +694,63 @@ ol.steps li { gap: 12px; }
   function backBtn(fn) { return h("button", { class: "btn ghost back", type: "button", onclick: fn }, "← Übersicht"); }
   function backLink(label, fn) { return h("button", { class: "backlink", type: "button", onclick: fn }, "← " + label); }
 
-  const CAT_DESC = { "Frühstück": "Für den Start in den Tag", "Vorspeisen & Salate": "Leicht und frisch", "Suppen": "Wärmt von innen", "Hauptgerichte": "Mittag- und Abendessen", "Beilagen": "Passt dazu", "Saucen": "Saucen und Dips", "Snacks": "Schnell vor dem Fernsehabend", "Backen": "Aus dem Ofen", "Desserts": "Zum Schluss etwas Süßes", "Getränke": "Zum Trinken", "Sonstiges": "Alles andere" };
+  const CAT_DESC = { "Frühstück": "Für den Start in den Tag", "Vorspeisen & Salate": "Leicht und frisch", "Suppen": "Wärmt von innen", "Hauptgerichte": "Mittag- und Abendessen", "Beilagen & Saucen": "Passt dazu, Saucen und Dips", "Snacks": "Schnell vor dem Fernsehabend", "Backen": "Aus dem Ofen", "Desserts": "Zum Schluss etwas Süsses", "Getränke": "Zum Trinken", "Sonstiges": "Alles andere" };
+  const OLD_CAT = { "Beilagen": "Beilagen & Saucen", "Saucen": "Beilagen & Saucen" };
+  const catOf = (r) => { const c = OLD_CAT[r.category] || r.category; return CATS.includes(c) ? c : "Sonstiges"; };
+  const rtext = (r) => [r.title, ...arr(r.ingredients)].join(" ").toLowerCase();
+  const rmins = (r) => { const t = str(r.time); if (/std/i.test(t)) return 999; const m = t.match(/(\d+)\s*min/i); return m ? +m[1] : 999; };
+  const HAUPT_SUBS = [
+    ["kart", "Mit Kartoffeln", "Kartoffeln und Süsskartoffeln", r => /kartoffel|rösti/.test(rtext(r))],
+    ["pasta", "Pasta & Gnocchi", "Nudeln, Gnocchi, Spätzle", r => /nudel|pasta|spaghetti|penne|fusilli|tagliatelle|fettuccine|orzo|kritharaki|gnocchi|spätzle|knöpfle|tortellini|lasagne|cannelloni|mac & cheese|knutschi/.test(rtext(r))],
+    ["auflauf", "Aufläufe & Blech", "Aus dem Ofen", r => /auflauf|blech|gratin|lasagne|quiche|tarte|kuchen|moussaka|pie\b/.test(str(r.title).toLowerCase())],
+    ["bowl", "Bowls, Wraps & Burger", "Zum Zusammenstellen", r => /bowl|wrap|taco|burrito|burger|pizza|tortilla|kebab|döner|gyros/.test(str(r.title).toLowerCase())],
+    ["pfanne", "Pfannen & Currys", "Aus Pfanne und Topf", r => /pfanne|pfännchen|curry|wok|gebraten|reis\b|geschnetzelt|stroganoff|gulasch|chili|frittata/.test(str(r.title).toLowerCase())],
+    ["fisch", "Fisch", "Lachs, Thunfisch und mehr", r => /lachs|thunfisch|fisch|garnele|forelle|kabeljau|crevette/.test(rtext(r))],
+    ["veg", "Vegetarisch", "Ohne Fleisch und Fisch", r => arr(r.tags).includes("vegetarisch")],
+    ["alle", "Alle Hauptgerichte", "Die ganze Liste", r => true]];
+  const PHASE_FOOD = {
+    mens: { t: "eisenreich und wärmend", re: /rind|linsen|spinat|suppe|eintopf|bohnen|kichererbsen|gulasch|chili/ },
+    foll: { t: "leicht und frisch", re: /salat|bowl|lachs|thunfisch|fisch|quinoa|skyr/ },
+    ov: { t: "viel Gemüse und Ballaststoffe", tags: ["viel Gemüse", "gesund"] },
+    lut: { t: "sättigend und wärmend", re: /kartoffel|hafer|walnuss|mandel|nüsse|kakao|schoko|linsen|kürbis/ } };
+  function phaseInfo() {
+    const cp = cycleProfile(); if (!cp) return null;
+    const sum = cycleSummary(); if (!sum.p) return null;
+    const key = sum.p.pms ? "lut" : sum.p.ph;
+    return { cp, p: sum.p, key, label: phaseLabel(sum.p), food: PHASE_FOOD[key] };
+  }
+  function phaseRecipes(pi) {
+    const f = pi.food, okCat = ["Frühstück", "Hauptgerichte", "Suppen", "Vorspeisen & Salate", "Snacks"];
+    let pool = S.recipes.filter(r => okCat.includes(catOf(r)) && (f.tags ? f.tags.some(t => arr(r.tags).includes(t)) : f.re.test(rtext(r))));
+    let seed = dnum(todayStr()) * 9301 + 49297;
+    const rnd = () => { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; };
+    pool = pool.map(r => [rnd(), r]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+    return pool.slice(0, 12);
+  }
+  const isFav = (r) => !!S.favs[r.id];
+  async function toggleFav(r) {
+    const next = { ...S.favs }; if (next[r.id]) delete next[r.id]; else next[r.id] = true;
+    S.favs = next; renderMain();
+    try { await db.doc("settings/favorites").set({ ids: Object.keys(next), updatedAt: Date.now() }); } catch {}
+  }
+  const TOPS = [
+    ["fav", "♥ Favoriten", "Eure Lieblingsrezepte", () => S.recipes.filter(isFav)],
+    ["mealprep", "Meal-Prep", "Hält mindestens 4 Tage", () => S.recipes.filter(r => arr(r.tags).includes("meal-prep-tauglich")).sort((a, b) => (num(b.shelfLifeDays) || 0) - (num(a.shelfLifeDays) || 0))],
+    ["quick", "Schnell", "In höchstens 20 Minuten", () => S.recipes.filter(r => rmins(r) <= 20)],
+    ["phase", "Passt zur Phase", "", () => { const pi = phaseInfo(); return pi ? phaseRecipes(pi) : []; }]];
+  function chapLabel() {
+    const t = TOPS.find(x => x[0] === S.chapter); if (t) return t[1].replace("♥ ", "");
+    if (S.chapter === "Hauptgerichte" && S.sub) return (HAUPT_SUBS.find(x => x[0] === S.sub) || [])[1] || S.chapter;
+    return S.chapter;
+  }
   // ---------- Rezeptkarten ----------
   function recipeCard(r) {
     return h("li", null, h("button", { type: "button", class: "rrow", onclick: () => openRecipe(r.id) },
-      h("span", { class: "rtitle" }, r.title || "Ohne Titel"), h("span", { class: "rgo", "aria-hidden": "true" }, "›")));
+      h("span", { class: "rtitle" }, r.title || "Ohne Titel"), h("span", { class: "rgo", "aria-hidden": "true" }, isFav(r) ? h("span", { class: "favmark" }, "♥ ") : null, "›")));
   }
   function matches(r, q) {
     const words = q.toLowerCase().split(/\s+/).filter(Boolean);
-    const blob = [r.title, r.category, ...arr(r.tags), ...arr(r.ingredients)].join(" ").toLowerCase();
+    const blob = [r.title, catOf(r), ...arr(r.tags), ...arr(r.ingredients)].join(" ").toLowerCase();
     return words.every(w => blob.includes(w));
   }
 
@@ -751,21 +805,47 @@ ol.steps li { gap: 12px; }
         results.append(hits.length ? h("ul", { class: "rlist" }, hits.map(recipeCard)) : h("p", { class: "hint" }, "Kein Rezept passt. Versuch ein anderes Lebensmittel."));
         return;
       }
+      const back = (label, fn) => h("button", { type: "button", class: "btn small", onclick: () => { fn(); drawResults(); window.scrollTo({ top: 0 }); } }, label);
+      const head = (n, title, desc, btn) => h("div", { class: "chapterhead" + (TOPS.some(x => x[0] === S.chapter) ? " top" : "") },
+        h("div", null, h("span", { class: "chn" }, `${n} ${n === 1 ? "Rezept" : "Rezepte"}`), h("h3", null, title), desc ? h("p", null, desc) : null), btn);
+      const tile = (cls, n, name, desc, onclick) => h("button", { type: "button", class: "chapter" + (cls ? " " + cls : ""), onclick: () => { onclick(); drawResults(); window.scrollTo({ top: 0 }); } },
+        h("span", { class: "chn" }, `${n} ${n === 1 ? "Rezept" : "Rezepte"}`), h("span", { class: "chname" }, name), h("span", { class: "chdesc" }, desc));
+      const top = TOPS.find(x => x[0] === S.chapter);
+      if (top) {
+        const list = top[3]();
+        let desc = top[2], empty = "Noch keine Rezepte.";
+        if (top[0] === "phase") { const pi = phaseInfo(); desc = pi ? `${pi.cp.name}: ${pi.label} · ${pi.food.t}` : ""; empty = "Im Reiter „Zyklus“ Tage eintragen und das Profil zuordnen, dann erscheinen hier passende Rezepte."; }
+        if (top[0] === "fav") empty = "Noch keine Favoriten. Tippe auf einem Rezept auf „♡ Favorit“.";
+        results.append(head(list.length, top[1], desc, back("Alle Kapitel", () => { S.chapter = null; })));
+        results.append(list.length ? h("ul", { class: "rlist" }, list.map(recipeCard)) : h("p", { class: "hint" }, empty));
+        return;
+      }
+      if (S.chapter === "Hauptgerichte" && !S.sub) {
+        const all = S.recipes.filter(r => catOf(r) === "Hauptgerichte");
+        results.append(head(all.length, "Hauptgerichte", CAT_DESC.Hauptgerichte, back("Alle Kapitel", () => { S.chapter = null; })));
+        results.append(h("div", { class: "chapters" }, HAUPT_SUBS.map(([k, name, desc, f]) => tile(k === "alle" ? "alle" : "", all.filter(f).length, name, desc, () => { S.sub = k; }))));
+        return;
+      }
       if (S.chapter) {
-        const list = ordered().filter(r => (r.category || "Sonstiges") === S.chapter);
-        results.append(h("div", { class: "chapterhead" },
-          h("div", null, h("span", { class: "chn" }, `${list.length} Rezepte`), h("h3", null, S.chapter), h("p", null, CAT_DESC[S.chapter] || "")),
-          h("button", { type: "button", class: "btn small", onclick: () => { S.chapter = null; drawResults(); } }, "Alle Kapitel")));
+        let list = ordered().filter(r => catOf(r) === S.chapter);
+        const sub = S.chapter === "Hauptgerichte" ? HAUPT_SUBS.find(x => x[0] === S.sub) : null;
+        if (sub) list = list.filter(sub[3]);
+        results.append(head(list.length, sub ? sub[1] : S.chapter, sub ? "Hauptgerichte · " + sub[2] : (CAT_DESC[S.chapter] || ""),
+          sub ? back("Hauptgerichte", () => { S.sub = null; }) : back("Alle Kapitel", () => { S.chapter = null; })));
         results.append(h("ul", { class: "rlist" }, list.map(recipeCard)));
         return;
       }
-      const cats = CATS.filter(c => S.recipes.some(r => (r.category || "Sonstiges") === c));
+      const cats = CATS.filter(c => S.recipes.some(r => catOf(r) === c));
       if (!cats.length) { results.append(renderBookEmpty()); return; }
+      const pi = phaseInfo();
+      results.append(h("div", { class: "chapters tops" }, TOPS.map(([k, name, desc, f]) => {
+        const d = k === "phase" ? (pi ? `${pi.cp.name}: ${pi.label}` : "Zyklus noch nicht eingetragen") : desc;
+        return tile("top", f().length, name, d, () => { S.chapter = k; S.sub = null; });
+      })));
       results.append(h("h3", { class: "sec", style: "margin-top:8px" }, "Kapitel"));
       results.append(h("div", { class: "chapters" }, cats.map(c => {
-        const n = S.recipes.filter(r => (r.category || "Sonstiges") === c).length;
-        return h("button", { type: "button", class: "chapter", onclick: () => { S.chapter = c; drawResults(); window.scrollTo({ top: 0 }); } },
-          h("span", { class: "chn" }, `${n} ${n === 1 ? "Rezept" : "Rezepte"}`), h("span", { class: "chname" }, c), h("span", { class: "chdesc" }, CAT_DESC[c] || ""));
+        const n = S.recipes.filter(r => catOf(r) === c).length;
+        return tile("", n, c, CAT_DESC[c] || "", () => { S.chapter = c; S.sub = null; });
       })));
       results.append(diceBox());
     };
@@ -816,8 +896,8 @@ ol.steps li { gap: 12px; }
     const base = Number(r.servings) || null;
     const now = S.scale || base;
     const factor = base && now ? now / base : 1;
-    sh.append(backLink(S.q || S.tag ? "Zurück zur Suche" : S.chapter ? `Zurück zu ${S.chapter}` : "Zurück zu den Rezepten", () => { S.sel = null; setHash("rezepte"); render(); }),
-      h("div", { class: "eyebrow" }, h("span", null, r.category || "Ohne Kapitel"), h("span", null, "Seite " + pageOf(r.id))),
+    sh.append(backLink(S.q || S.tag ? "Zurück zur Suche" : S.chapter ? `Zurück zu ${chapLabel()}` : "Zurück zu den Rezepten", () => { S.sel = null; setHash("rezepte"); render(); }),
+      h("div", { class: "eyebrow" }, h("span", null, r.category ? catOf(r) : "Ohne Kapitel"), h("span", null, "Seite " + pageOf(r.id))),
       h("h2", { class: "title" }, r.title || "Ohne Titel"));
 
     const meta = h("div", { class: "meta" });
@@ -825,6 +905,7 @@ ol.steps li { gap: 12px; }
       h("button", { type: "button", "aria-label": "Weniger Portionen", onclick: () => { S.scale = Math.max(1, now - 1); renderMain(); } }, "−"),
       h("span", null, now + (now === 1 ? " Portion" : " Portionen")),
       h("button", { type: "button", "aria-label": "Mehr Portionen", onclick: () => { S.scale = now + 1; renderMain(); } }, "+")));
+    meta.append(h("button", { type: "button", class: "favbtn" + (isFav(r) ? " on" : ""), "aria-pressed": isFav(r) ? "true" : "false", onclick: () => toggleFav(r) }, isFav(r) ? "♥ Favorit" : "♡ Favorit"));
     if (r.time) meta.append(h("span", null, "⏱ " + r.time));
     if (r.shelfLifeDays) meta.append(h("span", null, `Hält ca. ${r.shelfLifeDays} ${r.shelfLifeDays == 1 ? "Tag" : "Tage"} im Kühlschrank`));
     if (meta.childNodes.length) sh.append(meta);
@@ -899,7 +980,7 @@ ${JSON.stringify({ title: r.title, servings: r.servings, ingredients: r.ingredie
   function startEdit(r) {
     S.mode = "edit"; S.status = ""; S.confirmDel = false;
     const n = cleanNut(r.nutrition) || {};
-    S.draft = { raw: "", link: str(r.sourceUrl), title: str(r.title), category: r.category || "Sonstiges", tags: [...arr(r.tags)], servings: str(r.servings || ""), time: str(r.time), shelfLifeDays: str(r.shelfLifeDays || ""),
+    S.draft = { raw: "", link: str(r.sourceUrl), title: str(r.title), category: r.category ? catOf(r) : "Sonstiges", tags: [...arr(r.tags)], servings: str(r.servings || ""), time: str(r.time), shelfLifeDays: str(r.shelfLifeDays || ""),
       ingredients: arr(r.ingredients).join("\n"), steps: arr(r.steps).join("\n"), notes: str(r.notes), source: str(r.source),
       nut: Object.fromEntries(NUT.map(([k]) => [k, n[k] != null ? String(n[k]) : ""])) };
     render();
@@ -2013,7 +2094,7 @@ Gramm für Eiweiß, Kohlenhydrate, Fett, Ballaststoffe; ganze Zahlen. Wenn auf d
 
   // ---------- Weitergeben: Programm und Rezepte ja, persönliche und Gesundheitsdaten nie ----------
   // Datenbereiche der App. Nur "content" verlässt je die App.
-  const DATA_GROUPS = { content: ["recipes"], personal: ["plans", "settings/brain", "settings/cycle", "settings/integrations"], health: ["profiles", "tracking", "cycle"] };
+  const DATA_GROUPS = { content: ["recipes"], personal: ["plans", "settings/brain", "settings/cycle", "settings/integrations", "settings/favorites"], health: ["profiles", "tracking", "cycle"] };
   const BUNDLE = "lebenskompass-rezepte";
   const BUNDLE_OLD = "kuechenbuch-rezepte";
   function transferSection() {
@@ -2321,7 +2402,7 @@ Gramm für Eiweiß, Kohlenhydrate, Fett, Ballaststoffe; ganze Zahlen. Wenn auf d
   }
   const HASH = { home: "start", book: "rezepte", plan: "wochenplan", track: "tracking", cycle: "zyklus", settings: "profil" };
   function go(view) {
-    if (view === "book" && S.view === "book") { S.sel = null; S.chapter = null; S.q = ""; S.tag = null; S.mode = "read"; }
+    if (view === "book" && S.view === "book") { S.sel = null; S.chapter = null; S.sub = null; S.q = ""; S.tag = null; S.mode = "read"; }
     S.view = view; S.pick = null;
     if (view === "track" && !S.weekStart) S.weekStart = ymd(mondayOf(new Date()));
     setHash(view === "book" && S.sel ? S.sel : view === "plan" && S.planSel ? "woche-" + S.planSel : HASH[view]);
@@ -2390,6 +2471,7 @@ Gramm für Eiweiß, Kohlenhydrate, Fett, Ballaststoffe; ganze Zahlen. Wenn auf d
       for (const d of snap.docs) { const x = d.data() || {}; if (d.id === "config") cfg = x; else if (d.id.startsWith("d-") && x.date) days[x.date] = x; }
       S.cycleDays = days; S.cycleCfg = cfg; if (!busyEditing()) renderMain();
     }, () => {});
+    db.doc("settings/favorites").onSnapshot((snap) => { const ids = snap.exists ? arr((snap.data() || {}).ids) : []; S.favs = Object.fromEntries(ids.map(i => [i, true])); if (!busyEditing()) renderMain(); }, () => {});
     db.doc("settings/integrations").onSnapshot((snap) => { S.integrations = snap.exists ? snap.data() : null; if (!busyEditing()) renderMain(); }, () => {});
     db.doc("settings/cycle").onSnapshot((snap) => { S.cycleMoods = snap.exists ? (snap.data() || {}).moods || null : null; if (!busyEditing()) renderMain(); }, () => {});
     try {

@@ -32,7 +32,7 @@ Vor jedem Eintragen von Rezepten automatisch gegen diese Liste prüfen (Zutaten,
 - Nährwerte immer **pro Portion** schätzen: `kcal, protein, carbs, fat, fiber` (ganze Zahlen)
 - `shelfLifeDays` angeben (Tage im Kühlschrank)
 - Tags nur aus der festen Liste: herzhaft, süss, gesund, leicht, viel Gemüse, proteinreich, Vollkorn, low carb, vegetarisch, vegan, schnell, meal-prep-tauglich, einfrierbar
-- Kapitel nur aus: Frühstück, Vorspeisen & Salate, Suppen, Hauptgerichte, Beilagen, Saucen, Snacks, Backen, Desserts, Getränke, Sonstiges
+- Kapitel nur aus: Frühstück, Vorspeisen & Salate, Suppen, Hauptgerichte, Beilagen & Saucen, Snacks, Backen, Desserts, Getränke, Sonstiges
 
 ## Meal-Prep
 
@@ -97,7 +97,10 @@ personal/   Persönlich, nie weitergeben: Regeln/Allergien (settings/brain.json)
 - Keine Bilder: Kapitel als Kacheln, Rezepte als Liste über die ganze Breite (nur Titel, Trennstrich unter jedem Rezept)
 - Reiterleiste ohne Scrollleiste: Reiter brechen bei wenig Platz um
 - Eingabefelder (Text, Suche, Auswahl) immer hell `#FAF6F1` mit Rahmen `#79685A`, beim Schreiben Rahmen `#5A473A`
-- Rezeptbereich: Suche oben mit Knopf „+ Rezept einfügen“, ohne Eigenschafts-Filter darunter; Treffer erst nach Eingabe; ohne Suche nur Kapitel-Kacheln und Zufallsgenerator
+- Rezeptbereich: Suche oben mit Knopf „+ Rezept einfügen“, ohne Eigenschafts-Filter darunter; Treffer erst nach Eingabe; ohne Suche vier Schnellkacheln, Kapitel-Kacheln und Zufallsgenerator
+- Schnellkacheln oben (`#A69482`): ♥ Favoriten (gemeinsam für beide, `settings/favorites.ids`, Herz auf der Rezeptseite), Meal-Prep (Tag meal-prep-tauglich, längste Haltbarkeit zuerst), Schnell (≤ 20 Min.), Passt zur Phase (Isas aktuelle Zyklusphase, 12 passende Rezepte pro Tag)
+- Kapitel-Übersicht: genau 8 Kacheln, damit keine allein in einer Reihe steht (Beilagen und Saucen sind deshalb ein Kapitel)
+- Hauptgerichte zeigen zuerst 8 Unterkacheln: Mit Kartoffeln, Pasta & Gnocchi, Aufläufe & Blech, Bowls, Wraps & Burger, Pfannen & Currys, Fisch, Vegetarisch, Alle Hauptgerichte (automatisch über Titel, Zutaten und Tags; ein Rezept kann in mehreren stehen)
 - Kopfzeile nur mit Titel, ohne Knöpfe
 - Sammel-Import (im Formular „+ Rezept einfügen“): viele Screenshots → Claude erkennt mehrere Rezepte in Paketen (`sample.limits().images.maxCount`), Liste zum Abhaken, Doppelte (gleicher Titel) nicht vorausgewählt, Regeln und verbotene Lebensmittel werden angewendet
 - Tracking: Umschalter „Tag | Woche“. Auf dem Handy startet die Tagesansicht (Wochenleiste zum Antippen, Nährwert-Balken, eine Karte pro Mahlzeit mit „+ … eintragen“), am Computer die Wochentabelle
