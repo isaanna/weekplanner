@@ -1,0 +1,41 @@
+{
+  "title": "Protein-Herzoginkartoffeln",
+  "category": "Beilagen",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "vegetarisch"
+  ],
+  "servings": 4,
+  "time": "25 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "1000 g mehligkochende Kartoffeln",
+    "50 g Proteinpulver",
+    "150 ml Milch (1,5 %) + 2 EL zum Bestreichen",
+    "2 Eier",
+    "2 Eigelb",
+    "30 g Butter",
+    "1 TL Muskat",
+    "Salz & Pfeffer"
+  ],
+  "steps": [
+    "Kartoffeln schälen, gleich gross schneiden, mit kaltem Wasser und Salz aufsetzen und zugedeckt 20–25 Minuten kochen, bis sie zerfallen.",
+    "Abgiessen und ausdampfen lassen.",
+    "Proteinpulver und 150 ml Milch mit dem Schneebesen glatt rühren.",
+    "Kartoffeln durch die Presse drücken oder stampfen. Proteincreme, Eier, 1 Eigelb, Butter, Salz, Pfeffer und Muskat dazugeben und glatt stampfen. Bei Bedarf etwas Flüssigkeit ergänzen.",
+    "Masse in einen Spritzbeutel mit grosser Sterntülle füllen und ca. 18 Tuffs aufs Blech spritzen. 1 Eigelb mit 2 EL Milch verquirlen und die Tuffs bestreichen.",
+    "Im vorgeheizten Ofen bei 200 °C Ober-/Unterhitze 15–20 Minuten backen."
+  ],
+  "notes": "",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 353,
+    "protein": 22,
+    "carbs": 42,
+    "fat": 11,
+    "fiber": 4
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

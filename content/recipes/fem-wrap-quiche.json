@@ -1,0 +1,41 @@
+{
+  "title": "Protein-Wrap-Quiche mit Zucchini",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 1,
+  "time": "30 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "1 Protein-Wrap",
+    "2 Eier",
+    "125 g Magerquark",
+    "½ Zucchini",
+    "10 Mini-Tomaten",
+    "20 g Light-Streukäse",
+    "Knoblauch, italienische Kräuter, Ölspray"
+  ],
+  "steps": [
+    "Ofen auf 180 °C Ober-/Unterhitze vorheizen.",
+    "Zucchini halbieren, in Scheiben schneiden und mit Ölspray in der Pfanne goldbraun anbraten.",
+    "Ofenfeste Form mit Ölspray einsprühen, den Wrap hineinlegen und andrücken.",
+    "Eier, Quark und Gewürze hineingeben und verrühren.",
+    "Tomaten und Zucchini darauf verteilen und mit Käse bestreuen.",
+    "20 Minuten backen."
+  ],
+  "notes": "Rote Zwiebel nach deinen Regeln weggelassen.",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 669,
+    "protein": 65,
+    "carbs": 40,
+    "fat": 25,
+    "fiber": 7
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

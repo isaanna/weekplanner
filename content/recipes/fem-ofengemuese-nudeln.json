@@ -1,0 +1,43 @@
+{
+  "title": "Ofengemüse-Nudeln mit Feta und Hack",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "viel Gemüse",
+    "meal-prep-tauglich"
+  ],
+  "servings": 6,
+  "time": "75 Min.",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "500 g Nudeln",
+    "500 g Rinderhackfleisch",
+    "1 Feta light",
+    "3 Paprika (rot, gelb, grün)",
+    "300 g Tomaten",
+    "100 g Protein-Sahne-Pulver (z. B. More Protein Sahne)",
+    "200 ml Wasser",
+    "Salz, Pfeffer, Paprika, Muskat, Gemüsesuppenpulver",
+    "Ölspray"
+  ],
+  "steps": [
+    "Feta, Paprika, Tomaten, Gewürze und Wasser in eine Auflaufform geben und bei 200 °C ca. 45 Minuten backen.",
+    "10 Minuten vor Ende die Nudeln in Salzwasser kochen.",
+    "Hackfleisch in einer Pfanne mit Ölspray anbraten.",
+    "Inhalt der Auflaufform mit dem Standmixer pürieren.",
+    "Protein-Sahne-Pulver dazugeben und nochmals mixen.",
+    "Nudeln, Sosse und Hackfleisch vermengen und servieren."
+  ],
+  "notes": "Zwiebel nach deinen Regeln weggelassen.",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 613,
+    "protein": 47,
+    "carbs": 68,
+    "fat": 15,
+    "fiber": 6
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Kartoffel-Hackfleisch-Kuchen",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "viel Gemüse",
+    "meal-prep-tauglich",
+    "einfrierbar"
+  ],
+  "servings": 6,
+  "time": "70 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "250 g Kartoffeln",
+    "500 g Hackfleisch",
+    "1 Karotte, 1 Zucchini, 1 Paprika",
+    "200 g geriebener Light-Käse",
+    "200 ml Milch",
+    "3 Eier",
+    "2 EL Skyr + 70 g Protein-Sahne-Pulver (z. B. More Protein Sahne)",
+    "Ölspray, Salz, Pfeffer, Paprikapulver"
+  ],
+  "steps": [
+    "Kartoffeln kochen und abkühlen lassen.",
+    "Karotte, Zucchini und Paprika waschen, entkernen und klein schneiden.",
+    "Hackfleisch und Gemüse in einer Pfanne mit Ölspray anbraten, mit Salz, Pfeffer und Paprika würzen.",
+    "Kartoffeln mit einem Trinkglas in einer Springform (23 cm) flach drücken.",
+    "Milch, Eier, Skyr und Protein-Sahne-Pulver verquirlen. Käse, Hack-Gemüse und Eiermilch schichtweise einfüllen, mit Käse abschliessen.",
+    "Bei 180 °C Ober-/Unterhitze 45–50 Minuten backen."
+  ],
+  "notes": "Im Original mit 1 Lauchzwiebel; nach deinen Regeln weggelassen.",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 438,
+    "protein": 43,
+    "carbs": 14,
+    "fat": 22,
+    "fiber": 3
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Protein-Käsespätzle",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 3,
+  "time": "25 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "2 Portionen Spätzle (Rezept „Protein-Spätzle“ oder gekauft)",
+    "150 ml Milch (1,5 %)",
+    "80 g Proteinpulver (geschmacksneutral)",
+    "10 g Käsegewürz",
+    "100 g geriebener Light-Käse",
+    "Ölspray",
+    "frische Petersilie",
+    "Salz & Pfeffer"
+  ],
+  "steps": [
+    "Milch, Proteinpulver und Gewürze in einer kleinen Schale glatt rühren.",
+    "Spätzle in einer Pfanne mit etwas Öl goldbraun anbraten. Hitze reduzieren, Käse darüber verteilen und vermengen.",
+    "Hitze ganz herunterschalten, die Proteinsosse darübergeben, umrühren, abschmecken und mit Petersilie garnieren. Nicht mehr aufkochen, sonst gerinnt das Protein. In der Mikrowelle lässt es sich gut aufwärmen."
+  ],
+  "notes": "Zwiebel nach deinen Regeln weggelassen.",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 434,
+    "protein": 40,
+    "carbs": 40,
+    "fat": 11,
+    "fiber": 3
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

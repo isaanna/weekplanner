@@ -1,0 +1,40 @@
+{
+  "title": "Protein-Pizzabrötchen",
+  "category": "Snacks",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "schnell"
+  ],
+  "servings": 12,
+  "time": "35 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "6 Proteinbrötchen (TK)",
+    "75 g Light-Schinken",
+    "150 g geriebener Light-Käse",
+    "100 g Cremefine 7 %",
+    "150 g Crème légère 15 %",
+    "100 g Mais",
+    "1 rote Paprika",
+    "Gewürze (Knoblauch, Salz, Pfeffer)"
+  ],
+  "steps": [
+    "Brötchen bei 170 °C Ober-/Unterhitze 10 Minuten aufbacken.",
+    "Paprika waschen, entkernen und klein schneiden.",
+    "Alle übrigen Zutaten dazugeben und vermengen.",
+    "Brötchen halbieren und mit der Masse bestreichen (ca. 2 EL pro Hälfte).",
+    "Weitere 10 Minuten bei 200 °C überbacken."
+  ],
+  "notes": "Portion = 1 Brötchenhälfte. Snack fürs schnelle Abendessen; mit TK-Brötchen dauert es länger als 15 Minuten.",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 162,
+    "protein": 13,
+    "carbs": 10,
+    "fat": 7,
+    "fiber": 3
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Semmelknödel",
+  "category": "Beilagen",
+  "tags": [
+    "herzhaft",
+    "vegetarisch",
+    "einfrierbar"
+  ],
+  "servings": 4,
+  "time": "25 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "4 Weizenbrötchen (vom Vortag)",
+    "150 ml Milch (1,5 %)",
+    "2 Eier",
+    "30–40 g Petersilie",
+    "1 EL Butter",
+    "1 TL Salz",
+    "Pfeffer"
+  ],
+  "steps": [
+    "Petersilie fein hacken und in einer Pfanne mit etwas Butter kurz andünsten.",
+    "Milch in einem kleinen Topf erwärmen, nicht kochen.",
+    "Brötchen klein würfeln. Salz, Petersilie und die warme Milch dazugeben, gut vermengen und 10 Minuten ziehen lassen.",
+    "Eier verquirlen, dazugeben, würzen und mit den Händen zu einer gleichmässigen Masse verkneten. Zu fest: Milch dazu, zu weich: Semmelbrösel dazu.",
+    "Mit nassen Händen ca. 8 Knödel formen.",
+    "Salzwasser aufkochen, Hitze reduzieren, bis es nicht mehr kocht, und die Knödel hineingeben.",
+    "20 Minuten im siedenden Wasser garen, ab und zu prüfen, dass sie nicht am Boden kleben. Schwimmen sie oben, sind sie fertig.",
+    "Mit Petersilie garnieren."
+  ],
+  "notes": "Zwiebel nach deinen Regeln weggelassen.",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 278,
+    "protein": 12,
+    "carbs": 42,
+    "fat": 7,
+    "fiber": 3
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

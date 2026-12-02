@@ -1,0 +1,37 @@
+{
+  "title": "One-Pot-Knöpfle mit Lachs",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich"
+  ],
+  "servings": 4,
+  "time": "65 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "800 g Knöpfle (roh, Kühlregal)",
+    "4 Lachsfilets à 120 g",
+    "500 ml Wasser",
+    "250 ml Cremefine 7 %",
+    "45 g Protein-Sahne-Pulver (z. B. More Protein Sahne)",
+    "10 g Speisestärke",
+    "4 Zitronenscheiben",
+    "3 TL Paprikapulver, Dillspitzen, Salz & Pfeffer"
+  ],
+  "steps": [
+    "Wasser, Cremefine, Protein-Sahne-Pulver, Speisestärke, Salz, Pfeffer, Paprika und Dill mit dem Schneebesen glatt rühren.",
+    "Knöpfle in eine Auflaufform geben, Lachsfilets darauflegen und die Sosse gleichmässig verteilen. Auf jedes Filet eine Zitronenscheibe legen.",
+    "Bei 200 °C 50–60 Minuten im Ofen garen, bis alles goldbraun ist."
+  ],
+  "notes": "",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 511,
+    "protein": 29,
+    "carbs": 55,
+    "fat": 18,
+    "fiber": 3
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

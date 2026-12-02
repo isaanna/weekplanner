@@ -1,0 +1,45 @@
+{
+  "title": "Kürbiscremesuppe mit Ingwer",
+  "category": "Suppen",
+  "tags": [
+    "herzhaft",
+    "gesund",
+    "vegetarisch",
+    "viel Gemüse",
+    "meal-prep-tauglich",
+    "einfrierbar"
+  ],
+  "servings": 5,
+  "time": "30 Min.",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "1 Hokkaidokürbis",
+    "2 Kartoffeln",
+    "1 Knoblauchzehe",
+    "3 cm frischer Bio-Ingwer",
+    "4 ml Öl",
+    "1 l Gemüsebrühe",
+    "150 ml Sahne",
+    "10 g Kürbiskerne",
+    "1 EL Kürbiskernöl",
+    "Salz & Pfeffer"
+  ],
+  "steps": [
+    "Kürbis waschen, halbieren, entkernen und grob würfeln. Kartoffeln schälen und grob würfeln. Knoblauch schälen und hacken. Bio-Ingwer mit Schale klein würfeln (sonst vorher schälen).",
+    "Das Gemüse in einem Topf mit etwas Öl anschwitzen.",
+    "Mit der Gemüsebrühe ablöschen und bei niedriger Temperatur 20–25 Minuten kochen, bis das Gemüse weich ist.",
+    "Vom Herd nehmen, pürieren, Sahne unterrühren.",
+    "Mit Kürbiskernen und Kürbiskernöl anrichten."
+  ],
+  "notes": "Statt Sahne geht auch eine Proteincreme: 50 g Proteinpulver mit 125 ml Milch (1,5 %) verrühren und unterrühren, danach nicht mehr aufkochen. Lässt sich gut in der Mikrowelle aufwärmen. Zwiebel nach deinen Regeln weggelassen.",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 193,
+    "protein": 5,
+    "carbs": 19,
+    "fat": 11,
+    "fiber": 4
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

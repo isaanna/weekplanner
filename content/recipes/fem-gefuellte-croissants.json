@@ -1,0 +1,36 @@
+{
+  "title": "Gefüllte Croissants mit Pistaziencreme",
+  "category": "Backen",
+  "tags": [
+    "süss",
+    "vegetarisch"
+  ],
+  "servings": 7,
+  "time": "35 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "375 g fertiger Blätterteig",
+    "30 g Proteinpudding-Pulver neutral",
+    "3 g Geschmackspulver Pistazie",
+    "150 ml Milch",
+    "1 Eigelb",
+    "Nussmus"
+  ],
+  "steps": [
+    "Puddingpulver, Geschmackspulver und Milch zu einer Creme rühren.",
+    "Blätterteig ausrollen und mit Messer oder Pizzaroller Dreiecke schneiden.",
+    "Creme (und etwas Nussmus) auf die breite Seite geben und zur Spitze hin einrollen.",
+    "Mit Eigelb bestreichen und 20 Minuten bei 200 °C Ober-/Unterhitze backen."
+  ],
+  "notes": "",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 239,
+    "protein": 6,
+    "carbs": 20,
+    "fat": 15,
+    "fiber": 1
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

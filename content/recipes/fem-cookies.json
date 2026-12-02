@@ -1,0 +1,38 @@
+{
+  "title": "Protein-Cookies mit Schokodrops",
+  "category": "Backen",
+  "tags": [
+    "süss",
+    "schnell"
+  ],
+  "servings": 10,
+  "time": "35 Min.",
+  "shelfLifeDays": 5,
+  "ingredients": [
+    "50 g sehr weiche Butter",
+    "50 g Dinkelmehl",
+    "40 g veganes Proteinpulver",
+    "8 g Backpulver",
+    "3 g Süssungsmittel",
+    "150 ml Mandelmilch ohne Zucker",
+    "20 g Zartbitter-Schokodrops (für den Teig)",
+    "10 g Zartbitter-Schokodrops (zum Bestreuen)"
+  ],
+  "steps": [
+    "Backofen auf 180 °C Ober-/Unterhitze vorheizen.",
+    "Butter, Dinkelmehl, Proteinpulver, Backpulver, Süssungsmittel und Mandelmilch zu einer glatten Masse verrühren. Anschliessend 20 g Schokodrops unterheben.",
+    "Mit einem Esslöffel gleich grosse Cookies auf ein mit Backpapier belegtes Blech setzen.",
+    "Die übrigen Schokodrops darüber verteilen und 25 Minuten backen."
+  ],
+  "notes": "Knusprige Protein-Cookies mit Dinkelnote, ideal als Snack zum Kaffee.",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 69,
+    "protein": 4,
+    "carbs": 5,
+    "fat": 4,
+    "fiber": 1
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

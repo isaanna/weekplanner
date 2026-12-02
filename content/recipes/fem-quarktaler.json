@@ -1,0 +1,38 @@
+{
+  "title": "Protein-Quarktaler",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 2,
+  "time": "20 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "250 g Magerquark",
+    "1 Ei",
+    "50 g Mehl",
+    "25 g Protein-Sahne-Pulver (z. B. Total Protein Sahne)",
+    "3 g Geschmackspulver nach Wahl",
+    "2 Sprüher Ölspray",
+    "Pudererythrit"
+  ],
+  "steps": [
+    "Quark, Ei, Mehl, Proteinpulver und Geschmackspulver in einer Schüssel verrühren.",
+    "Ölspray in einer Pfanne erhitzen, die Pfanne nicht zu heiss werden lassen.",
+    "Teig portionsweise in die Pfanne geben, Taler beidseitig goldbraun braten und mit Pudererythrit bestreuen."
+  ],
+  "notes": "",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 271,
+    "protein": 30,
+    "carbs": 26,
+    "fat": 4,
+    "fiber": 1
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

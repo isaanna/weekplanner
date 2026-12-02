@@ -1,0 +1,41 @@
+{
+  "title": "Lauch-Hack-Suppe",
+  "category": "Suppen",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "low carb",
+    "viel Gemüse",
+    "meal-prep-tauglich",
+    "einfrierbar"
+  ],
+  "servings": 4,
+  "time": "25 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "2 Stangen Lauch",
+    "2 Karotten",
+    "500 g Rinderhackfleisch",
+    "4 ml Öl",
+    "1 l Gemüsebrühe",
+    "200 g Schmelzkäse",
+    "Salz & Pfeffer"
+  ],
+  "steps": [
+    "Lauch waschen und in Ringe schneiden. Karotten schälen und klein schneiden.",
+    "Hackfleisch mit etwas Öl in einem Topf anbraten. Lauch und Karotten dazugeben und unter Wenden gut andünsten.",
+    "Mit der Gemüsebrühe aufgiessen und bei mittlerer Hitze 15–20 Minuten köcheln.",
+    "Kurz vor Ende den Schmelzkäse einrühren und abschmecken."
+  ],
+  "notes": "Zwiebel nach deinen Regeln weggelassen.",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 460,
+    "protein": 38,
+    "carbs": 12,
+    "fat": 28,
+    "fiber": 4
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

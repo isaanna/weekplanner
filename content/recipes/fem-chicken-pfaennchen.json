@@ -1,0 +1,44 @@
+{
+  "title": "Hähnchen-Pfännchen mit Ofenkartoffeln",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "gesund",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "60 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "1000 g Drillingskartoffeln",
+    "600 g Hähnchenbrust",
+    "1 Paprika",
+    "350 ml Gemüsebrühe",
+    "50 g Protein-Sahne-Pulver (z. B. Total Protein Sahne) + 120 ml Milch (1,5 %)",
+    "5 g Kartoffelgewürz, Salz, Pfeffer, Paprikapulver",
+    "1 TL Speisestärke (optional)",
+    "Ölspray"
+  ],
+  "steps": [
+    "Kartoffeln waschen, in mundgerechte Stücke schneiden und in Wasser einlegen, damit Stärke austritt.",
+    "Paprika waschen, entkernen und würfeln.",
+    "Ofen auf 180 °C Ober-/Unterhitze vorheizen. Kartoffeln aufs Blech geben, mit Ölspray besprühen, mit Kartoffelgewürz und Salz würzen.",
+    "30–45 Minuten backen.",
+    "Hähnchen in einer Pfanne mit Ölspray rundum goldbraun anbraten und würzen.",
+    "Paprika dazugeben, kurz dünsten, mit Gemüsebrühe ablöschen und zugedeckt bei mittlerer Hitze garen, bis das Hähnchen durch ist. Optional Speisestärke mit wenig Wasser anrühren und einrühren.",
+    "Milch mit dem Protein-Sahne-Pulver verrühren und unterrühren, nicht mehr aufkochen.",
+    "Mit den Ofenkartoffeln anrichten."
+  ],
+  "notes": "Die 3 roten Zwiebeln nach deinen Regeln weggelassen.",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 437,
+    "protein": 51,
+    "carbs": 46,
+    "fat": 4,
+    "fiber": 6
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

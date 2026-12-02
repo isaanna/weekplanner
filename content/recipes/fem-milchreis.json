@@ -1,0 +1,40 @@
+{
+  "title": "Protein-Milchreis mit Zimt",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 4,
+  "time": "10 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "250 g Express-Reis (Mikrowelle)",
+    "60 g Proteinpudding-Pulver (z. B. More Protein Pudding)",
+    "50 g Protein-Sahne-Pulver (z. B. More Protein Sahne)",
+    "2 Scoops Geschmackspulver Milchreis-Zimt",
+    "100 g Magerquark",
+    "350 ml Milch (1,5 %)",
+    "Zimt, Erythrit, Blaubeeren"
+  ],
+  "steps": [
+    "Express-Reis nach Packungsangabe in der Mikrowelle erwärmen.",
+    "Übrige Zutaten (ausser Zimt, Erythrit, Blaubeeren) in einer Schale klümpchenfrei verrühren.",
+    "Heissen Reis dazugeben und vermengen.",
+    "Auf 4 Schalen verteilen.",
+    "Mit Zimt-Erythrit und Blaubeeren garnieren und warm servieren."
+  ],
+  "notes": "Hält im Kühlschrank 3 Tage, schmeckt auch kalt.",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 262,
+    "protein": 26,
+    "carbs": 32,
+    "fat": 3,
+    "fiber": 1
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

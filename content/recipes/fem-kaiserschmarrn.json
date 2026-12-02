@@ -1,0 +1,42 @@
+{
+  "title": "Protein-Kaiserschmarrn",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 2,
+  "time": "12 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "4 Eier",
+    "50 g Erythrit",
+    "4 g Süssungsmittel (geschmacksneutral)",
+    "90 g Dinkelmehl",
+    "40 g Proteinpulver",
+    "250 ml Milch (1,5 %)",
+    "Ölspray",
+    "20 g Pudererythrit",
+    "Salz"
+  ],
+  "steps": [
+    "Eier trennen. Eiweiss mit Erythrit und 2 g Süssungsmittel steif schlagen.",
+    "Mehl, Proteinpulver, Eigelb, Milch, Salz und restliches Süssungsmittel zu einem glatten Teig rühren.",
+    "Eischnee vorsichtig unterheben.",
+    "Ölspray in einer Pfanne erhitzen, Teig hineingiessen und bei mittlerer Hitze 2–3 Minuten backen. Vorsichtig wenden und fertig backen.",
+    "Mit dem Pfannenwender in Stücke reissen und mit Pudererythrit bestreuen."
+  ],
+  "notes": "Femify gibt 1 g Eiweiss an, das ist offensichtlich ein Fehler; Eiweiss hier aus den Zutaten geschätzt.",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 466,
+    "protein": 38,
+    "carbs": 40,
+    "fat": 14,
+    "fiber": 3
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

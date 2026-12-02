@@ -1,0 +1,43 @@
+{
+  "title": "Hack-Lauch-Kartoffel-Auflauf",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "viel Gemüse",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "60 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "500 g Kartoffeln",
+    "1 Stange Lauch",
+    "500 g Rinderhackfleisch",
+    "200 g Light-Frischkäse",
+    "100 ml Cremefine",
+    "500 ml Gemüsebrühe",
+    "60 g Protein-Sahne-Pulver (z. B. More Protein Sahne) + 100 ml Milch (1,5 %)",
+    "Ölspray, Salz"
+  ],
+  "steps": [
+    "Ofen auf 180 °C Ober-/Unterhitze vorheizen.",
+    "Kartoffeln schälen und in Scheiben schneiden, Lauch waschen und in Ringe schneiden.",
+    "Kartoffelscheiben in Wasser einlegen, damit die Stärke abgewaschen wird; so werden sie knuspriger.",
+    "Hackfleisch und Lauch in einer Pfanne mit Ölspray anbraten.",
+    "Kartoffeln und Hack in eine Auflaufform geben. Frischkäse, Gemüsebrühe und Cremefine darüber verteilen und salzen.",
+    "30–45 Minuten backen.",
+    "Protein-Sahne-Pulver mit Milch zu einer Creme rühren und nach dem Backen unter den Auflauf geben."
+  ],
+  "notes": "Im Original mit Lauchzwiebeln (Frühlingszwiebeln); nach deinen Regeln durch Lauch ersetzt.",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 503,
+    "protein": 45,
+    "carbs": 30,
+    "fat": 22,
+    "fiber": 4
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

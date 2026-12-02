@@ -1,0 +1,40 @@
+{
+  "title": "Bircher-Protein-Griesspudding",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "schnell",
+    "meal-prep-tauglich"
+  ],
+  "servings": 1,
+  "time": "10 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "1 Apfel",
+    "25 g Rosinen",
+    "15 g Nüsse",
+    "60 g Protein-Griesspudding-Pulver",
+    "1 Scoop Geschmackspulver Milchreis",
+    "150 ml Wasser",
+    "2 g Zimt (ohne Zucker)"
+  ],
+  "steps": [
+    "Apfel waschen und fein reiben.",
+    "Nüsse grob hacken.",
+    "Griesspudding-Pulver mit Wasser und Geschmackspulver verrühren, dann Apfel, Nüsse und Rosinen unterheben.",
+    "Nach Wunsch toppen und geniessen."
+  ],
+  "notes": "Ohne Kochen, eignet sich zum Vorbereiten.",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 471,
+    "protein": 39,
+    "carbs": 55,
+    "fat": 10,
+    "fiber": 7
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

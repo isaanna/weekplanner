@@ -1,0 +1,43 @@
+{
+  "title": "Pilzcremesuppe",
+  "category": "Suppen",
+  "tags": [
+    "herzhaft",
+    "gesund",
+    "leicht",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 4,
+  "time": "20 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "600 g Champignons",
+    "2 ml Öl",
+    "2 EL Mehl",
+    "1,5 l Gemüsebrühe",
+    "frische Petersilie",
+    "100 ml Schlagsahne 7 %",
+    "1 Knoblauchzehe",
+    "Salz & Pfeffer"
+  ],
+  "steps": [
+    "Champignons waschen und abtrocknen. 2–3 Champignons in feine Scheiben schneiden, in etwas Öl kurz anbraten und beiseitestellen. Die restlichen Pilze klein würfeln.",
+    "Knoblauch fein hacken und in etwas Öl im Topf andünsten. Die gewürfelten Champignons dazugeben und 3 Minuten dünsten.",
+    "Mit Mehl bestäuben, mit Gemüsebrühe aufgiessen und 10 Minuten köcheln.",
+    "Petersilie waschen, trocken schütteln und hacken.",
+    "Suppe pürieren und mit Sahne und den Gewürzen abschmecken.",
+    "Mit Petersilie und den angebratenen Champignons anrichten."
+  ],
+  "notes": "Zwiebel nach deinen Regeln weggelassen.",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 109,
+    "protein": 10,
+    "carbs": 9,
+    "fat": 4,
+    "fiber": 3
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

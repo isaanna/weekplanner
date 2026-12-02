@@ -1,0 +1,42 @@
+{
+  "title": "Protein-Bagels",
+  "category": "Backen",
+  "tags": [
+    "herzhaft",
+    "vegetarisch",
+    "einfrierbar"
+  ],
+  "servings": 11,
+  "time": "112 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "300 ml lauwarmes Wasser",
+    "42 g Hefe",
+    "1 EL Zucker",
+    "400 g Weizenmehl",
+    "100 g Protein-Sahne-Pulver (z. B. More Protein Sahne)",
+    "10 g Salz",
+    "Sesam (weiss und schwarz), Kürbiskerne, Sonnenblumenkerne"
+  ],
+  "steps": [
+    "Backofen auf 220 °C Ober-/Unterhitze vorheizen.",
+    "Hefe mit lauwarmem Wasser und Zucker verrühren und 5 Minuten ruhen lassen.",
+    "Mehl, Protein-Sahne-Pulver, Salz und Hefemischung zu einem glatten, elastischen, leicht klebrigen Teig kneten.",
+    "Ca. 1 Stunde an einem warmen Ort gehen lassen, bis er sich verdoppelt hat.",
+    "Zu einer Rolle formen, in 11 gleiche Kugeln teilen und in die Mitte ein Loch stechen.",
+    "Bagels in kochendes Wasser legen und ca. 1 Minute kochen, nach 30 Sekunden wenden. Auf einem Gitter abtropfen lassen.",
+    "Mit der Oberseite ins gewünschte Topping drücken.",
+    "20 Minuten im Ofen backen."
+  ],
+  "notes": "Portion = 1 Bagel. Gut zum Frühstück.",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 180,
+    "protein": 12,
+    "carbs": 30,
+    "fat": 2,
+    "fiber": 2
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

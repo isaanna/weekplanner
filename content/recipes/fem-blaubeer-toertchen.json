@@ -1,0 +1,37 @@
+{
+  "title": "Blaubeer-Törtchen mit Quarkcreme",
+  "category": "Desserts",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 6,
+  "time": "15 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "500 g Magerquark",
+    "200 g Light-Frischkäse",
+    "2 Scoops Geschmackspulver Waldfrucht",
+    "1 Handvoll Blaubeeren",
+    "6 Butter-Torteletts"
+  ],
+  "steps": [
+    "Quark, Frischkäse und Geschmackspulver glatt rühren.",
+    "Creme in einen Spritzbeutel füllen.",
+    "In die Torteletts spritzen.",
+    "Mit Blaubeeren belegen."
+  ],
+  "notes": "",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 175,
+    "protein": 15,
+    "carbs": 18,
+    "fat": 5,
+    "fiber": 1
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

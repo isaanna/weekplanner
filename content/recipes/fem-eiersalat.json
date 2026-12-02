@@ -1,0 +1,40 @@
+{
+  "title": "Eiersalat mit Hüttenkäse und Apfel",
+  "category": "Vorspeisen & Salate",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "low carb",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 4,
+  "time": "25 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "4 Eier",
+    "½ Apfel",
+    "200 g Hüttenkäse",
+    "1 TL Senf",
+    "schwarze Sesamkörner",
+    "Salz & Pfeffer"
+  ],
+  "steps": [
+    "Eier hart kochen.",
+    "Abschrecken, schälen und Eiweiss vom Eigelb trennen.",
+    "Eiweiss und den entkernten halben Apfel klein schneiden.",
+    "Eigelb mit Hüttenkäse, Senf und Gewürzen verrühren.",
+    "Eiweiss-Apfel-Mischung unterheben und mit Sesam bestreuen."
+  ],
+  "notes": "",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 207,
+    "protein": 16,
+    "carbs": 6,
+    "fat": 13,
+    "fiber": 1
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

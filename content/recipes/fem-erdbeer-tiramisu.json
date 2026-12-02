@@ -1,0 +1,39 @@
+{
+  "title": "Erdbeer-Tiramisu mit Quark",
+  "category": "Desserts",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch"
+  ],
+  "servings": 4,
+  "time": "20 Min. + kühlen",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "250 g frische Erdbeeren",
+    "250 g Magerquark",
+    "200 g Light-Frischkäse",
+    "40 g Skyr",
+    "2 Scoops Geschmackspulver Vanille",
+    "12 Löffelbiskuits",
+    "100 ml Milch (1,5 %) + Backkakao"
+  ],
+  "steps": [
+    "Quark, Frischkäse, Skyr, 1 Scoop Geschmackspulver und einen Schluck Milch verrühren.",
+    "Restliche Milch mit 1 Scoop Geschmackspulver mischen, die Hälfte der Löffelbiskuits darin tränken und als Boden in eine Form legen. Die Hälfte der Creme darauf verteilen.",
+    "Erdbeeren waschen, klein schneiden und darüber verteilen.",
+    "Restliche getränkte Biskuits und Creme daraufschichten, mit Kakao bestäuben und mit Erdbeeren garnieren.",
+    "Einige Stunden im Kühlschrank durchziehen lassen."
+  ],
+  "notes": "",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 210,
+    "protein": 17,
+    "carbs": 24,
+    "fat": 5,
+    "fiber": 2
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

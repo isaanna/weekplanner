@@ -1,0 +1,44 @@
+{
+  "title": "Linsen-Kürbis-Curry mit Basmatireis",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "gesund",
+    "vegan",
+    "vegetarisch",
+    "viel Gemüse",
+    "meal-prep-tauglich",
+    "einfrierbar"
+  ],
+  "servings": 4,
+  "time": "25 Min.",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "½ Hokkaidokürbis",
+    "1 cm Bio-Ingwer",
+    "2 Sprüher Ölspray",
+    "1 EL Tomatenmark",
+    "450 ml Gemüsebrühe",
+    "100 g Tellerlinsen",
+    "180 g Basmatireis",
+    "1 EL Currypulver",
+    "Salz & Pfeffer"
+  ],
+  "steps": [
+    "Kürbis waschen, halbieren, entkernen und in mundgerechte Stücke schneiden. Ingwer (Bio auch mit Schale) fein hacken.",
+    "Ölspray in einem grossen Bräter erhitzen und den Ingwer kurz anbraten.",
+    "Tomatenmark und Kürbis dazugeben. Mit Gemüsebrühe und Linsen aufgiessen, Curry dazugeben und bei geringer Hitze köcheln, bis alles gar ist.",
+    "Gleichzeitig den Reis waschen und in Salzwasser gar kochen."
+  ],
+  "notes": "Der Kürbis lässt sich leichter schneiden, wenn er vorher 3–4 Minuten bei 700 Watt in der Mikrowelle war. Zwiebel nach deinen Regeln weggelassen.",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 297,
+    "protein": 12,
+    "carbs": 57,
+    "fat": 2,
+    "fiber": 8
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

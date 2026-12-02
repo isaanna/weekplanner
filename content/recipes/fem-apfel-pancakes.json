@@ -1,0 +1,41 @@
+{
+  "title": "Apfel-Pancakes",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich"
+  ],
+  "servings": 2,
+  "time": "35 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "2 Äpfel",
+    "1 Ei",
+    "100 g Dinkelmehl",
+    "40 g Proteinpulver",
+    "100 ml Milch (1,5 %)",
+    "3 g Backpulver",
+    "3 g Süssungsmittel",
+    "1 Prise Salz",
+    "2 ml Öl",
+    "5 g Zimt-Erythrit-Gemisch"
+  ],
+  "steps": [
+    "Äpfel waschen, nach Bedarf schälen, in Ringe schneiden und entkernen.",
+    "Ei trennen und das Eiweiss steif schlagen.",
+    "Mehl, Proteinpulver, Milch, Eigelb, Backpulver, Süssungsmittel und Salz zu einem glatten Teig verrühren. Eischnee unterheben, der Teig soll dickflüssig sein.",
+    "Öl in einer Pfanne erhitzen, Apfelringe durch den Teig ziehen und von beiden Seiten goldbraun ausbacken.",
+    "Mit Zimt-Erythrit-Gemisch bestreuen und heiss servieren."
+  ],
+  "notes": "Die Pancakes schmecken auch ohne Äpfel.",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 419,
+    "protein": 26,
+    "carbs": 60,
+    "fat": 7,
+    "fiber": 7
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

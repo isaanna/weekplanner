@@ -1,0 +1,39 @@
+{
+  "title": "Hähnchen-Burritos und Tacos mit Mango-Salat",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "viel Gemüse"
+  ],
+  "servings": 6,
+  "time": "35 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "6 Protein-Wraps",
+    "2 Hähnchenbrustfilets",
+    "130 g Kichererbsen (Dose)",
+    "1 Mango",
+    "1 Paprika (rot oder gelb)",
+    "frische Petersilie, Zitronensaft",
+    "180 g Sour-Cream-Sauce (light)",
+    "Hähnchengewürz, Salz & Pfeffer, Ölspray"
+  ],
+  "steps": [
+    "Für den Salat Mango, Paprika und Petersilie klein schneiden, mit Salz, Pfeffer und Zitronensaft würzen.",
+    "Hähnchen klein schneiden und mit Hähnchengewürz anbraten. Kichererbsen dazugeben und kurz mitbraten.",
+    "Burrito: Sauce, 3 EL Hähnchen-Kichererbsen-Mischung und Salat auf einen Wrap geben und falten. Nach Wunsch beidseitig in der Pfanne anbraten. Ergibt 6 Burritos.",
+    "Tacos: Aus jedem Wrap 3 kleine Kreise ausschneiden, beidseitig kurz anbraten und mit Sauce, Hähnchen und Salat füllen. Ergibt 18 Tacos."
+  ],
+  "notes": "Rote Zwiebel und Gurke nach deinen Regeln weggelassen.",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 676,
+    "protein": 53,
+    "carbs": 70,
+    "fat": 18,
+    "fiber": 12
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

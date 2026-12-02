@@ -1,0 +1,43 @@
+{
+  "title": "Apfel-Zimt-Muffins",
+  "category": "Backen",
+  "tags": [
+    "süss",
+    "leicht",
+    "vegetarisch",
+    "einfrierbar"
+  ],
+  "servings": 15,
+  "time": "38 Min.",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "125 g Magerquark",
+    "80 g Erythrit + Pudererythrit zum Bestäuben",
+    "2 Scoops Geschmackspulver Milchreis",
+    "2 Eier",
+    "180 g Dinkelmehl",
+    "50 g Protein-Sahne-Pulver (z. B. More Protein Sahne)",
+    "8 g Backpulver",
+    "½ TL Zimt",
+    "30 ml Milch (1,5 %)",
+    "3 Äpfel"
+  ],
+  "steps": [
+    "Ofen auf 180 °C Ober-/Unterhitze vorheizen.",
+    "Äpfel waschen, entkernen und klein schneiden, nach Wunsch schälen.",
+    "Quark mit Erythrit, Geschmackspulver und Eiern verrühren, dann die übrigen Zutaten dazugeben.",
+    "Äpfel unterheben und auf 12–15 Muffinförmchen verteilen.",
+    "20–25 Minuten backen (Stäbchenprobe). Abkühlen lassen und mit Pudererythrit bestäuben."
+  ],
+  "notes": "Portion = 1 Muffin. Guter Snack.",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 94,
+    "protein": 6,
+    "carbs": 14,
+    "fat": 1,
+    "fiber": 2
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

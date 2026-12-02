@@ -1,0 +1,45 @@
+{
+  "title": "Protein-Bolognese mit Dinkelspaghetti",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "viel Gemüse",
+    "meal-prep-tauglich",
+    "einfrierbar"
+  ],
+  "servings": 5,
+  "time": "45 Min.",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "350 g Dinkelspaghetti",
+    "500 g Rinderhackfleisch",
+    "250 g Tomaten",
+    "2 Paprika",
+    "500 g passierte Tomaten",
+    "1 EL Tomatenmark",
+    "80 g Protein-Sahne-Pulver (z. B. Total Protein Sahne) + 130 ml Milch (1,5 %)",
+    "1 TL Suppenpulver, ½ Scoop Geschmackspulver neutral",
+    "Gewürze (Salz, Pfeffer, Paprika, Knoblauch)",
+    "Ölspray, Light-Reibekäse"
+  ],
+  "steps": [
+    "Gemüse waschen, entkernen und klein schneiden.",
+    "Hackfleisch mit Ölspray in einer grossen Pfanne anbraten, Gemüse und Gewürze dazugeben.",
+    "Nach 10 Minuten Tomatenmark, passierte Tomaten, Suppenpulver und Geschmackspulver dazugeben und zugedeckt fertig garen.",
+    "Nudeln nach Packungsanleitung kochen.",
+    "Protein-Sahne-Pulver mit der Milch in einer Schale anrühren.",
+    "Nudeln mit Bolognese, Protein-Sahnesosse und Reibekäse anrichten."
+  ],
+  "notes": "",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 626,
+    "protein": 49,
+    "carbs": 70,
+    "fat": 15,
+    "fiber": 9
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

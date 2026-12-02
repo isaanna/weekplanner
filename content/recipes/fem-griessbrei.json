@@ -1,0 +1,39 @@
+{
+  "title": "Protein-Griessbrei",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 1,
+  "time": "20 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "500 ml Milch (1,5 %)",
+    "60 g Weichweizengriess",
+    "50 g Protein-Sahne-Pulver (z. B. More Protein Sahne)",
+    "2 Scoops Geschmackspulver Vanille",
+    "5 g Zimt (ohne Zucker)"
+  ],
+  "steps": [
+    "Ca. 380 ml Milch in einem Topf erhitzen.",
+    "Restliche 120 ml Milch mit Protein-Sahne-Pulver und Geschmackspulver cremig rühren.",
+    "Sobald die Milch kocht, Griess unter Rühren einrieseln lassen.",
+    "Wenn alles angedickt ist, vom Herd nehmen.",
+    "Unter ständigem Rühren die Proteinmischung einrühren.",
+    "Mit Zimt bestreuen."
+  ],
+  "notes": "Grosse Portion für eine Person; lässt sich gut auf 2 kleine Portionen teilen.",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 648,
+    "protein": 60,
+    "carbs": 72,
+    "fat": 10,
+    "fiber": 3
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

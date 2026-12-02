@@ -1,0 +1,41 @@
+{
+  "title": "Ofen-Kürbis-Pasta mit Feta",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "vegetarisch",
+    "viel Gemüse",
+    "meal-prep-tauglich"
+  ],
+  "servings": 6,
+  "time": "50 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "600 g Hokkaidokürbis",
+    "500 g Dinkelnudeln",
+    "300 g Feta light",
+    "1 rote Paprika",
+    "100 g Protein-Sahne-Pulver (z. B. More Protein Sahne)",
+    "8 Schöpfkellen Nudelwasser",
+    "Gewürze nach Wahl (z. B. Knoblauch)",
+    "6 ml Ölspray"
+  ],
+  "steps": [
+    "Kürbis waschen, entkernen und würfeln. Paprika klein schneiden. Mit dem Feta in eine ofenfeste Form geben, mit Ölspray besprühen, würzen und 40 Minuten bei 200 °C Ober-/Unterhitze backen.",
+    "10 Minuten vor Ende die Nudeln al dente kochen, Nudelwasser aufheben.",
+    "Ofengemüse in den Mixer geben, Nudelwasser und Protein-Sahne-Pulver dazugeben und cremig pürieren.",
+    "Nudeln mit der Kürbissosse vermengen und servieren."
+  ],
+  "notes": "Die 2 Zwiebeln nach deinen Regeln weggelassen.",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 387,
+    "protein": 30,
+    "carbs": 52,
+    "fat": 7,
+    "fiber": 7
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}

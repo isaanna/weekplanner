@@ -1,0 +1,43 @@
+{
+  "title": "Nudel-Schinken-Auflauf",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "meal-prep-tauglich",
+    "einfrierbar"
+  ],
+  "servings": 6,
+  "time": "35 Min.",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "500 g Dinkelnudeln",
+    "600 g Kochschinken",
+    "200 g Light-Scheibenkäse",
+    "600 ml Gemüsebrühe",
+    "150 ml Milch (1,5 %)",
+    "75 g Proteinpulver",
+    "4 Eier",
+    "50 g geriebener Light-Käse",
+    "Muskat",
+    "Salz & Pfeffer"
+  ],
+  "steps": [
+    "Backofen auf 180 °C Ober-/Unterhitze vorheizen.",
+    "Schinken und Scheibenkäse klein schneiden.",
+    "Aus Gemüsebrühe, Milch und Proteinpulver eine cremige Sosse rühren. Eier, Muskat, Salz und Pfeffer unterrühren.",
+    "Nudeln (roh), Schinken und Käse in eine Auflaufform (20 × 30 cm) geben, mit der Sosse übergiessen und leicht vermischen.",
+    "Mit geriebenem Käse bestreuen und 45 Minuten backen."
+  ],
+  "notes": "",
+  "source": "Femify (Rezept von Madlen)",
+  "nutrition": {
+    "kcal": 641,
+    "protein": 58,
+    "carbs": 64,
+    "fat": 15,
+    "fiber": 6
+  },
+  "createdAt": 1796208339408,
+  "updatedAt": 1796208339408
+}
