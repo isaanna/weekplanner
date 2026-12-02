@@ -19,17 +19,19 @@ Vor jedem Eintragen von Rezepten automatisch gegen diese Liste prüfen (Zutaten,
 
 - Hauptsächlich Kartoffeln, mit Fleisch
 - Gesund oder proteinreich
-- Jedes Rezept ist entweder **herzhaft** oder **süß** (genau eins der beiden Tags)
+- Jedes Rezept ist entweder **herzhaft** oder **süss** (genau eins der beiden Tags)
 - Viel Gemüse, gesunde Kohlenhydrate (Kartoffeln, Vollkorn, Hülsenfrüchte)
 
 ## Regeln für Rezepte
+
+- **Schweizer Schreibweise:** in Rezepten immer **ss statt ß** (Titel, Zutaten, Schritte, Notizen, Tags)
 
 - Einfach: höchstens ca. **7 Zutaten** (Salz, Pfeffer, Öl zählen nicht)
 - **Snacks:** in höchstens 10–15 Minuten fertig, schnell vor dem Fernsehabend
 - Zutaten: eine pro Zeile, Menge zuerst, Ziffern statt Wörter
 - Nährwerte immer **pro Portion** schätzen: `kcal, protein, carbs, fat, fiber` (ganze Zahlen)
 - `shelfLifeDays` angeben (Tage im Kühlschrank)
-- Tags nur aus der festen Liste: herzhaft, süß, gesund, leicht, viel Gemüse, proteinreich, Vollkorn, low carb, vegetarisch, vegan, schnell, meal-prep-tauglich, einfrierbar
+- Tags nur aus der festen Liste: herzhaft, süss, gesund, leicht, viel Gemüse, proteinreich, Vollkorn, low carb, vegetarisch, vegan, schnell, meal-prep-tauglich, einfrierbar
 - Kapitel nur aus: Frühstück, Vorspeisen & Salate, Suppen, Hauptgerichte, Beilagen, Snacks, Backen, Desserts, Getränke, Sonstiges
 
 ## Meal-Prep

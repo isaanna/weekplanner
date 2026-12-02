@@ -438,7 +438,9 @@ ol.steps li { gap: 12px; }
 (() => {
   // ---------- Struktur (keine Inhalte – alle Inhalte kommen aus der Datenbank) ----------
   const CATS = ["Frühstück", "Vorspeisen & Salate", "Suppen", "Hauptgerichte", "Beilagen", "Snacks", "Backen", "Desserts", "Getränke", "Sonstiges"];
-  const TAGS = ["herzhaft", "süß", "gesund", "leicht", "viel Gemüse", "proteinreich", "Vollkorn", "low carb", "vegetarisch", "vegan", "schnell", "meal-prep-tauglich", "einfrierbar"];
+  const TAGS = ["herzhaft", "süss", "gesund", "leicht", "viel Gemüse", "proteinreich", "Vollkorn", "low carb", "vegetarisch", "vegan", "schnell", "meal-prep-tauglich", "einfrierbar"];
+  // Schweizer Schreibweise: "süss" statt "süß" (alte Daten werden angepasst)
+  const normTag = (t) => String(t ?? "").replace(/ß/g, "ss");
   const NUT = [["kcal", "Kalorien", "kcal"], ["protein", "Eiweiß", "g"], ["carbs", "Kohlenhydrate", "g"], ["fat", "Fett", "g"], ["fiber", "Ballaststoffe", "g"]];
   const SLOTS = ["Frühstück", "Mittagessen", "Abendessen", "Snack"];
   const PLAN_SLOTS = ["Frühstück", "Mittagessen", "Abendessen"];
@@ -708,7 +710,7 @@ ol.steps li { gap: 12px; }
         h("div", { class: "chips" }, ["Frühstück", "Mittagessen", "Abendessen", "Snack"].map(s =>
           h("button", { type: "button", class: "chip", "aria-pressed": DICE.slot === s ? "true" : "false", onclick: () => { DICE.slot = s; rollDice(); draw(); } }, s))),
         h("div", { class: "chips" },
-          ["egal", "herzhaft", "süß"].map(t => h("button", { type: "button", class: "chip", "aria-pressed": DICE.taste === t ? "true" : "false", onclick: () => { DICE.taste = t; rollDice(); draw(); } }, t === "egal" ? "herzhaft oder süß" : t)),
+          ["egal", "herzhaft", "süss"].map(t => h("button", { type: "button", class: "chip", "aria-pressed": DICE.taste === t ? "true" : "false", onclick: () => { DICE.taste = t; rollDice(); draw(); } }, t === "egal" ? "herzhaft oder süss" : t)),
           h("button", { type: "button", class: "chip", "aria-pressed": DICE.quick ? "true" : "false", onclick: () => { DICE.quick = !DICE.quick; rollDice(); draw(); } }, "nur schnell")));
       if (DICE.rolled) {
         const picks = DICE.picks.map(id => S.recipes.find(r => r.id === id)).filter(Boolean);
@@ -860,7 +862,7 @@ Wenn das Rezept eine Portionszahl hat, behalte sie.
 
 REZEPT:
 ${JSON.stringify({ title: r.title, servings: r.servings, ingredients: r.ingredients, steps: r.steps })}`);
-      const patch = { nutrition: cleanNut(out.nutrition), tags: arr(out.tags).filter(t => TAGS.includes(t)), updatedAt: Date.now() };
+      const patch = { nutrition: cleanNut(out.nutrition), tags: arr(out.tags).map(normTag).filter(t => TAGS.includes(t)), updatedAt: Date.now() };
       if (!r.servings && num(out.servings)) patch.servings = Math.round(num(out.servings));
       if (num(out.shelfLifeDays)) patch.shelfLifeDays = Math.round(num(out.shelfLifeDays));
       if (arr(r.tags).length) patch.tags = [...new Set([...r.tags, ...patch.tags])];
@@ -893,7 +895,7 @@ ${JSON.stringify({ title: r.title, servings: r.servings, ingredients: r.ingredie
   function fillDraft(d, out) {
     d.title = out.title || d.title;
     d.category = CATS.includes(out.category) ? out.category : "Sonstiges";
-    d.tags = arr(out.tags).filter(t => TAGS.includes(t));
+    d.tags = arr(out.tags).map(normTag).filter(t => TAGS.includes(t));
     d.servings = out.servings ? String(out.servings) : "";
     d.time = str(out.time);
     d.shelfLifeDays = out.shelfLifeDays ? String(out.shelfLifeDays) : "";
@@ -973,7 +975,7 @@ ${JSON.stringify({ title: r.title, servings: r.servings, ingredients: r.ingredie
 Extrahiere NUR das Rezept und antworte ausschließlich mit JSON in genau dieser Form:
 ${RECIPE_SHAPE}
 Regeln:
-- Alles auf Deutsch. Übersetze fremdsprachige Rezepte.
+- Alles auf Deutsch in Schweizer Schreibweise (immer ss statt ß). Übersetze fremdsprachige Rezepte.
 - Jede Zutat als eigene Zeile, Menge zuerst, Ziffern statt Wörter. Mengen exakt übernehmen, nichts erfinden.
 - Schritte als kurze, vollständige Sätze, einer pro Eintrag, ohne Nummerierung.
 - "notes": Tipps, Varianten oder persönliche Hinweise aus dem Text; sonst "".
@@ -996,7 +998,7 @@ ${d.raw || "(kein Text – siehe Bilder)"}`;
   const lines = (s) => str(s).split("\n").map(x => x.replace(/^\s*(?:[-•*]|\d+[.)])\s*/, "").trim()).filter(Boolean);
   function recordFrom(o) {
     return { title: str(o.title).trim() || "Ohne Titel", category: CATS.includes(o.category) ? o.category : "Sonstiges",
-      tags: arr(o.tags).filter(t => TAGS.includes(t)), servings: Math.round(num(o.servings)) || null, time: str(o.time).trim(),
+      tags: arr(o.tags).map(normTag).filter(t => TAGS.includes(t)), servings: Math.round(num(o.servings)) || null, time: str(o.time).trim(),
       shelfLifeDays: Math.round(num(o.shelfLifeDays)) || null,
       ingredients: Array.isArray(o.ingredients) ? o.ingredients.map(str).filter(Boolean) : lines(o.ingredients),
       steps: Array.isArray(o.steps) ? o.steps.map(str).filter(Boolean) : lines(o.steps),
@@ -1131,7 +1133,7 @@ Regeln:
 - ABWECHSLUNG ZWISCHEN WOCHEN: Nimm überwiegend andere Gerichte als in den letzten Wochen (siehe unten), aber gern ähnliche Grundzutaten, damit das Einkaufen überschaubar bleibt.
 - Einkaufsliste: alle Zutaten, auf die geplanten Portionen umgerechnet, zusammengefasst, in Einkaufsmengen. Vorräte (Salz, Pfeffer, Öl, Gewürze, Brühe) unter "pantry".
 - Neue Rezepte: einfach, höchstens ca. 7 Zutaten, Supermarkt-Zutaten, realistische Nährwerte pro Portion, Hausregeln beachten.
-- Alles auf Deutsch.`;
+- Alles auf Deutsch in Schweizer Schreibweise (immer ss statt ß).`;
   }
 
   function cleanPlan(out) {
@@ -1730,7 +1732,7 @@ Regeln:
     return { title: str(out.title), items: arr(out.items).slice(0, 20).map(i => ({ name: str(i?.name), amount: str(i?.amount), kcal: num(i?.kcal) })),
       nutrition: Object.fromEntries(NUT.map(([k]) => [k, nut[k] ?? ""])), confidence: ["hoch", "mittel", "niedrig"].includes(out.confidence) ? out.confidence : "", note: str(out.note), correction: "" };
   }
-  const PHOTO_JSON = `{"title": "kurzer deutscher Name der Mahlzeit", "items": [{"name": string, "amount": "z. B. 150 g oder 1 Stück", "kcal": Zahl}], "nutrition": {"kcal": Zahl, "protein": Zahl, "carbs": Zahl, "fat": Zahl, "fiber": Zahl}, "confidence": "hoch" | "mittel" | "niedrig", "note": "kurz, was unsicher ist"}`;
+  const PHOTO_JSON = `{"title": "kurzer deutscher Name der Mahlzeit (Schweizer Schreibweise, ss statt ß)", "items": [{"name": string, "amount": "z. B. 150 g oder 1 Stück", "kcal": Zahl}], "nutrition": {"kcal": Zahl, "protein": Zahl, "carbs": Zahl, "fat": Zahl, "fiber": Zahl}, "confidence": "hoch" | "mittel" | "niedrig", "note": "kurz, was unsicher ist"}`;
   async function recalcPhoto() {
     const ph = S.photo; if (!ph || !ph.draft) return;
     const d = ph.draft;
@@ -1769,7 +1771,7 @@ Gramm für Eiweiß, Kohlenhydrate, Fett, Ballaststoffe; ganze Zahlen.`, "default
       const out = await ask(`Du bist ein Ernährungsassistent. Auf dem Foto ist eine Mahlzeit, die eine Person gegessen hat oder gleich isst.
 Erkenne alle Lebensmittel und schätze die Mengen anhand üblicher Teller-, Schüssel- und Besteckgrößen. Schätze die Nährwerte für ALLES, was auf dem Foto zu sehen ist (so wie abgebildet), nach üblichen Nährwerttabellen (BLS/USDA).
 ${hint ? `Hinweis der Person: ${hint}\n` : ""}Antworte ausschließlich mit JSON:
-{"title": "kurzer deutscher Name der Mahlzeit", "items": [{"name": string, "amount": "z. B. 150 g oder 1 Stück", "kcal": Zahl}], "nutrition": {"kcal": Zahl, "protein": Zahl, "carbs": Zahl, "fat": Zahl, "fiber": Zahl}, "confidence": "hoch" | "mittel" | "niedrig", "note": "kurz, was unsicher ist (z. B. Öl oder Soße nicht sichtbar)"}
+{"title": "kurzer deutscher Name der Mahlzeit (Schweizer Schreibweise, ss statt ß)", "items": [{"name": string, "amount": "z. B. 150 g oder 1 Stück", "kcal": Zahl}], "nutrition": {"kcal": Zahl, "protein": Zahl, "carbs": Zahl, "fat": Zahl, "fiber": Zahl}, "confidence": "hoch" | "mittel" | "niedrig", "note": "kurz, was unsicher ist (z. B. Öl oder Soße nicht sichtbar)"}
 Gramm für Eiweiß, Kohlenhydrate, Fett, Ballaststoffe; ganze Zahlen. Wenn auf dem Foto kein Essen zu erkennen ist: {"title": "", "items": [], "nutrition": {}, "confidence": "niedrig", "note": "Kein Essen erkannt."}`, "default", { images: [img] });
       const nut = cleanNut(out && out.nutrition) || {};
       if (!str(out?.title).trim() && !arr(out?.items).length) { S.photo = { hint, err: str(out?.note) || "Auf dem Foto wurde kein Essen erkannt. Versuch es mit einem anderen Bild." }; }
