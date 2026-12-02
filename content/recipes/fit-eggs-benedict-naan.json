@@ -1,0 +1,38 @@
+{
+  "title": "Eggs Benedict Naan Edition",
+  "category": "Frühstück",
+  "tags": [
+    "herzhaft",
+    "proteinreich"
+  ],
+  "servings": 2,
+  "time": "15 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "2 kleine Vollkorn-Naan oder Fladenbrote",
+    "4 Eier",
+    "80 g Putenschinken",
+    "100 g Babyspinat",
+    "100 g Skyr",
+    "1 TL Senf + 1 EL Zitronensaft",
+    "Kurkuma, Salz, Pfeffer, Schnittlauch"
+  ],
+  "steps": [
+    "Naan kurz in der Pfanne oder im Ofen aufbacken.",
+    "Spinat in einer Pfanne zusammenfallen lassen und salzen.",
+    "Wasser mit einem Schuss Essig aufkochen, Hitze reduzieren und die Eier 3–4 Minuten pochieren.",
+    "Skyr mit Senf, Zitronensaft, Kurkuma und Salz verrühren und leicht erwärmen (nicht kochen) als leichte Hollandaise.",
+    "Naan mit Spinat, Schinken und je 2 Eiern belegen, Sosse darüber, mit Schnittlauch bestreuen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 470,
+    "protein": 36,
+    "carbs": 44,
+    "fat": 16,
+    "fiber": 5
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

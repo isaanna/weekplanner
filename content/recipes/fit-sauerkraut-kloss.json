@@ -1,0 +1,37 @@
+{
+  "title": "Sauerkraut-Kloss-Auflauf",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich"
+  ],
+  "servings": 4,
+  "time": "35 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "600 g halbe Kartoffelklösse (Kühlregal)",
+    "500 g Sauerkraut",
+    "300 g Kasseler (mager, gewürfelt)",
+    "200 ml Milch (1,5 %)",
+    "150 g Light-Frischkäse",
+    "60 g geriebener Light-Käse",
+    "Kümmel, Pfeffer, Zwiebelpulver"
+  ],
+  "steps": [
+    "Ofen auf 200 °C Ober-/Unterhitze vorheizen.",
+    "Klösse halbieren und mit Sauerkraut und Kasseler in eine Auflaufform geben.",
+    "Milch und Frischkäse mit den Gewürzen verrühren und darübergiessen.",
+    "Mit Käse bestreuen und 25 Minuten backen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 440,
+    "protein": 31,
+    "carbs": 50,
+    "fat": 12,
+    "fiber": 7
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Flammkuchen-Gnocchi-Auflauf",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich"
+  ],
+  "servings": 4,
+  "time": "30 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "600 g Gnocchi (Kühlregal)",
+    "150 g Kochschinkenwürfel",
+    "250 g Magerquark",
+    "150 g Crème légère",
+    "2 Stangen Lauch",
+    "60 g geriebener Light-Käse",
+    "Salz, Pfeffer, Muskat, Zwiebelpulver"
+  ],
+  "steps": [
+    "Ofen auf 200 °C Ober-/Unterhitze vorheizen.",
+    "Lauch in feine Ringe schneiden und mit dem Schinken in wenig Öl 3 Minuten anbraten.",
+    "Quark und Crème légère glatt rühren und würzen.",
+    "Gnocchi (roh), Lauch-Schinken und Quarkcreme in einer Auflaufform mischen.",
+    "Mit Käse bestreuen und 20 Minuten goldbraun backen."
+  ],
+  "notes": "Lauch statt Zwiebeln, wie beim Flammkuchen.",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 475,
+    "protein": 31,
+    "carbs": 58,
+    "fat": 11,
+    "fiber": 6
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

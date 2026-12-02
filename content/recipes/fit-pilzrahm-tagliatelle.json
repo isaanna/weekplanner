@@ -1,0 +1,40 @@
+{
+  "title": "Pilzrahm-Tagliatelle mit Hähnchen",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "Vollkorn",
+    "schnell"
+  ],
+  "servings": 4,
+  "time": "20 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "300 g Vollkorn-Tagliatelle",
+    "400 g Hähnchenbrust",
+    "500 g gemischte Pilze (Champignons, Kräuterseitlinge)",
+    "200 ml Cremefine 7 %",
+    "100 g Light-Frischkäse",
+    "25 g Parmesan",
+    "Petersilie, Knoblauch, Thymian"
+  ],
+  "steps": [
+    "Tagliatelle kochen.",
+    "Hähnchen in Streifen schneiden, würzen und in wenig Öl anbraten, herausnehmen.",
+    "Pilze in Scheiben kräftig anbraten, Knoblauch und Thymian dazugeben.",
+    "Cremefine und Frischkäse einrühren, Hähnchen zurück in die Pfanne geben und 3 Minuten köcheln.",
+    "Parmesan, Petersilie und Tagliatelle untermischen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 535,
+    "protein": 44,
+    "carbs": 52,
+    "fat": 13,
+    "fiber": 10
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Airfryer-One-Pot-Ramen",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "schnell"
+  ],
+  "servings": 2,
+  "time": "20 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "120 g Vollkorn-Mie- oder Ramen-Nudeln",
+    "300 g Hähnchenbrust",
+    "2 Eier",
+    "600 ml heisse Hühnerbrühe",
+    "2 Pak Choi",
+    "1 Möhre",
+    "150 g Champignons",
+    "2 EL Sojasauce, Ingwer, Knoblauch, Chili"
+  ],
+  "steps": [
+    "Eier 7 Minuten kochen, abschrecken und schälen.",
+    "Hähnchen in dünne Streifen, Möhre in feine Stifte, Pilze in Scheiben und Pak Choi in Stücke schneiden.",
+    "Hähnchen mit Sojasauce, Ingwer und Knoblauch mischen und in einer airfryergeeigneten Form 8 Minuten bei 200 °C garen.",
+    "Gemüse, Nudeln und heisse Brühe dazugeben, umrühren und weitere 6–8 Minuten garen, bis die Nudeln weich sind.",
+    "In Schalen verteilen und mit den halbierten Eiern servieren."
+  ],
+  "notes": "Frühlingszwiebeln aus dem Original weggelassen.",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 510,
+    "protein": 52,
+    "carbs": 50,
+    "fat": 10,
+    "fiber": 8
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

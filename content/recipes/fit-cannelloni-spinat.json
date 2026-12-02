@@ -1,0 +1,41 @@
+{
+  "title": "Cannelloni-Spinat-Auflauf",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "vegetarisch",
+    "viel Gemüse",
+    "einfrierbar"
+  ],
+  "servings": 4,
+  "time": "45 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "250 g Cannelloni (ca. 16 Stück)",
+    "450 g TK-Blattspinat (aufgetaut)",
+    "250 g Magerquark",
+    "200 g Hüttenkäse",
+    "500 g passierte Tomaten",
+    "60 g geriebener Light-Käse",
+    "Knoblauch, Muskat, Oregano"
+  ],
+  "steps": [
+    "Ofen auf 200 °C vorheizen.",
+    "Spinat gut ausdrücken, hacken und mit Quark, Hüttenkäse, Knoblauch, Muskat und Salz mischen.",
+    "Masse in einen Gefrierbeutel geben, eine Ecke abschneiden und die Cannelloni füllen.",
+    "Die Hälfte der passierten Tomaten (gewürzt) in eine Form geben, Cannelloni darauflegen und mit der restlichen Sosse bedecken.",
+    "Mit Käse bestreuen, zudecken und 25 Minuten backen, dann offen 10 Minuten überbacken."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 420,
+    "protein": 31,
+    "carbs": 52,
+    "fat": 7,
+    "fiber": 10
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

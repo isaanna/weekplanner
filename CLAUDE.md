@@ -6,7 +6,7 @@ Anweisungen für Claude bei der Arbeit an diesem Repository und an den Daten von
 
 Niemals in Rezepten, Plänen oder Vorschlägen verwenden:
 
-- Zwiebeln (auch Schalotten, Frühlingszwiebeln). Können einfach weggelassen werden
+- Zwiebeln (auch Schalotten, Frühlingszwiebeln). Können einfach weggelassen werden. **Zwiebelpulver ist erlaubt** (mögen wir)
 - Blumenkohl
 - Gurke
 - Brokkoli

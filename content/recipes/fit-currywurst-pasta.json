@@ -1,0 +1,41 @@
+{
+  "title": "Currywurst-Pasta",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "Vollkorn",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "25 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "300 g Vollkorn-Penne",
+    "4 Geflügel-Bratwürste (light)",
+    "200 g Hähnchenbrust",
+    "500 g passierte Tomaten",
+    "2 Paprika",
+    "1 EL Tomatenmark",
+    "100 g Light-Frischkäse",
+    "Currypulver, Paprika edelsüss, Zwiebelpulver, 1 TL Honig"
+  ],
+  "steps": [
+    "Pasta kochen.",
+    "Würste in Scheiben, Hähnchen in Würfel schneiden und in wenig Öl anbraten.",
+    "Paprika würfeln und mitbraten, Tomatenmark und 2 TL Curry kurz mitrösten.",
+    "Passierte Tomaten, Honig und Frischkäse dazugeben und 8 Minuten köcheln.",
+    "Pasta untermischen und mit Curry bestäuben."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 555,
+    "protein": 41,
+    "carbs": 60,
+    "fat": 13,
+    "fiber": 11
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

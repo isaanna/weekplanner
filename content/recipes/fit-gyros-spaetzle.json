@@ -1,0 +1,39 @@
+{
+  "title": "Gyros-Spätzle-Auflauf",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "35 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "500 g Hähnchenbrust",
+    "400 g Spätzle (Kühlregal)",
+    "2 Paprika",
+    "200 g Kirschtomaten",
+    "250 g Magerquark + 100 ml Milch",
+    "60 g Feta light",
+    "Gyrosgewürz, Knoblauch"
+  ],
+  "steps": [
+    "Ofen auf 200 °C vorheizen.",
+    "Hähnchen in Streifen schneiden, mit Gyrosgewürz mischen und in wenig Öl scharf anbraten.",
+    "Paprika in Streifen schneiden, Tomaten halbieren.",
+    "Quark mit Milch, Knoblauch und Salz verrühren.",
+    "Spätzle, Hähnchen, Gemüse und Quarksosse in einer Form mischen, Feta darüberbröseln und 20 Minuten backen."
+  ],
+  "notes": "Zwiebeln weggelassen, Quarksosse statt Tzatziki (ohne Gurke).",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 475,
+    "protein": 47,
+    "carbs": 44,
+    "fat": 12,
+    "fiber": 5
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

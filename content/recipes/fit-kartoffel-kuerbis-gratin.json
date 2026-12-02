@@ -1,0 +1,40 @@
+{
+  "title": "Kartoffel-Kürbis-Gratin mit Schinken",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "gesund",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "60 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "600 g Kartoffeln",
+    "500 g Hokkaidokürbis",
+    "200 g Kochschinkenwürfel",
+    "300 ml Milch (1,5 %)",
+    "150 g Light-Frischkäse",
+    "80 g geriebener Light-Käse",
+    "Muskat, Knoblauch, Salz, Pfeffer"
+  ],
+  "steps": [
+    "Ofen auf 190 °C vorheizen.",
+    "Kartoffeln schälen, Kürbis entkernen und beides in dünne Scheiben hobeln.",
+    "Milch mit Frischkäse, Knoblauch und Gewürzen glatt rühren.",
+    "Kartoffeln, Kürbis und Schinken in eine Form schichten und mit der Milch übergiessen.",
+    "Mit Käse bestreuen und 45 Minuten backen, bis alles weich und goldbraun ist."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 360,
+    "protein": 27,
+    "carbs": 38,
+    "fat": 10,
+    "fiber": 6
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

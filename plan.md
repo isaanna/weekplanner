@@ -285,3 +285,5 @@ Aktueller Inhalt: 83 Rezepte (20 Frühstück, 50 Hauptgerichte, 10 Snacks, 3 eig
 # Runde 12 – Rezepte in Mengen übernehmen
 - [x] 36 Rezepte aus Rezepte.docx (Femify-Screenshots) als einzelne Rezepte eingetragen: Zwiebeln, Lauchzwiebeln und Gurke weggelassen bzw. ersetzt und in den Notizen vermerkt, kcal/Eiweiss aus der Vorlage, übrige Nährwerte geschätzt
 - [x] Sammel-Import: viele Screenshots auf einmal hochladen, Claude ordnet die Bilder den Rezepten zu (auch über Paketgrenzen hinweg), Liste zum Abhaken, Doppelte werden erkannt und nicht vorausgewählt
+- [x] 39 weitere Gerichte (Liste aus einer Fitness-Rezept-App) als eigene, leichte Rezepte geschrieben: Vollkorn, mageres Fleisch, Skyr/Quark statt Rahm, ohne Zwiebeln und Gurke
+- [x] Regel ergänzt: Zwiebelpulver ist erlaubt

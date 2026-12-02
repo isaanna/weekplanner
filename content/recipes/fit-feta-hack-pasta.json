@@ -1,0 +1,42 @@
+{
+  "title": "Feta-Hackfleisch-Pasta aus dem Ofen",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "gesund",
+    "Vollkorn",
+    "viel Gemüse",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "35 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "300 g Vollkorn-Pasta",
+    "400 g Rinderhack (mager)",
+    "150 g Feta light",
+    "400 g Kirschtomaten",
+    "1 Zucchini",
+    "100 g Babyspinat",
+    "Knoblauch, Oregano, Chiliflocken"
+  ],
+  "steps": [
+    "Ofen auf 200 °C vorheizen. Tomaten und gewürfelte Zucchini in eine Form geben, Feta in die Mitte legen, würzen und mit wenig Öl beträufeln. 25 Minuten backen.",
+    "Pasta kochen.",
+    "Hack krümelig anbraten und würzen.",
+    "Feta und Tomaten in der Form zerdrücken und zu einer Sosse verrühren, Spinat unterheben.",
+    "Pasta und Hack untermischen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 540,
+    "protein": 40,
+    "carbs": 55,
+    "fat": 16,
+    "fiber": 11
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

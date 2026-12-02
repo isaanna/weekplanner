@@ -1,0 +1,38 @@
+{
+  "title": "Fitness-Currywurst mit Ofenkartoffeln",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich"
+  ],
+  "servings": 2,
+  "time": "30 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "400 g Kartoffeln",
+    "4 Geflügel-Bratwürste (light)",
+    "200 g passierte Tomaten",
+    "1 EL Tomatenmark",
+    "1 rote Paprika",
+    "1 TL Honig",
+    "Currypulver, Paprika edelsüss, Zwiebelpulver, 1 Spritzer Apfelessig"
+  ],
+  "steps": [
+    "Kartoffeln in Spalten schneiden, mit wenig Öl und Salz mischen und bei 200 °C 25 Minuten im Ofen oder Airfryer backen.",
+    "Paprika fein würfeln und in einem kleinen Topf anbraten.",
+    "Tomatenmark kurz mitrösten, passierte Tomaten, Honig, Essig und Gewürze dazugeben und 10 Minuten köcheln. Fein pürieren.",
+    "Würste in einer Pfanne ohne Fett rundum braten und in Scheiben schneiden.",
+    "Wurst mit Sosse und Kartoffeln anrichten, mit Curry bestäuben."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 450,
+    "protein": 30,
+    "carbs": 41,
+    "fat": 16,
+    "fiber": 7
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

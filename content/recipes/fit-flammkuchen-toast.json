@@ -1,0 +1,39 @@
+{
+  "title": "Protein-Flammkuchen-Toast",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "schnell"
+  ],
+  "servings": 2,
+  "time": "15 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "4 Scheiben Vollkorntoast",
+    "150 g Magerquark",
+    "30 g Crème légère",
+    "80 g Putenschinkenwürfel",
+    "1 kleine Stange Lauch",
+    "40 g geriebener Light-Käse",
+    "Salz, Pfeffer, Muskat"
+  ],
+  "steps": [
+    "Ofen oder Airfryer auf 200 °C vorheizen.",
+    "Lauch in sehr feine Ringe schneiden.",
+    "Quark mit Crème légère und Gewürzen verrühren und auf die Toasts streichen.",
+    "Mit Lauch, Schinken und Käse belegen.",
+    "8–10 Minuten backen, bis der Käse goldbraun ist."
+  ],
+  "notes": "Lauch statt Zwiebeln.",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 340,
+    "protein": 30,
+    "carbs": 30,
+    "fat": 9,
+    "fiber": 5
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

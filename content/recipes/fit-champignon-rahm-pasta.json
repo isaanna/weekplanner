@@ -1,0 +1,42 @@
+{
+  "title": "Champignon-Rahm-Pasta mit weissen Bohnen",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "vegetarisch",
+    "gesund",
+    "Vollkorn",
+    "viel Gemüse"
+  ],
+  "servings": 4,
+  "time": "20 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "300 g Vollkorn-Penne",
+    "500 g Champignons",
+    "1 Dose weisse Bohnen (240 g abgetropft)",
+    "200 ml Cremefine 7 %",
+    "150 g Light-Frischkäse",
+    "100 g Babyspinat",
+    "30 g Parmesan",
+    "Knoblauch, Thymian, Petersilie"
+  ],
+  "steps": [
+    "Pasta in Salzwasser kochen, eine Tasse Kochwasser aufheben.",
+    "Champignons in Scheiben schneiden und in wenig Öl kräftig anbraten, Knoblauch und Thymian dazugeben.",
+    "Bohnen, Cremefine und Frischkäse einrühren, 3 Minuten köcheln.",
+    "Spinat und Parmesan unterrühren, mit etwas Kochwasser cremig machen.",
+    "Pasta untermischen und mit Petersilie servieren."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 470,
+    "protein": 27,
+    "carbs": 62,
+    "fat": 11,
+    "fiber": 15
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

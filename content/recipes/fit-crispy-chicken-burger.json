@@ -1,0 +1,38 @@
+{
+  "title": "Crispy-Chicken-Burger",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich"
+  ],
+  "servings": 4,
+  "time": "25 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "500 g Hähnchenbrust",
+    "1 Ei",
+    "60 g Cornflakes (ungesüsst)",
+    "4 Vollkorn-Burgerbrötchen",
+    "1 Kopfsalat + 2 Tomaten",
+    "100 g Skyr",
+    "Paprika edelsüss, Knoblauch, Salz, Pfeffer, Ölspray"
+  ],
+  "steps": [
+    "Hähnchen in 4 flache Stücke schneiden und würzen.",
+    "Cornflakes grob zerbröseln. Hähnchen erst im verquirlten Ei, dann in den Cornflakes wenden.",
+    "Mit Ölspray besprühen und im Airfryer bei 200 °C 12–14 Minuten knusprig garen (oder 18 Minuten im Ofen).",
+    "Skyr mit Paprika, Knoblauch und Salz verrühren.",
+    "Brötchen aufbacken und mit Sosse, Salat, Tomate und Hähnchen belegen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 430,
+    "protein": 41,
+    "carbs": 46,
+    "fat": 7,
+    "fiber": 6
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

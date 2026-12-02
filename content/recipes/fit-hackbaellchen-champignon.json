@@ -1,0 +1,41 @@
+{
+  "title": "Hackbällchen in Champignon-Rahmsosse mit Kartoffeln",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "meal-prep-tauglich",
+    "einfrierbar"
+  ],
+  "servings": 4,
+  "time": "35 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "500 g Rinderhack (mager)",
+    "1 Ei",
+    "30 g Haferflocken",
+    "400 g Champignons",
+    "200 ml Cremefine 7 %",
+    "200 ml Gemüsebrühe",
+    "800 g Kartoffeln",
+    "Petersilie, Senf, Paprika, Zwiebelpulver"
+  ],
+  "steps": [
+    "Kartoffeln schälen und in Salzwasser 20 Minuten kochen.",
+    "Hack mit Ei, Haferflocken, 1 TL Senf und Gewürzen verkneten und kleine Bällchen formen.",
+    "Bällchen in wenig Öl rundum anbraten, herausnehmen.",
+    "Champignons in Scheiben in der gleichen Pfanne anbraten, mit Brühe und Cremefine ablöschen.",
+    "Bällchen zurückgeben, 8 Minuten köcheln, mit Petersilie bestreuen und mit den Kartoffeln servieren."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 460,
+    "protein": 37,
+    "carbs": 40,
+    "fat": 16,
+    "fiber": 7
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

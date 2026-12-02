@@ -1,0 +1,38 @@
+{
+  "title": "Big-Mac-Bratkartoffeln",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich"
+  ],
+  "servings": 4,
+  "time": "30 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "800 g Kartoffeln (festkochend)",
+    "400 g Rinderhack (mager)",
+    "60 g geriebener Light-Cheddar",
+    "½ Eisbergsalat",
+    "2 Tomaten",
+    "150 g Skyr + 1 EL Senf + 1 EL Ketchup (light)",
+    "Paprika, Zwiebelpulver, Salz, Pfeffer"
+  ],
+  "steps": [
+    "Kartoffeln in kleine Würfel schneiden, 8 Minuten vorkochen und abtropfen lassen.",
+    "In einer grossen Pfanne mit wenig Öl 10–12 Minuten knusprig braten.",
+    "Hack dazugeben, krümelig mitbraten und würzen. Cheddar darüberstreuen und schmelzen lassen.",
+    "Skyr mit Senf, Ketchup, Paprika und Zwiebelpulver zur Burgersosse verrühren.",
+    "Mit geschnittenem Eisbergsalat, Tomaten und Sosse servieren."
+  ],
+  "notes": "Gewürzgurken und Zwiebeln aus dem Big-Mac-Original weggelassen.",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 440,
+    "protein": 34,
+    "carbs": 40,
+    "fat": 14,
+    "fiber": 6
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

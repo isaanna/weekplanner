@@ -1,0 +1,42 @@
+{
+  "title": "Cremiger One-Pot mit Hackfleisch",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "gesund",
+    "viel Gemüse",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "25 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "400 g Rinderhack (mager)",
+    "250 g Vollkorn-Fusilli",
+    "500 g passierte Tomaten",
+    "600 ml Gemüsebrühe",
+    "2 Paprika",
+    "1 Zucchini",
+    "100 g Light-Frischkäse",
+    "Knoblauch, Paprika, Oregano, Zwiebelpulver"
+  ],
+  "steps": [
+    "Paprika und Zucchini klein würfeln.",
+    "Hack in einem grossen Topf krümelig anbraten und würzen.",
+    "Gemüse kurz mitbraten.",
+    "Passierte Tomaten, Brühe und Nudeln (roh) dazugeben, aufkochen und offen 12–14 Minuten köcheln, bis die Nudeln gar sind. Oft umrühren.",
+    "Frischkäse einrühren und abschmecken."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 470,
+    "protein": 36,
+    "carbs": 54,
+    "fat": 10,
+    "fiber": 11
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

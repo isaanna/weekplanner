@@ -1,0 +1,40 @@
+{
+  "title": "Protein-Cloud-Pancakes mit Beeren",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 3,
+  "time": "15 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "4 Eier",
+    "250 g Magerquark",
+    "40 g Proteinpulver Vanille",
+    "60 g feine Haferflocken",
+    "1 TL Backpulver",
+    "150 g Beeren",
+    "Ölspray"
+  ],
+  "steps": [
+    "Eier trennen und das Eiweiss mit einer Prise Salz steif schlagen.",
+    "Eigelb, Quark, Proteinpulver, Haferflocken und Backpulver glatt rühren.",
+    "Eischnee vorsichtig unterheben.",
+    "Pfanne mit Ölspray bei mittlerer Hitze erhitzen, kleine hohe Pancakes hineinsetzen, zudecken und 2–3 Minuten backen. Wenden und 1–2 Minuten fertig backen.",
+    "Mit Beeren servieren."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 300,
+    "protein": 32,
+    "carbs": 22,
+    "fat": 8,
+    "fiber": 4
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

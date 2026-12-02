@@ -1,0 +1,41 @@
+{
+  "title": "Gebratener Reis Fitness-Edition",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "gesund",
+    "viel Gemüse",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "20 Min.",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "200 g Vollkorn-Basmatireis (am Vortag gekocht)",
+    "500 g Hähnchenbrust",
+    "300 g TK-Erbsen-Möhren",
+    "2 Paprika",
+    "4 Eier",
+    "150 g TK-Edamame (geschält)",
+    "4 EL Sojasauce (salzarm), Knoblauch, Ingwer"
+  ],
+  "steps": [
+    "Reis am Vortag kochen und kalt stellen (so wird er beim Braten nicht matschig).",
+    "Hähnchen klein würfeln und in wenig Öl im Wok anbraten, herausnehmen.",
+    "Paprika würfeln und mit Erbsen-Möhren und Edamame 4 Minuten braten.",
+    "Gemüse zur Seite schieben, Eier hineingeben und zu Rührei braten.",
+    "Reis und Hähnchen dazugeben, mit Sojasauce, Knoblauch und Ingwer würzen und alles kräftig durchbraten."
+  ],
+  "notes": "Frühlingszwiebeln weggelassen.",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 545,
+    "protein": 47,
+    "carbs": 50,
+    "fat": 15,
+    "fiber": 10
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Kalorienarmes Aioli",
+  "category": "Sonstiges",
+  "tags": [
+    "herzhaft",
+    "leicht",
+    "low carb",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 6,
+  "time": "5 Min.",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "200 g Skyr",
+    "40 g Salatmayonnaise light",
+    "2–3 Knoblauchzehen",
+    "1 TL Senf",
+    "1 EL Zitronensaft",
+    "Salz, Pfeffer"
+  ],
+  "steps": [
+    "Knoblauch fein reiben.",
+    "Alle Zutaten glatt rühren und abschmecken.",
+    "Mindestens 10 Minuten durchziehen lassen."
+  ],
+  "notes": "Portion = ca. 2 EL. Passt zu Ofenkartoffeln, Gemüse und Fleisch.",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 55,
+    "protein": 4,
+    "carbs": 3,
+    "fat": 3,
+    "fiber": 0
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

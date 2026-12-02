@@ -1,0 +1,42 @@
+{
+  "title": "Indisches Butter-Chicken mit Kichererbsen",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "gesund",
+    "meal-prep-tauglich",
+    "einfrierbar"
+  ],
+  "servings": 4,
+  "time": "40 Min. + 30 Min. marinieren",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "600 g Hähnchenbrust",
+    "200 g Skyr",
+    "400 g passierte Tomaten",
+    "20 g Butter",
+    "1 Dose Kichererbsen (240 g abgetropft)",
+    "160 g Vollkorn-Basmatireis",
+    "150 g Babyspinat",
+    "2 TL Garam Masala, 1 TL Curry, 1 TL Kurkuma, Ingwer, Knoblauch, Paprika"
+  ],
+  "steps": [
+    "Hähnchen würfeln, mit 100 g Skyr und der Hälfte der Gewürze mischen und mindestens 30 Minuten marinieren.",
+    "Reis kochen.",
+    "Butter in einer Pfanne schmelzen, Hähnchen darin rundum anbraten.",
+    "Restliche Gewürze kurz mitrösten, passierte Tomaten und Kichererbsen dazugeben und 10 Minuten köcheln.",
+    "Vom Herd nehmen, restlichen Skyr und Spinat einrühren und mit Reis servieren."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 500,
+    "protein": 51,
+    "carbs": 47,
+    "fat": 10,
+    "fiber": 8
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

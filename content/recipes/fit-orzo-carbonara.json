@@ -1,0 +1,40 @@
+{
+  "title": "Orzo-Carbonara-Pfanne",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "schnell"
+  ],
+  "servings": 4,
+  "time": "20 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "250 g Orzo (Kritharaki), am besten Vollkorn",
+    "600 ml Gemüsebrühe",
+    "200 g Kochschinkenwürfel (mager)",
+    "200 g TK-Erbsen",
+    "150 g Magerquark",
+    "3 Eier",
+    "40 g Parmesan",
+    "Pfeffer, Knoblauch"
+  ],
+  "steps": [
+    "Schinken in einer tiefen Pfanne ohne Fett anbraten.",
+    "Orzo dazugeben, mit Brühe ablöschen und unter Rühren ca. 10 Minuten köcheln, bis die Flüssigkeit fast aufgesogen ist.",
+    "Erbsen dazugeben und 2 Minuten mitgaren.",
+    "Eier, Quark und Parmesan verquirlen.",
+    "Pfanne vom Herd nehmen, Eiermischung zügig unterrühren, bis es cremig ist (nicht mehr kochen). Kräftig pfeffern."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 455,
+    "protein": 33,
+    "carbs": 51,
+    "fat": 10,
+    "fiber": 9
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

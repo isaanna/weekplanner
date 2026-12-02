@@ -1,0 +1,41 @@
+{
+  "title": "Cremige Spaghetti alla Panna",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "Vollkorn",
+    "schnell"
+  ],
+  "servings": 4,
+  "time": "20 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "300 g Vollkorn-Spaghetti",
+    "300 g Putenschinken oder Kochschinken",
+    "250 g Champignons",
+    "200 g TK-Erbsen",
+    "200 ml Cremefine 7 %",
+    "100 g Light-Frischkäse",
+    "30 g Parmesan",
+    "Pfeffer, Muskat"
+  ],
+  "steps": [
+    "Spaghetti kochen.",
+    "Schinken in Streifen, Pilze in Scheiben schneiden und in wenig Öl anbraten.",
+    "Erbsen, Cremefine und Frischkäse dazugeben und 4 Minuten köcheln.",
+    "Parmesan einrühren und abschmecken.",
+    "Spaghetti untermischen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 505,
+    "protein": 37,
+    "carbs": 58,
+    "fat": 12,
+    "fiber": 11
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Knödelauflauf mit Spinat und Feta",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "vegetarisch",
+    "proteinreich"
+  ],
+  "servings": 4,
+  "time": "40 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "400 g Semmelknödel (gekocht, z. B. aus dem Kochbeutel)",
+    "450 g TK-Blattspinat (aufgetaut)",
+    "150 g Feta light",
+    "3 Eier",
+    "250 ml Milch (1,5 %)",
+    "250 g Magerquark",
+    "200 g Kirschtomaten",
+    "Muskat, Knoblauch, Pfeffer"
+  ],
+  "steps": [
+    "Ofen auf 180 °C vorheizen.",
+    "Knödel in Scheiben schneiden, Spinat ausdrücken, Tomaten halbieren.",
+    "Alles in eine Auflaufform schichten und Feta darüberbröseln.",
+    "Eier, Milch, Quark und Gewürze verquirlen und darübergiessen.",
+    "30 Minuten backen, bis die Eiermilch gestockt ist."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 415,
+    "protein": 30,
+    "carbs": 42,
+    "fat": 13,
+    "fiber": 6
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

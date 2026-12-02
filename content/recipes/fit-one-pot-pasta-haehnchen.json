@@ -1,0 +1,42 @@
+{
+  "title": "One-Pot-Pasta mit Hähnchen",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "gesund",
+    "Vollkorn",
+    "viel Gemüse",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "25 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "300 g Vollkorn-Penne",
+    "500 g Hähnchenbrust",
+    "400 g passierte Tomaten",
+    "600 ml Gemüsebrühe",
+    "2 Paprika",
+    "1 Zucchini",
+    "100 g Light-Frischkäse",
+    "Knoblauch, Paprika, italienische Kräuter"
+  ],
+  "steps": [
+    "Hähnchen würfeln, würzen und in einem grossen Topf in wenig Öl anbraten.",
+    "Paprika und Zucchini würfeln und kurz mitbraten.",
+    "Pasta (roh), passierte Tomaten und Brühe dazugeben und offen 12–14 Minuten köcheln, bis die Pasta gar ist. Oft umrühren.",
+    "Frischkäse einrühren und abschmecken."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 540,
+    "protein": 45,
+    "carbs": 60,
+    "fat": 11,
+    "fiber": 11
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

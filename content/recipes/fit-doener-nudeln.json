@@ -1,0 +1,39 @@
+{
+  "title": "Döner-Nudeln mit Knoblauch-Skyr",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "Vollkorn"
+  ],
+  "servings": 4,
+  "time": "25 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "250 g Vollkorn-Nudeln",
+    "400 g Hähnchenbrust",
+    "200 g Weisskohl",
+    "2 Tomaten",
+    "250 g Skyr",
+    "50 g Feta light",
+    "Dönergewürz (oder Paprika, Kreuzkümmel, Oregano), Knoblauch, Chiliflocken"
+  ],
+  "steps": [
+    "Nudeln kochen.",
+    "Hähnchen in feine Streifen schneiden, kräftig mit Dönergewürz würzen und in wenig Öl scharf anbraten.",
+    "Weisskohl fein hobeln und mit Salz und etwas Zitrone vermengen, Tomaten würfeln.",
+    "Skyr mit Knoblauch, Salz und Kräutern verrühren.",
+    "Nudeln mit Hähnchen anrichten, Kohl und Tomaten darauf, Knoblauch-Skyr darüber und mit Feta und Chili bestreuen."
+  ],
+  "notes": "Zwiebeln weggelassen.",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 460,
+    "protein": 41,
+    "carbs": 50,
+    "fat": 9,
+    "fiber": 9
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

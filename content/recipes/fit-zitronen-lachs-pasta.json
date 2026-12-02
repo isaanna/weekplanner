@@ -1,0 +1,40 @@
+{
+  "title": "Zitronen-Lachs-Pasta mit Spinat",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "gesund",
+    "Vollkorn",
+    "schnell"
+  ],
+  "servings": 4,
+  "time": "20 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "300 g Vollkorn-Spaghetti",
+    "400 g Lachsfilet ohne Haut",
+    "1 Bio-Zitrone",
+    "200 ml Cremefine 7 %",
+    "200 g Babyspinat",
+    "250 g Kirschtomaten",
+    "Knoblauch, Dill, Pfeffer"
+  ],
+  "steps": [
+    "Spaghetti in Salzwasser kochen.",
+    "Lachs würfeln, salzen und in wenig Öl 3–4 Minuten anbraten, herausnehmen.",
+    "Tomaten halbieren und mit Knoblauch kurz anbraten.",
+    "Cremefine, Zitronenabrieb und Saft einer halben Zitrone einrühren, Spinat zusammenfallen lassen.",
+    "Spaghetti und Lachs vorsichtig untermischen und mit Dill bestreuen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 530,
+    "protein": 33,
+    "carbs": 54,
+    "fat": 18,
+    "fiber": 10
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

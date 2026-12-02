@@ -1,0 +1,39 @@
+{
+  "title": "Gesunde Apfelküchlein",
+  "category": "Snacks",
+  "tags": [
+    "süss",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 4,
+  "time": "15 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "2 Äpfel",
+    "1 Ei",
+    "60 g Dinkel-Vollkornmehl",
+    "100 g Magerquark",
+    "80 ml Milch (1,5 %)",
+    "1 TL Backpulver",
+    "Zimt, Süssungsmittel, Ölspray"
+  ],
+  "steps": [
+    "Äpfel schälen, Kerngehäuse ausstechen und in 6 Ringe pro Apfel schneiden.",
+    "Ei, Mehl, Quark, Milch, Backpulver und eine Prise Süssungsmittel zu einem dicken Teig rühren.",
+    "Apfelringe durch den Teig ziehen.",
+    "Im Airfryer (mit Backpapier, Ölspray) bei 190 °C 8–10 Minuten backen oder in einer beschichteten Pfanne beidseitig goldbraun braten.",
+    "Mit Zimt und etwas Süssungsmittel bestreuen."
+  ],
+  "notes": "Portion = 3 Ringe.",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 160,
+    "protein": 7,
+    "carbs": 22,
+    "fat": 4,
+    "fiber": 4
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

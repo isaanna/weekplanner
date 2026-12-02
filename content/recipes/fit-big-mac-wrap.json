@@ -1,0 +1,39 @@
+{
+  "title": "Gesunder Big-Mac-Wrap",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "schnell"
+  ],
+  "servings": 2,
+  "time": "15 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "2 Vollkorn-Wraps",
+    "250 g Rinderhack (mager)",
+    "40 g Light-Cheddar",
+    "Eisbergsalat",
+    "1 Tomate",
+    "80 g Skyr + 1 TL Senf + 1 TL Ketchup",
+    "Paprika, Zwiebelpulver, Salz, Pfeffer"
+  ],
+  "steps": [
+    "Hack mit den Gewürzen dünn und flach in die Mitte der Wraps drücken.",
+    "Wraps mit der Hackseite nach unten in eine heisse Pfanne legen und 3–4 Minuten braten, bis das Hack durch ist.",
+    "Wenden, Cheddar auf das Hack legen und kurz schmelzen lassen.",
+    "Skyr mit Senf, Ketchup und Zwiebelpulver verrühren.",
+    "Mit Sosse, Salat und Tomate belegen, einrollen und halbieren."
+  ],
+  "notes": "Gewürzgurken und Zwiebeln weggelassen.",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 475,
+    "protein": 43,
+    "carbs": 38,
+    "fat": 15,
+    "fiber": 7
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Airfryer-Mini-Burger",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "schnell"
+  ],
+  "servings": 4,
+  "time": "20 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "400 g Rinderhack (mager)",
+    "8 Mini-Vollkornbrötchen",
+    "4 Scheiben Light-Cheddar",
+    "2 Tomaten",
+    "1 kleiner Kopfsalat",
+    "100 g Skyr + 1 EL Ketchup + 1 TL Senf",
+    "Salz, Pfeffer, Paprika, Zwiebelpulver"
+  ],
+  "steps": [
+    "Hack mit den Gewürzen verkneten und 8 kleine flache Patties formen.",
+    "Patties im Airfryer bei 200 °C 8–10 Minuten garen, nach der Hälfte wenden. In der letzten Minute je ½ Scheibe Cheddar darauflegen.",
+    "Skyr mit Ketchup und Senf zur Sosse verrühren.",
+    "Brötchen kurz im Airfryer aufbacken.",
+    "Brötchen mit Sosse, Salat, Tomate und Patty belegen."
+  ],
+  "notes": "Portion = 2 Mini-Burger. Gurke und Zwiebeln weggelassen.",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 390,
+    "protein": 36,
+    "carbs": 38,
+    "fat": 9,
+    "fiber": 5
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

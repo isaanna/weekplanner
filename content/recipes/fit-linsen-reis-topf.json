@@ -1,0 +1,42 @@
+{
+  "title": "Indischer Linsen-Reis-Topf mit Ei und Möhre",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "gesund",
+    "vegetarisch",
+    "viel Gemüse",
+    "meal-prep-tauglich"
+  ],
+  "servings": 4,
+  "time": "30 Min.",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "200 g rote Linsen",
+    "100 g Vollkorn-Basmatireis",
+    "4 Möhren",
+    "1 Dose gehackte Tomaten (400 g)",
+    "800 ml Gemüsebrühe",
+    "100 g Babyspinat",
+    "8 Eier",
+    "2 TL Currypulver, 1 TL Kurkuma, 1 TL Zwiebelpulver, 1 TL Ingwer, Salz"
+  ],
+  "steps": [
+    "Möhren schälen und klein würfeln.",
+    "Möhren in einem Topf mit wenig Öl 2 Minuten anbraten, Gewürze kurz mitrösten.",
+    "Linsen, Reis, Tomaten und Brühe dazugeben und zugedeckt 20 Minuten köcheln, bis alles weich ist. Ab und zu umrühren.",
+    "In der Zwischenzeit die Eier 8 Minuten kochen, abschrecken und schälen.",
+    "Spinat unter den Topf rühren, abschmecken und mit je 2 halbierten Eiern servieren."
+  ],
+  "notes": "Nach Wunsch mit 1 EL Skyr toppen.",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 520,
+    "protein": 36,
+    "carbs": 62,
+    "fat": 14,
+    "fiber": 14
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

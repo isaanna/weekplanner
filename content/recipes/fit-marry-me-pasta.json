@@ -1,0 +1,41 @@
+{
+  "title": "High-Protein-Marry-Me-Pasta",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "gesund",
+    "Vollkorn"
+  ],
+  "servings": 4,
+  "time": "25 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "300 g Vollkorn-Penne",
+    "500 g Hähnchenbrust",
+    "80 g getrocknete Tomaten (abgetropft)",
+    "250 ml Milch (1,5 %)",
+    "150 g Light-Frischkäse",
+    "30 g Parmesan",
+    "100 g Babyspinat",
+    "Knoblauch, italienische Kräuter, Paprika, Chiliflocken"
+  ],
+  "steps": [
+    "Pasta in Salzwasser al dente kochen.",
+    "Hähnchen in Stücke schneiden, würzen und in wenig Öl rundum goldbraun braten.",
+    "Getrocknete Tomaten klein schneiden und kurz mitbraten.",
+    "Milch und Frischkäse einrühren, Parmesan dazugeben und 3 Minuten köcheln lassen.",
+    "Spinat unterrühren, bis er zusammenfällt. Pasta untermischen und abschmecken."
+  ],
+  "notes": "Schalotten aus dem Original weggelassen, dafür Knoblauch.",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 570,
+    "protein": 50,
+    "carbs": 62,
+    "fat": 13,
+    "fiber": 10
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

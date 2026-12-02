@@ -1,0 +1,40 @@
+{
+  "title": "Cremige Tomaten-Tortellini-Pfanne",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "schnell"
+  ],
+  "servings": 4,
+  "time": "20 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "400 g Tortellini (Kühlregal, Spinat-Ricotta)",
+    "300 g Hähnchenbrust",
+    "400 g passierte Tomaten",
+    "200 ml Milch (1,5 %)",
+    "100 g Light-Frischkäse",
+    "200 g Babyspinat",
+    "250 g Kirschtomaten",
+    "Knoblauch, Basilikum, Oregano"
+  ],
+  "steps": [
+    "Hähnchen in kleine Würfel schneiden und in wenig Öl anbraten.",
+    "Kirschtomaten halbieren und kurz mitbraten.",
+    "Passierte Tomaten, Milch und Frischkäse einrühren und aufkochen.",
+    "Tortellini (roh) dazugeben und nach Packungsangabe 3–4 Minuten in der Sosse garen.",
+    "Spinat unterrühren und mit Basilikum servieren."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 465,
+    "protein": 35,
+    "carbs": 52,
+    "fat": 11,
+    "fiber": 7
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

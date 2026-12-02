@@ -1,0 +1,38 @@
+{
+  "title": "Schinken-Rahmspätzle mit Erbsen",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "schnell"
+  ],
+  "servings": 4,
+  "time": "20 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "500 g Spätzle (Kühlregal)",
+    "200 g Kochschinken",
+    "250 g Champignons",
+    "200 g TK-Erbsen",
+    "200 ml Cremefine 7 %",
+    "100 g Light-Frischkäse",
+    "Petersilie, Muskat, Pfeffer, Zwiebelpulver"
+  ],
+  "steps": [
+    "Schinken in Streifen, Champignons in Scheiben schneiden.",
+    "Pilze in wenig Öl anbraten, Schinken dazugeben.",
+    "Spätzle mit in die Pfanne geben und 3 Minuten mitbraten.",
+    "Erbsen, Cremefine und Frischkäse einrühren und 4 Minuten köcheln.",
+    "Würzen und mit Petersilie bestreuen."
+  ],
+  "notes": "",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 410,
+    "protein": 27,
+    "carbs": 48,
+    "fat": 11,
+    "fiber": 6
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

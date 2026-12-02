@@ -1,0 +1,39 @@
+{
+  "title": "Airfryer-Burger mit Skyr-Sosse",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "schnell"
+  ],
+  "servings": 2,
+  "time": "15 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "2 Vollkorn-Burgerbrötchen",
+    "250 g Rinderhack (mager)",
+    "2 Scheiben Light-Cheddar",
+    "Salat",
+    "1 Tomate",
+    "60 g Skyr + 1 TL Ketchup + 1 TL Senf",
+    "Salz, Pfeffer, Paprika, Zwiebelpulver"
+  ],
+  "steps": [
+    "Hack würzen und zu 2 flachen Patties formen (in der Mitte eine kleine Mulde drücken).",
+    "Im Airfryer bei 200 °C 10–12 Minuten garen, nach der Hälfte wenden. Zum Schluss Cheddar darauflegen.",
+    "Brötchen 2 Minuten mitbacken.",
+    "Skyr mit Ketchup und Senf verrühren.",
+    "Burger mit Sosse, Salat und Tomate zusammensetzen."
+  ],
+  "notes": "Gurke und Zwiebeln weggelassen.",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 430,
+    "protein": 42,
+    "carbs": 36,
+    "fat": 13,
+    "fiber": 7
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Gebratene Fitness-Nudeln mit Hähnchen",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "gesund",
+    "viel Gemüse",
+    "schnell"
+  ],
+  "servings": 4,
+  "time": "25 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "250 g Vollkorn-Mie-Nudeln",
+    "500 g Hähnchenbrust",
+    "2 Paprika",
+    "2 Möhren",
+    "300 g Weisskohl",
+    "2 Eier",
+    "4 EL Sojasauce (salzarm), Ingwer, Knoblauch, Chili"
+  ],
+  "steps": [
+    "Nudeln nach Packungsangabe kochen und abtropfen lassen.",
+    "Hähnchen in Streifen, Paprika, Möhren und Kohl in feine Streifen schneiden.",
+    "Hähnchen in wenig Öl im Wok kräftig anbraten, herausnehmen.",
+    "Gemüse 4–5 Minuten scharf anbraten, Ingwer und Knoblauch dazu.",
+    "Eier hineinschlagen und kurz stocken lassen. Nudeln, Hähnchen und Sojasauce dazugeben und alles durchschwenken."
+  ],
+  "notes": "Frühlingszwiebeln weggelassen.",
+  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "nutrition": {
+    "kcal": 520,
+    "protein": 44,
+    "carbs": 55,
+    "fat": 12,
+    "fiber": 10
+  },
+  "createdAt": 1796209051335,
+  "updatedAt": 1796209051335
+}
