@@ -1,0 +1,37 @@
+{
+  "title": "Protein-Pfannenbrot",
+  "category": "Beilagen & Saucen",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 2,
+  "time": "20 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "60 g Dinkelmehl",
+    "30 g Proteinpulver neutral",
+    "4 g Backpulver",
+    "100 g Magerquark",
+    "Salz",
+    "Knoblauchgewürz"
+  ],
+  "steps": [
+    "Alle Zutaten mit der Hand verkneten.",
+    "Die Hände bemehlen, den Teig in 3 Kugeln teilen und zu Fladen drücken.",
+    "Eine Pfanne leicht fetten und die Fladen von beiden Seiten ausbacken."
+  ],
+  "notes": "Passt zu Salat, Suppe oder einem Knoblauch-Skyr-Dip.",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 193,
+    "protein": 21,
+    "carbs": 23,
+    "fat": 2,
+    "fiber": 2
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

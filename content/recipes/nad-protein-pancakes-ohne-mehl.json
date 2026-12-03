@@ -1,0 +1,36 @@
+{
+  "title": "Protein-Pancakes ohne Mehl",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch"
+  ],
+  "servings": 2,
+  "time": "30 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "2 Eier",
+    "6 g Geschmackspulver neutral (oder Süsse nach Wahl)",
+    "40 g Proteinpulver neutral",
+    "120 g Schmelzflocken",
+    "150 g Joghurt (1,5 %)",
+    "150 ml Milch (1,5 %)",
+    "4 g Backpulver"
+  ],
+  "steps": [
+    "Alle Zutaten verrühren und in einer leicht gefetteten Pfanne portionsweise ausbacken.",
+    "Mit etwas Puder-Erythrit bestreuen und mit Obst servieren."
+  ],
+  "notes": "Statt Schmelzflocken gehen auch im Mixer gemahlene Haferflocken.",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 436,
+    "protein": 35,
+    "carbs": 52,
+    "fat": 10,
+    "fiber": 6
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

@@ -5,34 +5,34 @@
     "herzhaft",
     "proteinreich"
   ],
-  "servings": 2,
+  "servings": 1,
   "time": "15 Min.",
   "shelfLifeDays": 1,
   "ingredients": [
-    "2 kleine Vollkorn-Naan oder Fladenbrote",
-    "4 Eier",
-    "80 g Putenschinken",
-    "100 g Babyspinat",
-    "100 g Skyr",
-    "1 TL Senf + 1 EL Zitronensaft",
-    "Kurkuma, Salz, Pfeffer, Schnittlauch"
+    "2 Eier (1 Teig, 1 pochiert)",
+    "25 g Dinkelmehl",
+    "25 g Protein-Sahne-Pulver (z. B. Total Protein Sahne)",
+    "50 g Magerquark",
+    "6 g Backpulver",
+    "2 Scheiben Putenbrust",
+    "30 ml Light-Sauce Hollandaise, Schnittlauch, Ölspray, Salz"
   ],
   "steps": [
-    "Naan kurz in der Pfanne oder im Ofen aufbacken.",
-    "Spinat in einer Pfanne zusammenfallen lassen und salzen.",
-    "Wasser mit einem Schuss Essig aufkochen, Hitze reduzieren und die Eier 3–4 Minuten pochieren.",
-    "Skyr mit Senf, Zitronensaft, Kurkuma und Salz verrühren und leicht erwärmen (nicht kochen) als leichte Hollandaise.",
-    "Naan mit Spinat, Schinken und je 2 Eiern belegen, Sosse darüber, mit Schnittlauch bestreuen."
+    "Mehl, Quark, 1 Ei, Protein-Sahne-Pulver, Salz und Backpulver zu einem Teig kneten.",
+    "Daraus 2 Taler (ca. 10 cm) formen und in einer Pfanne mit Ölspray auf mittlerer Stufe goldbraun braten.",
+    "750 ml Wasser in eine mikrowellengeeignete Schale geben, das zweite Ei vorsichtig hineinschlagen und 3,5 Minuten bei 600 Watt garen. Mit einem grossen Löffel herausholen.",
+    "Putenbrust kurz anbraten.",
+    "Naan mit Putenbrust und Ei belegen, mit der Hollandaise bedecken und mit Schnittlauch dekorieren."
   ],
-  "notes": "",
-  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "notes": "Originalrezept (ersetzt die frühere selbst geschriebene Version). Frühlingszwiebeln weggelassen, nur Schnittlauch.",
+  "source": "Femify (Rezept von Nadine)",
   "nutrition": {
-    "kcal": 470,
-    "protein": 36,
-    "carbs": 44,
-    "fat": 16,
-    "fiber": 5
+    "kcal": 448,
+    "protein": 49,
+    "carbs": 32,
+    "fat": 14,
+    "fiber": 2
   },
-  "createdAt": 1796209051335,
-  "updatedAt": 1796209051335
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
 }

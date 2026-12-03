@@ -1,0 +1,42 @@
+{
+  "title": "Crispy-Chicken-Salat mit Rucola-Dressing",
+  "category": "Vorspeisen & Salate",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "low carb",
+    "meal-prep-tauglich"
+  ],
+  "servings": 2,
+  "time": "50 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "250 g Hähnchenbrustfilet",
+    "25 g Cornflakes (ungesüsst)",
+    "1 Ei",
+    "2 Salatherzen, 2 Tomaten",
+    "25 g Protein-Sahne-Pulver (z. B. Total Protein Sahne) + 100 ml Milch (1,5 %)",
+    "25 g Rucola, 30 g Parmesan",
+    "1 TL Knoblauchgewürz, Salz"
+  ],
+  "steps": [
+    "Das Ei verquirlen und salzen.",
+    "Die Cornflakes mit der Hand grob zerkleinern.",
+    "Hähnchen in zwei Teile schneiden und erst durch das Ei, dann durch die Cornflakes ziehen.",
+    "12 Minuten bei 160 °C im Airfryer garen (oder 20 Minuten bei 180 °C Heissluft im Ofen).",
+    "Für das Dressing Milch, Protein-Sahne-Pulver, Gewürze, Parmesan und Rucola pürieren.",
+    "Salatherzen und Tomaten schneiden und das Dressing darübergeben.",
+    "Hähnchen in Streifen schneiden und dazu servieren."
+  ],
+  "notes": "Gurke weggelassen.",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 385,
+    "protein": 49,
+    "carbs": 22,
+    "fat": 11,
+    "fiber": 4
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

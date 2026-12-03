@@ -1,0 +1,36 @@
+{
+  "title": "Avocado-Brot mit Spiegelei",
+  "category": "Frühstück",
+  "tags": [
+    "herzhaft",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 1,
+  "time": "10 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "40 g Vollkornbrot",
+    "40 g Avocado",
+    "20 g Frischkäse light",
+    "1 Ei",
+    "Avocado-Topping-Gewürz",
+    "Salz, Ölspray"
+  ],
+  "steps": [
+    "Eine Pfanne mit Ölspray einsprühen, das Ei auf mittlerer Stufe ca. 4 Minuten von einer Seite braten und salzen.",
+    "Avocado in Scheiben schneiden.",
+    "Brot mit Frischkäse bestreichen, Avocado und Spiegelei daraufgeben und würzen."
+  ],
+  "notes": "Dazu passt Räucherlachs.",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 250,
+    "protein": 13,
+    "carbs": 18,
+    "fat": 14,
+    "fiber": 5
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

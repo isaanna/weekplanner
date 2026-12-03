@@ -1,0 +1,39 @@
+{
+  "title": "Bratapfel-Biskuitrolle",
+  "category": "Desserts",
+  "tags": [
+    "süss",
+    "vegetarisch"
+  ],
+  "servings": 12,
+  "time": "42 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "3 Eier",
+    "25 g Dinkelmehl",
+    "20 g Protein-Sahne-Pulver (z. B. Total Protein Sahne)",
+    "4 Scoops Geschmackspulver Vanille (2 Teig, 2 Creme)",
+    "250 g Äpfel",
+    "400 g Magerquark",
+    "100 g Cremefine 19 %, Zimt, 50 ml Wasser"
+  ],
+  "steps": [
+    "Ofen auf 175 °C Ober-/Unterhitze vorheizen. Eier trennen und das Eiweiss mit einer Prise Salz steif schlagen.",
+    "Eigelb, Mehl, Protein-Sahne-Pulver, 2 Scoops Geschmackspulver, etwas Zimt und Wasser verrühren und den Eischnee unterheben.",
+    "Auf einer Backmatte ca. 30 × 20 cm ausstreichen und 12 Minuten backen.",
+    "Äpfel klein würfeln, in einer Pfanne anbraten, mit Zimt bestreuen und karamellisieren lassen. Ein paar zur Deko beiseitelegen.",
+    "Cremefine steif schlagen und mit Quark, etwas Zimt und 2 Scoops Geschmackspulver verrühren.",
+    "Creme auf dem Biskuit verstreichen (5 cm an einer Seite frei lassen), Äpfel darauf verteilen und aufrollen. Mit Äpfeln dekorieren."
+  ],
+  "notes": "Portion = 1 Scheibe.",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 83,
+    "protein": 7,
+    "carbs": 7,
+    "fat": 3,
+    "fiber": 1
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

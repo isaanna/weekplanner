@@ -1,0 +1,38 @@
+{
+  "title": "Cremige Tagliatelle mit Garnelen und Zucchini",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "schnell"
+  ],
+  "servings": 2,
+  "time": "25 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "200 g Bandnudeln, roh",
+    "300 g Zucchini",
+    "1 Knoblauchzehe",
+    "150 g Garnelen",
+    "150 g Kräuterfrischkäse (fettarm)",
+    "Salz, Pfeffer"
+  ],
+  "steps": [
+    "Die Nudeln in Salzwasser kochen und beim Abgiessen ein Glas Nudelwasser auffangen.",
+    "Die Zucchini mit dem Sparschäler in dünne Streifen schneiden und mit etwas Wasser in einer Pfanne dünsten.",
+    "Den Knoblauch klein schneiden und mit den Garnelen braten.",
+    "Den Frischkäse mit den Nudeln im Topf verrühren, ca. 100 ml Nudelwasser dazugeben und mit Salz und Pfeffer abschmecken.",
+    "Mit Zucchini und Garnelen anrichten."
+  ],
+  "notes": "",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 577,
+    "protein": 39,
+    "carbs": 83,
+    "fat": 10,
+    "fiber": 7
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Reispfanne mit Ei, Paprika und Aubergine",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "vegetarisch",
+    "viel Gemüse",
+    "meal-prep-tauglich"
+  ],
+  "servings": 2,
+  "time": "20 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "250 g Expressreis",
+    "150 g Paprika",
+    "200 g Aubergine",
+    "300 g passierte Tomaten",
+    "120 g Frischkäse light",
+    "2 Eier",
+    "20 g Cashewkerne",
+    "1 Limette, ½ Scoop Geschmackspulver neutral, Salz & Pfeffer"
+  ],
+  "steps": [
+    "Paprika und Aubergine schneiden und mit dem Expressreis und etwas Wasser auf mittlerer Stufe ca. 5 Minuten in einer grossen Pfanne anbraten.",
+    "Mit passierten Tomaten ablöschen, würzen, Geschmackspulver dazugeben und zugedeckt 10 Minuten köcheln.",
+    "Frischkäse einrühren und die Eier aufschlagen. Weitere 9 Minuten zugedeckt köcheln lassen.",
+    "Mit Limettensaft und Cashewkernen toppen."
+  ],
+  "notes": "",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 460,
+    "protein": 30,
+    "carbs": 49,
+    "fat": 16,
+    "fiber": 7
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

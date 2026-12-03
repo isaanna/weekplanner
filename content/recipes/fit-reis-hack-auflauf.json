@@ -4,38 +4,36 @@
   "tags": [
     "herzhaft",
     "proteinreich",
-    "meal-prep-tauglich",
-    "einfrierbar"
+    "meal-prep-tauglich"
   ],
-  "servings": 4,
-  "time": "45 Min.",
-  "shelfLifeDays": 4,
+  "servings": 1,
+  "time": "35 Min.",
+  "shelfLifeDays": 3,
   "ingredients": [
-    "200 g Vollkornreis",
-    "400 g Rinderhack (mager)",
-    "2 Stangen Lauch",
-    "1 Paprika",
-    "150 g Light-Frischkäse",
-    "500 ml Gemüsebrühe",
-    "60 g geriebener Light-Käse",
-    "Paprika, Knoblauch, Pfeffer"
+    "75 g Langkornreis",
+    "150 ml kochendes Wasser",
+    "70 g Lauch",
+    "100 g Rinderhackfleisch (fettarm)",
+    "65 g Kräuterfrischkäse light",
+    "Zwiebelpulver",
+    "Salz"
   ],
   "steps": [
-    "Ofen auf 180 °C vorheizen.",
-    "Hack anbraten, Lauch in Ringen und Paprika in Würfeln mitbraten, würzen.",
-    "Frischkäse in der heissen Brühe auflösen.",
-    "Reis (roh), Hack-Gemüse und Brühe in einer Auflaufform mischen, zudecken (Deckel oder Alufolie).",
-    "35 Minuten backen, dann Käse darüber und offen 10 Minuten überbacken."
+    "Den Ofen auf 175 °C Ober-/Unterhitze vorheizen.",
+    "Reis in eine kleine Auflaufform geben, mit kochendem Wasser übergiessen und salzen.",
+    "Lauch in Ringe schneiden und mit dem Hackfleisch in die Form geben. Frischkäse daraufgeben.",
+    "30 Minuten im Ofen backen.",
+    "Anschliessend vermengen und grosszügig würzen."
   ],
-  "notes": "",
-  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "notes": "Originalrezept (ersetzt die frühere selbst geschriebene Version).",
+  "source": "Femify (Rezept von Nadine)",
   "nutrition": {
-    "kcal": 465,
+    "kcal": 501,
     "protein": 36,
-    "carbs": 48,
-    "fat": 13,
-    "fiber": 7
+    "carbs": 56,
+    "fat": 15,
+    "fiber": 3
   },
-  "createdAt": 1796209051335,
-  "updatedAt": 1796209051335
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
 }

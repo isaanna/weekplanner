@@ -1,0 +1,38 @@
+{
+  "title": "Apfel-Streusel-Kuchen",
+  "category": "Backen",
+  "tags": [
+    "süss",
+    "vegetarisch"
+  ],
+  "servings": 8,
+  "time": "40 Min.",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "Teig: 1 Ei, 50 g Proteinpulver Zimt, 10 g Backpulver, 100 g Schmelzflocken, 150 g Magerquark, 200 ml Wasser",
+    "6 g Geschmackspulver neutral (oder Süsse nach Wahl)",
+    "340 g Äpfel (ohne Gehäuse)",
+    "Streusel: 20 g Proteinpulver Zimt, 25 g Schmelzflocken, 25 g Erythrit",
+    "30 g Frischkäse (fettarm)",
+    "5 ml Öl"
+  ],
+  "steps": [
+    "Den Ofen auf 175 °C Ober-/Unterhitze vorheizen.",
+    "Alle Zutaten für den Teig verrühren und in eine 18-cm-Springform füllen.",
+    "Die Äpfel klein schneiden, 2 EL Wasser und das Geschmackspulver dazugeben und in einer Schale 4 Minuten bei 900 Watt in die Mikrowelle stellen.",
+    "Mit einem Löffel mittig eine Mulde in den Teig drücken und die Äpfel hineingeben.",
+    "Streusel-Zutaten mit Frischkäse und Öl erst mit dem Löffel, dann mit der Hand verkneten und über den Kuchen bröseln.",
+    "25–30 Minuten backen, gut abkühlen lassen und aus der Form lösen."
+  ],
+  "notes": "Portion = 1 Stück.",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 150,
+    "protein": 13,
+    "carbs": 18,
+    "fat": 3,
+    "fiber": 3
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

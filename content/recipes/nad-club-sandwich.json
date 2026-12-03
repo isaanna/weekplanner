@@ -1,0 +1,36 @@
+{
+  "title": "Club-Sandwich",
+  "category": "Frühstück",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "schnell"
+  ],
+  "servings": 1,
+  "time": "5 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "3 Scheiben Vollkorntoast",
+    "2 Scheiben Käse (fettreduziert)",
+    "2 Scheiben Kochschinken",
+    "½ Tomate",
+    "1 TL Mayonnaise (fettreduziert)",
+    "Salat"
+  ],
+  "steps": [
+    "Die Toasts toasten.",
+    "Abwechselnd mit Mayonnaise, Salat, Tomate, Käse und Schinken belegen.",
+    "Zwei Holzspiesse in die Hälften stecken und diagonal schneiden."
+  ],
+  "notes": "Gurke weggelassen.",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 387,
+    "protein": 27,
+    "carbs": 43,
+    "fat": 12,
+    "fiber": 8
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

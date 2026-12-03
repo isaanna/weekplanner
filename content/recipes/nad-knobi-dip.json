@@ -1,0 +1,32 @@
+{
+  "title": "Knobi-Dip",
+  "category": "Beilagen & Saucen",
+  "tags": [
+    "herzhaft",
+    "low carb",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 2,
+  "time": "5 Min.",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "100 g Crème légère",
+    "100 g Magerquark",
+    "1 TL Knoblauchgewürz"
+  ],
+  "steps": [
+    "Magerquark, Crème légère und Knoblauchgewürz vermengen."
+  ],
+  "notes": "",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 122,
+    "protein": 8,
+    "carbs": 4,
+    "fat": 8,
+    "fiber": 0
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

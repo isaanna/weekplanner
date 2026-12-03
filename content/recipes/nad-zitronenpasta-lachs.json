@@ -1,0 +1,39 @@
+{
+  "title": "Pasta in Zitronensauce mit grünen Bohnen und Lachs",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "schnell"
+  ],
+  "servings": 1,
+  "time": "25 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "100 g Spiralnudeln, roh",
+    "100 g Lachsfilet",
+    "200 g grüne Bohnen",
+    "1 Zitrone",
+    "75 g Frischkäse (fettarm)",
+    "Süsse nach Wahl",
+    "Salz"
+  ],
+  "steps": [
+    "Die Nudeln in Salzwasser kochen und beim Abgiessen ein Glas Nudelwasser aufheben.",
+    "Die Bohnen klein schneiden und in einer Pfanne mit etwas Wasser weich dünsten.",
+    "Den Lachs würfeln, salzen und auf kleiner Hitze in der Pfanne braten.",
+    "Die Zitrone auspressen und mit Frischkäse und etwas Nudelwasser cremig rühren. Salzen und ganz leicht süssen.",
+    "Nudeln, Bohnen und Sauce vermengen und mit dem Lachs servieren."
+  ],
+  "notes": "Fenchel aus dem Original durch grüne Bohnen ersetzt.",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 601,
+    "protein": 43,
+    "carbs": 64,
+    "fat": 19,
+    "fiber": 10
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

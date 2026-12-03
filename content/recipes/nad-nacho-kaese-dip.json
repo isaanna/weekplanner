@@ -1,0 +1,39 @@
+{
+  "title": "Nacho-Käse-Dip",
+  "category": "Beilagen & Saucen",
+  "tags": [
+    "herzhaft",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 6,
+  "time": "10 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "4 Scheiben Sandwichkäse (leicht)",
+    "200 ml Wasser",
+    "115 ml Milch (1,5 %)",
+    "25 g Stärke",
+    "30 g Protein-Sahne-Pulver (z. B. Total Protein Sahne)",
+    "1,5 TL White-Cheddar-Gewürz",
+    "Salz"
+  ],
+  "steps": [
+    "Das Wasser mit etwas Salz und Cheddar-Gewürz in einem kleinen Topf aufkochen.",
+    "Unter Rühren den Sandwichkäse dazugeben.",
+    "Stärke in 55 ml kalter Milch verrühren, in den Topf geben und bei niedriger Temperatur ca. 1 Minute köcheln, bis es eindickt. Vom Herd ziehen.",
+    "Protein-Sahne-Pulver mit 60 ml kalter Milch verrühren und in die Masse rühren.",
+    "Warm geniessen."
+  ],
+  "notes": "",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 75,
+    "protein": 7,
+    "carbs": 5,
+    "fat": 3,
+    "fiber": 0
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

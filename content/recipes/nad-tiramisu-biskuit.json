@@ -1,0 +1,40 @@
+{
+  "title": "Tiramisu mit selbstgemachtem Biskuit",
+  "category": "Desserts",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch"
+  ],
+  "servings": 2,
+  "time": "30 Min. + kühlen",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "2 Eier",
+    "10 g Dinkelmehl",
+    "10 g Protein-Sahne-Pulver (z. B. Total Protein Sahne)",
+    "4 Scoops Geschmackspulver Vanille (1 Biskuit, 3 Creme)",
+    "500 g Magerquark",
+    "130 g Cremefine 19 %",
+    "75 ml Kaffee, 1 EL Backkakao"
+  ],
+  "steps": [
+    "Biskuit: Ofen auf 175 °C Ober-/Unterhitze vorheizen. Eier trennen und das Eiweiss mit einer Prise Salz steif schlagen.",
+    "Eigelb, Protein-Sahne-Pulver, Mehl, 1 Scoop Geschmackspulver und 30 ml Wasser vermengen und den Eischnee unterheben.",
+    "Auf einer Backmatte ca. 25 × 25 cm verstreichen und 10 Minuten backen. Auf ein Küchentuch stürzen und das Papier abziehen.",
+    "Creme: Cremefine steif schlagen und mit Quark und 3 Scoops Geschmackspulver vermengen.",
+    "Biskuit passend für die Form schneiden. Creme ca. 1 cm hoch einfüllen, Biskuit darauf, mit Kaffee beträufeln und so weiterschichten, bis die Form voll ist.",
+    "Kakao darübersieben und einige Stunden kühlen."
+  ],
+  "notes": "",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 430,
+    "protein": 43,
+    "carbs": 28,
+    "fat": 16,
+    "fiber": 1
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

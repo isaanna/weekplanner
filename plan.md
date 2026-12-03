@@ -293,3 +293,4 @@ Aktueller Inhalt: 83 Rezepte (20 Frühstück, 50 Hauptgerichte, 10 Snacks, 3 eig
 - [x] Vier Schnellkacheln oben: Favoriten (gemeinsames Herz), Meal-Prep, Schnell, Passt zur Phase
 - [x] Hauptgerichte mit 8 Unterkacheln (Kartoffeln, Pasta & Gnocchi, Aufläufe & Blech, Bowls/Wraps/Burger, Pfannen & Currys, Fisch, Vegetarisch, Alle)
 - [x] Beilagen und Saucen zu einem Kapitel zusammengelegt, damit die Übersicht genau 8 Kacheln hat; „Süsses“ statt „Süßes“
+- [x] 41 Rezepte von Nadine (Femify) aus der zweiten Rezepte.docx; 4 davon ersetzen frühere selbst geschriebene Versionen (Lachs-Spinat-Lasagne, Reis-Hack-Auflauf, Eggs Benedict Naan, Crispy-Chicken-Burger)

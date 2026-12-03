@@ -1,0 +1,40 @@
+{
+  "title": "Pilzpfanne mit Knoblauch-Quark-Dip",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "low carb",
+    "leicht"
+  ],
+  "servings": 2,
+  "time": "35 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "500 g Champignons",
+    "1 Knoblauchzehe",
+    "50 g Magerquark",
+    "75 ml Milch (1,5 %)",
+    "50 g Crème légère",
+    "30 g Protein-Sahne-Pulver (z. B. Total Protein Sahne)",
+    "1 EL Schnittlauch, 2 TL Knoblauchgewürz, Salz & Pfeffer, Ölspray"
+  ],
+  "steps": [
+    "Pilze waschen und halbieren, Knoblauch schneiden.",
+    "Eine Pfanne mit Ölspray einsprühen und Pilze und Knoblauch zugedeckt auf mittlerer Stufe ca. 25 Minuten anbraten. Vom Herd ziehen.",
+    "Für die Protein-Sahne Milch mit dem Protein-Sahne-Pulver und etwas Gewürz verrühren.",
+    "Die Protein-Sahne zu den Champignons geben und verrühren.",
+    "Für den Dip Magerquark, Crème légère, Knoblauchgewürz, Salz, Pfeffer und Schnittlauch vermengen. Alles zusammen servieren."
+  ],
+  "notes": "Zwiebel aus dem Original weggelassen.",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 225,
+    "protein": 23,
+    "carbs": 15,
+    "fat": 8,
+    "fiber": 5
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

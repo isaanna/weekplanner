@@ -1,0 +1,38 @@
+{
+  "title": "French-Toast-Sandwich mit Schinken und Käse",
+  "category": "Frühstück",
+  "tags": [
+    "herzhaft",
+    "schnell"
+  ],
+  "servings": 1,
+  "time": "10 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "2 grosse Scheiben Vollkorntoast",
+    "1 Ei",
+    "50 ml Milch (1,5 %)",
+    "1 Scheibe Sandwichkäse",
+    "25 g Schinken",
+    "Tomate, Salat",
+    "Salz"
+  ],
+  "steps": [
+    "Ei mit etwas Salz und der Milch verquirlen.",
+    "Toastscheiben kurz darin einweichen und in einer heissen Pfanne auf mittlerer Hitze goldbraun braten.",
+    "Nach 3–4 Minuten wenden und einen Toast mit Käse belegen, weitere ca. 3 Minuten braten.",
+    "Mit Schinken, Salat und Tomatenscheiben belegen und zusammenklappen.",
+    "Diagonal halbieren."
+  ],
+  "notes": "",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 373,
+    "protein": 24,
+    "carbs": 40,
+    "fat": 13,
+    "fiber": 6
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

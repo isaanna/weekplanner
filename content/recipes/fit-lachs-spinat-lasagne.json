@@ -3,38 +3,36 @@
   "category": "Hauptgerichte",
   "tags": [
     "herzhaft",
-    "proteinreich",
-    "gesund"
+    "proteinreich"
   ],
-  "servings": 4,
+  "servings": 2,
   "time": "55 Min.",
   "shelfLifeDays": 2,
   "ingredients": [
-    "9 Vollkorn-Lasagneplatten",
-    "400 g Lachsfilet ohne Haut",
-    "600 g TK-Blattspinat (aufgetaut)",
-    "250 g Magerquark",
-    "250 ml Milch (1,5 %)",
-    "100 g Light-Frischkäse",
-    "50 g geriebener Light-Käse",
-    "Muskat, Zitronenabrieb, Knoblauch, Dill"
+    "140 g frischer Lachs",
+    "250 g TK-Spinat, fein gehackt",
+    "200 g Frischkäse light",
+    "85 ml Milch (1,5 %)",
+    "75 g Lasagneblätter",
+    "50 g Crème légère",
+    "40 g Reibekäse light, Knoblauchgewürz, Salz & Pfeffer"
   ],
   "steps": [
-    "Ofen auf 180 °C vorheizen.",
-    "Spinat gut ausdrücken und mit Knoblauch und Salz würzen. Lachs in kleine Würfel schneiden.",
-    "Quark, Milch und Frischkäse mit Muskat, Zitrone und Dill zu einer Sosse verrühren.",
-    "In eine Form schichten: Sosse, Platten, Spinat, Lachs, Sosse, dreimal wiederholen. Mit Sosse abschliessen.",
-    "Käse darüberstreuen und 35–40 Minuten backen."
+    "Den Ofen auf 200 °C Ober-/Unterhitze vorheizen.",
+    "Spinat, Frischkäse und Milch in einen Topf geben, mit Salz, Pfeffer und Knoblauchgewürz würzen und bei mittlerer Stufe erhitzen.",
+    "Lachs in dünne Scheiben schneiden.",
+    "Abwechselnd Sauce, Lachs und Lasagneblätter in eine Auflaufform (12 × 16 cm) schichten. Crème légère auf der obersten Saucenschicht verteilen und Käse darüberstreuen.",
+    "35 Minuten backen."
   ],
-  "notes": "",
-  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "notes": "Originalrezept (ersetzt die frühere selbst geschriebene Version).",
+  "source": "Femify (Rezept von Nadine)",
   "nutrition": {
-    "kcal": 530,
-    "protein": 46,
-    "carbs": 36,
-    "fat": 19,
-    "fiber": 8
+    "kcal": 490,
+    "protein": 42,
+    "carbs": 31,
+    "fat": 22,
+    "fiber": 6
   },
-  "createdAt": 1796209051335,
-  "updatedAt": 1796209051335
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
 }

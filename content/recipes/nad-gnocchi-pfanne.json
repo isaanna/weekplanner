@@ -1,0 +1,39 @@
+{
+  "title": "Gnocchi-Pfanne mit Gemüse und Kräuterfrischkäse",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "vegetarisch",
+    "viel Gemüse",
+    "schnell"
+  ],
+  "servings": 1,
+  "time": "25 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "150 g Gnocchi",
+    "1 mittelgrosse Karotte",
+    "½ Stange Lauch",
+    "1 rote Paprika",
+    "100 g Champignons",
+    "50 g Kräuterfrischkäse (fettarm)",
+    "Öl, Salz, Pfeffer"
+  ],
+  "steps": [
+    "Das Gemüse klein schneiden und mit etwas Wasser in einer grossen Pfanne garen.",
+    "Die Gnocchi mit etwas Öl in einer zweiten Pfanne anbraten.",
+    "Den Frischkäse mit dem Gemüse verrühren und mit Salz und Pfeffer abschmecken.",
+    "Die Gnocchi mit dem Gemüse servieren."
+  ],
+  "notes": "",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 436,
+    "protein": 17,
+    "carbs": 72,
+    "fat": 9,
+    "fiber": 9
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

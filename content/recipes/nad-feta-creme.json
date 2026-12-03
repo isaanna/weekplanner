@@ -1,0 +1,34 @@
+{
+  "title": "Feta-Creme",
+  "category": "Beilagen & Saucen",
+  "tags": [
+    "herzhaft",
+    "low carb",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 2,
+  "time": "5 Min.",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "50 g Feta light",
+    "50 g Frischkäse light",
+    "50 g Magerquark",
+    "Schnittlauch"
+  ],
+  "steps": [
+    "Feta, Frischkäse und Magerquark mixen.",
+    "Mit Schnittlauch verzieren."
+  ],
+  "notes": "Als Brotaufstrich oder Dip.",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 73,
+    "protein": 10,
+    "carbs": 2,
+    "fat": 3,
+    "fiber": 0
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

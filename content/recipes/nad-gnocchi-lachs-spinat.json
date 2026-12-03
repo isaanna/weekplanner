@@ -1,0 +1,36 @@
+{
+  "title": "Gnocchi-One-Pot mit Lachs und Spinat",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "meal-prep-tauglich"
+  ],
+  "servings": 2,
+  "time": "40 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "300 g Gnocchi",
+    "200 g junger Blattspinat, fein gehackt (TK)",
+    "125 g TK-Wildlachs",
+    "100 g Kräuterfrischkäse light",
+    "Salz & Pfeffer"
+  ],
+  "steps": [
+    "Den Ofen auf 175 °C Ober-/Unterhitze vorheizen.",
+    "Gnocchi in eine Auflaufform (20 × 30 cm) geben, Spinat, Frischkäse und Lachs dazugeben und würzen.",
+    "35 Minuten backen.",
+    "Lachs mit einer Gabel zerkleinern und alles in der Form vermengen."
+  ],
+  "notes": "",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 363,
+    "protein": 25,
+    "carbs": 48,
+    "fat": 8,
+    "fiber": 6
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

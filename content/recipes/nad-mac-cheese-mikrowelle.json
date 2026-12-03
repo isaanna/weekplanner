@@ -1,0 +1,39 @@
+{
+  "title": "Mac'n'Cheese aus der Mikrowelle",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 1,
+  "time": "15 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "60 g Mini-Makkaroni",
+    "1 Scheibe Sandwichkäse",
+    "100 ml Wasser",
+    "15 g Protein-Sahne-Pulver (z. B. Total Protein Sahne)",
+    "40 ml Milch (1,5 %)",
+    "1 TL White-Cheddar-Gewürz",
+    "Salz & Pfeffer"
+  ],
+  "steps": [
+    "Nudeln in einer mikrowellengeeigneten Schüssel mit Wasser bedecken.",
+    "Bei voller Leistung ca. 10 Minuten garen, danach das Wasser abgiessen.",
+    "Milch und Protein-Sahne-Pulver verrühren und mit Sandwichkäse und Gewürz zu den Nudeln geben. Gut vermischen, salzen und pfeffern.",
+    "Nochmals 1–2 Minuten in der Mikrowelle erwärmen."
+  ],
+  "notes": "",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 351,
+    "protein": 25,
+    "carbs": 45,
+    "fat": 8,
+    "fiber": 2
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

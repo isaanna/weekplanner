@@ -1,0 +1,35 @@
+{
+  "title": "Kartoffel-Piccolinis Flammkuchen-Art",
+  "category": "Snacks",
+  "tags": [
+    "herzhaft",
+    "leicht"
+  ],
+  "servings": 2,
+  "time": "40 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "300 g festkochende Kartoffeln",
+    "80 g Crème légère",
+    "50 g Schinkenwürfel (fettarm)",
+    "Zwiebelpulver",
+    "Salz"
+  ],
+  "steps": [
+    "Den Ofen auf 175 °C Ober-/Unterhitze vorheizen.",
+    "Kartoffeln waschen, in ca. 6 mm dicke Scheiben schneiden und mit Abstand auf Backpapier legen.",
+    "Kartoffelscheiben mit Crème légère bestreichen, mit Schinkenwürfeln belegen, mit Zwiebelpulver bestreuen und salzen.",
+    "25–30 Minuten backen."
+  ],
+  "notes": "Rote Zwiebel durch Zwiebelpulver ersetzt. Dauert länger als 15 Minuten, eher für einen gemütlichen Abend.",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 214,
+    "protein": 11,
+    "carbs": 24,
+    "fat": 8,
+    "fiber": 3
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

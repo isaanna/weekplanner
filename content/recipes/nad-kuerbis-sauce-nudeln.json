@@ -1,0 +1,39 @@
+{
+  "title": "Kürbis-Sauce mit Nudeln",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "vegetarisch",
+    "viel Gemüse"
+  ],
+  "servings": 2,
+  "time": "30 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "150 g Nudeln, roh",
+    "½ Butternusskürbis (ca. 500 g)",
+    "1 Knoblauchzehe",
+    "75 g Kräuterfrischkäse (fettarm)",
+    "150 ml Kochsahne (fettarm)",
+    "½ Zitrone",
+    "Salz"
+  ],
+  "steps": [
+    "Den Kürbis halbieren und ca. 50 Minuten im Ofen garen (oder 15 Minuten in der Mikrowelle). Kurz abkühlen lassen und die Schale abziehen.",
+    "Die Nudeln in Salzwasser kochen und beim Abgiessen etwas Nudelwasser auffangen.",
+    "Kürbis, Knoblauch und ein Glas Nudelwasser mit dem Pürierstab pürieren.",
+    "Zitronensaft, Frischkäse und Kochsahne dazugeben und mit Salz abschmecken.",
+    "Die Sauce zu den Nudeln servieren."
+  ],
+  "notes": "Für mehr Eiweiss mit Hähnchenstreifen servieren.",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 479,
+    "protein": 20,
+    "carbs": 77,
+    "fat": 10,
+    "fiber": 8
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

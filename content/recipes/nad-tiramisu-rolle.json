@@ -1,0 +1,39 @@
+{
+  "title": "Tiramisu-Biskuitrolle",
+  "category": "Desserts",
+  "tags": [
+    "süss",
+    "vegetarisch"
+  ],
+  "servings": 12,
+  "time": "30 Min. + kühlen",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "3 Eiweiss + 2 Eigelb",
+    "25 g Dinkelmehl",
+    "25 g Protein-Sahne-Pulver (z. B. Total Protein Sahne)",
+    "4 Scoops Geschmackspulver neutral (2 Teig, 2 Creme)",
+    "150 ml Espresso (2 Teig, 1 Creme)",
+    "100 ml Cremefine 19 %",
+    "500 g Magerquark, 1 TL Backkakao"
+  ],
+  "steps": [
+    "Ofen auf 175 °C Ober-/Unterhitze vorheizen. Eier trennen und das Eiweiss mit einer Prise Salz steif schlagen.",
+    "Mehl, Protein-Sahne-Pulver, 2 Scoops Geschmackspulver und 2 Espressi zum Eigelb geben, vermengen und den Eischnee unterheben.",
+    "Auf Backpapier ca. 30 × 20 cm ausstreichen und 12 Minuten backen. Papier abziehen.",
+    "Cremefine steif schlagen und mit Quark, 1 Espresso und 2 Scoops Geschmackspulver verrühren.",
+    "Creme auf dem Biskuit verteilen, an einer Seite 5 cm frei lassen und aufrollen.",
+    "Einige Stunden stehen lassen, Ränder abschneiden und mit Kakao bestäuben."
+  ],
+  "notes": "Portion = 1 Scheibe.",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 78,
+    "protein": 8,
+    "carbs": 5,
+    "fat": 3,
+    "fiber": 0
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

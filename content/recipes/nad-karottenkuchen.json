@@ -1,0 +1,41 @@
+{
+  "title": "Karottenkuchen mit Walnüssen und Quark-Topping",
+  "category": "Backen",
+  "tags": [
+    "süss",
+    "vegetarisch"
+  ],
+  "servings": 9,
+  "time": "30 Min.",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "200 g Karotten",
+    "100 g Apfel",
+    "50 g Walnüsse",
+    "1 Ei",
+    "10 g Backpulver",
+    "70 g Schmelzflocken",
+    "30 g Proteinpulver Zimt (oder 30 g Schmelzflocken)",
+    "300 g Magerquark (100 g Teig, 200 g Topping)",
+    "Süsse nach Wahl"
+  ],
+  "steps": [
+    "Den Ofen auf 175 °C Ober-/Unterhitze vorheizen.",
+    "Karotten und Apfel grob zerhacken und im Zerkleinerer zerkleinern oder fein reiben.",
+    "Die Walnüsse ebenso zerkleinern.",
+    "Ei, Backpulver, Schmelzflocken, Proteinpulver, 100 g Quark und etwas Süsse vermengen. Karotte, Apfel und Walnüsse dazugeben.",
+    "In einer 20 × 20 cm Form 25 Minuten backen.",
+    "200 g Quark süssen, auf den abgekühlten Kuchen streichen und nach Wunsch mit Walnüssen dekorieren."
+  ],
+  "notes": "Portion = 1 Stück.",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 127,
+    "protein": 9,
+    "carbs": 12,
+    "fat": 5,
+    "fiber": 2
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

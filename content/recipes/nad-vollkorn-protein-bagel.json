@@ -1,0 +1,39 @@
+{
+  "title": "Vollkorn-Protein-Bagel mit Quark",
+  "category": "Backen",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "vegetarisch",
+    "Vollkorn"
+  ],
+  "servings": 3,
+  "time": "30 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "120 g Vollkornmehl",
+    "50 g Proteinpulver neutral",
+    "8 g Backpulver",
+    "220 g Magerquark",
+    "10 g Sesam",
+    "Zum Belegen: Kräuterfrischkäse, Salat, Paprika"
+  ],
+  "steps": [
+    "Den Ofen auf 175 °C Ober-/Unterhitze vorheizen.",
+    "Mehl, Proteinpulver, Backpulver und Quark mit den Händen verkneten. In 3 Teile teilen und je zu einer ca. 25 cm langen Rolle formen.",
+    "Die Rollen als Bagel auf Backpapier legen und die Enden verbinden.",
+    "Leicht mit Wasser befeuchten und mit Sesam bestreuen.",
+    "Ca. 20 Minuten backen, abkühlen lassen und nach Wahl belegen."
+  ],
+  "notes": "",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 260,
+    "protein": 28,
+    "carbs": 28,
+    "fat": 4,
+    "fiber": 5
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

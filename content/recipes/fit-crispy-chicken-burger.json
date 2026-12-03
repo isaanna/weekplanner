@@ -1,38 +1,37 @@
 {
-  "title": "Crispy-Chicken-Burger",
+  "title": "Crispy-Chicken-Burger mit Teriyaki",
   "category": "Hauptgerichte",
   "tags": [
     "herzhaft",
     "proteinreich"
   ],
-  "servings": 4,
-  "time": "25 Min.",
+  "servings": 2,
+  "time": "40 Min.",
   "shelfLifeDays": 1,
   "ingredients": [
-    "500 g Hähnchenbrust",
-    "1 Ei",
-    "60 g Cornflakes (ungesüsst)",
-    "4 Vollkorn-Burgerbrötchen",
-    "1 Kopfsalat + 2 Tomaten",
-    "100 g Skyr",
-    "Paprika edelsüss, Knoblauch, Salz, Pfeffer, Ölspray"
+    "250 g Hähnchenbrustfilet",
+    "25 g Cornflakes (ungesüsst)",
+    "2 EL Light-Teriyaki-Sauce",
+    "2 Vollkorn-Burgerbrötchen",
+    "50 g Frischkäse light",
+    "2 Scheiben Tomate, Salatblätter",
+    "1 EL Sriracha-Mayo"
   ],
   "steps": [
-    "Hähnchen in 4 flache Stücke schneiden und würzen.",
-    "Cornflakes grob zerbröseln. Hähnchen erst im verquirlten Ei, dann in den Cornflakes wenden.",
-    "Mit Ölspray besprühen und im Airfryer bei 200 °C 12–14 Minuten knusprig garen (oder 18 Minuten im Ofen).",
-    "Skyr mit Paprika, Knoblauch und Salz verrühren.",
-    "Brötchen aufbacken und mit Sosse, Salat, Tomate und Hähnchen belegen."
+    "Cornflakes mit der Hand grob zerbröseln.",
+    "Hähnchen in zwei Teile schneiden, mit Teriyaki-Sauce bestreichen und durch die Cornflakes ziehen.",
+    "12 Minuten bei 160 °C im Airfryer garen (oder 20 Minuten bei 180 °C Heissluft im Ofen).",
+    "Brötchen toasten, mit Frischkäse bestreichen, mit Salat, Hähnchen und Tomate belegen, Sriracha-Mayo und etwas Teriyaki darübergeben."
   ],
-  "notes": "",
-  "source": "Eigenes Rezept (gesunde Version, Idee aus einer Rezept-App)",
+  "notes": "Originalrezept (ersetzt die frühere selbst geschriebene Version). Gurke weggelassen.",
+  "source": "Femify (Rezept von Nadine)",
   "nutrition": {
-    "kcal": 430,
-    "protein": 41,
-    "carbs": 46,
-    "fat": 7,
-    "fiber": 6
+    "kcal": 417,
+    "protein": 40,
+    "carbs": 44,
+    "fat": 9,
+    "fiber": 5
   },
-  "createdAt": 1796209051335,
-  "updatedAt": 1796209051335
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
 }

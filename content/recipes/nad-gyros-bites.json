@@ -1,0 +1,40 @@
+{
+  "title": "Gyros-Bites (Protein-Tacos)",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "vegetarisch"
+  ],
+  "servings": 2,
+  "time": "20 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "35 g Dinkelmehl + 5 g Backpulver",
+    "35 g Protein-Sahne-Pulver (z. B. Total Protein Sahne)",
+    "145 g Magerquark (70 g Teig, 75 g Sauce)",
+    "75 g Crème légère",
+    "50 g veganer Fleischersatz (Gyros)",
+    "120 g Tomate, Salat",
+    "Knoblauchgewürz, Gyrosgewürz, Ölspray, Salz"
+  ],
+  "steps": [
+    "Für den Teig Mehl, 70 g Quark, Protein-Sahne-Pulver, Salz und Backpulver verkneten.",
+    "Teig halbieren und auf etwas Mehl zu zwei ovalen Talern (ca. 17 × 13 cm) drücken.",
+    "In einer Pfanne mit Ölspray goldbraun braten und über ein Glas legen, damit sie beim Abkühlen eine Taco-Form bekommen.",
+    "Fleischersatz mit Gyrosgewürz braten. Salat und Tomate klein schneiden.",
+    "Für die Sauce 75 g Quark, Knoblauchgewürz und Crème légère vermengen.",
+    "Tacos mit Gyros, Tomate, Salat und Sauce füllen."
+  ],
+  "notes": "Zwiebel weggelassen. Statt Fleischersatz geht auch Hähnchen-Gyros.",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 288,
+    "protein": 30,
+    "carbs": 22,
+    "fat": 9,
+    "fiber": 3
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

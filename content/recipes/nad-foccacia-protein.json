@@ -1,0 +1,39 @@
+{
+  "title": "High-Protein-Focaccia",
+  "category": "Backen",
+  "tags": [
+    "herzhaft",
+    "vegetarisch",
+    "einfrierbar"
+  ],
+  "servings": 8,
+  "time": "70 Min.",
+  "shelfLifeDays": 3,
+  "ingredients": [
+    "230 g Dinkelmehl",
+    "7 g Trockenhefe",
+    "100 g Protein-Sahne-Pulver (z. B. Total Protein Sahne)",
+    "200 ml warmes Wasser",
+    "20 ml Olivenöl",
+    "2 Zweige Rosmarin, 15 g schwarze Oliven",
+    "grobes Meersalz, Knoblauch-Ölspray"
+  ],
+  "steps": [
+    "Den Ofen auf 175 °C Ober-/Unterhitze vorheizen.",
+    "Mehl, Protein-Sahne-Pulver, Hefe, Wasser, Olivenöl und Salz verkneten. In eine Form (ca. 17 × 24 cm) geben, abdecken und 30 Minuten gehen lassen.",
+    "Mit Ölspray einsprühen und grobes Salz darübergeben.",
+    "Mit einem Finger mehrmals tief in den Teig stechen, Oliven und Rosmarin verteilen.",
+    "25 Minuten backen."
+  ],
+  "notes": "Portion = 1 Stück.",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 176,
+    "protein": 13,
+    "carbs": 22,
+    "fat": 4,
+    "fiber": 2
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

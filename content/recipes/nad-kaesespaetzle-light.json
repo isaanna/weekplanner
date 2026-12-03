@@ -1,0 +1,39 @@
+{
+  "title": "Käsespätzle light mit Lauch",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 2,
+  "time": "25 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "250 g Eierspätzle, gekocht",
+    "100 g Lauch",
+    "45 g Protein-Sahne-Pulver (z. B. Total Protein Sahne)",
+    "90 ml Milch (1,5 %)",
+    "2 Scheiben Sandwichkäse light",
+    "50 g Reibekäse light",
+    "70 ml Cremefine 7 %, 1 TL Zwiebelpulver (Roasted Onion), Salz, Pfeffer, Ölspray"
+  ],
+  "steps": [
+    "Spätzle nach Packungsanleitung kochen.",
+    "Lauch in Ringe schneiden und in einer Pfanne mit Ölspray glasig anbraten.",
+    "Milch, Protein-Sahne-Pulver und Cremefine verrühren und mit den Spätzle in die Pfanne geben.",
+    "Sandwichkäse zupfen und mit dem Reibekäse unterrühren, bis alles geschmolzen ist. Mit Zwiebelpulver, Salz und Pfeffer abschmecken."
+  ],
+  "notes": "Zwiebeln weggelassen, dafür Zwiebelpulver.",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 505,
+    "protein": 38,
+    "carbs": 57,
+    "fat": 14,
+    "fiber": 4
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

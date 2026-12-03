@@ -1,0 +1,33 @@
+{
+  "title": "Erdnuss-Sauce",
+  "category": "Beilagen & Saucen",
+  "tags": [
+    "herzhaft",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 2,
+  "time": "5 Min.",
+  "shelfLifeDays": 4,
+  "ingredients": [
+    "45 ml Sojasauce",
+    "60 ml Milch (1,5 %)",
+    "70 g Frischkäse light",
+    "40 g Erdnussmus light (z. B. Light Peanut Creme)"
+  ],
+  "steps": [
+    "Sojasauce, Erdnussmus, Frischkäse und Milch in einer Schale verrühren.",
+    "Ein paar Minuten stehen lassen."
+  ],
+  "notes": "Passt zu Asia-Bowls und gebratenen Nudeln.",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 131,
+    "protein": 16,
+    "carbs": 6,
+    "fat": 5,
+    "fiber": 1
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

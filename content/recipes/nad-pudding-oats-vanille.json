@@ -1,0 +1,37 @@
+{
+  "title": "Pudding-Oats Vanille",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch"
+  ],
+  "servings": 1,
+  "time": "25 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "500 ml Wasser",
+    "50 g zarte Haferflocken",
+    "5 g Geschmackspulver neutral (oder Süsse nach Wahl)",
+    "200 ml Milch (1,5 %)",
+    "20 g Vanillepuddingpulver",
+    "25 g Proteinpulver Vanille"
+  ],
+  "steps": [
+    "In einem grossen Topf Wasser, Haferflocken und Süsse aufkochen und quellen lassen.",
+    "Milch und Puddingpulver in einer Schale klümpchenfrei anrühren und zu den köchelnden Haferflocken geben.",
+    "1 Minute blubbern lassen, dann vom Herd ziehen.",
+    "Mit dem Schneebesen das Proteinpulver einrühren."
+  ],
+  "notes": "Für mehr Eiweiss gesüssten Magerquark dazu reichen.",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 443,
+    "protein": 34,
+    "carbs": 59,
+    "fat": 8,
+    "fiber": 6
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

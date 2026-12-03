@@ -1,0 +1,39 @@
+{
+  "title": "Gestreckter Kartoffelbrei mit Lachs und Erbsen",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "gesund",
+    "viel Gemüse"
+  ],
+  "servings": 1,
+  "time": "25 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "250 g mehlige Kartoffeln",
+    "250 g Knollensellerie",
+    "100 g TK-Erbsen",
+    "150 g Wildlachs",
+    "10 g Butter (fettreduziert)",
+    "Zitrone",
+    "Salz"
+  ],
+  "steps": [
+    "Kartoffeln und Sellerie schälen, würfeln und mit den Erbsen in Salzwasser weich kochen (Erbsen erst die letzten 4 Minuten).",
+    "Den Lachs auf niedriger Flamme in der Pfanne braten.",
+    "Kartoffeln und Sellerie mit Butter und etwas Salz zu Püree stampfen.",
+    "Mit Erbsen und Lachs anrichten und etwas Zitrone über den Lachs geben."
+  ],
+  "notes": "Blumenkohl aus dem Original durch Knollensellerie ersetzt.",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 488,
+    "protein": 45,
+    "carbs": 41,
+    "fat": 16,
+    "fiber": 14
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

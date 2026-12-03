@@ -1,0 +1,39 @@
+{
+  "title": "Karamell-Apfel-Porridge",
+  "category": "Frühstück",
+  "tags": [
+    "süss",
+    "proteinreich",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 1,
+  "time": "10 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "50 g zarte Haferflocken",
+    "200 ml Wasser + 20 ml",
+    "30 g Proteinpulver Honig-Milch",
+    "60 ml Milch (1,5 %)",
+    "9 g Geschmackspulver Salted Caramel (oder Süsse nach Wahl)",
+    "100 g Apfel",
+    "1 Prise Salz"
+  ],
+  "steps": [
+    "Haferflocken und 200 ml Wasser mit einer Prise Salz 2 Minuten bei 600 Watt in die Mikrowelle stellen (oder ca. 5 Minuten im Topf kochen).",
+    "Proteinpulver, Milch und 6 g Geschmackspulver dazugeben und vermengen.",
+    "Den Apfel klein schneiden und mit 20 ml Wasser und 3 g Geschmackspulver in einer kleinen Pfanne braten.",
+    "Zusammen servieren."
+  ],
+  "notes": "",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 369,
+    "protein": 31,
+    "carbs": 48,
+    "fat": 6,
+    "fiber": 6
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

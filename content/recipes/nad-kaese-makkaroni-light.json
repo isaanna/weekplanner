@@ -1,0 +1,36 @@
+{
+  "title": "Käse-Makkaroni light",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "vegetarisch",
+    "schnell"
+  ],
+  "servings": 1,
+  "time": "25 Min.",
+  "shelfLifeDays": 2,
+  "ingredients": [
+    "100 g Nudeln, roh (z. B. Hörnchen)",
+    "6 g Speisestärke",
+    "1 Scheibe Sandwichkäse",
+    "50 g Kräuterfrischkäse (fettarm)",
+    "Cheddargewürz",
+    "Salz"
+  ],
+  "steps": [
+    "Die Nudeln kochen und beim Abgiessen ein Glas Nudelwasser auffangen.",
+    "Für die Sauce 40 ml kaltes Wasser mit der Speisestärke verrühren. 140 ml Nudelwasser aufkochen, die Stärkemischung hineingiessen und 1 Minute köcheln.",
+    "Den Sandwichkäse klein schneiden und mit dem Frischkäse einrühren. Den Topf vom Herd ziehen und rühren, bis der Käse geschmolzen ist. Mit Cheddargewürz und Salz abschmecken und die Nudeln untermischen."
+  ],
+  "notes": "Für mehr Gemüse Erbsen oder grüne Bohnen untermischen (statt Brokkoli wie im Original).",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 485,
+    "protein": 22,
+    "carbs": 79,
+    "fat": 9,
+    "fiber": 4
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}

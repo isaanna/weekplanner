@@ -1,0 +1,40 @@
+{
+  "title": "Wölkchen-Pizza auf Biskuitboden",
+  "category": "Hauptgerichte",
+  "tags": [
+    "herzhaft",
+    "proteinreich",
+    "low carb"
+  ],
+  "servings": 2,
+  "time": "30 Min.",
+  "shelfLifeDays": 1,
+  "ingredients": [
+    "3 Eier",
+    "25 g Dinkelmehl",
+    "20 g Protein-Sahne-Pulver (z. B. Total Protein Sahne)",
+    "50 g passierte Tomaten",
+    "40 g Kochschinken",
+    "15 g Salami light",
+    "90 g Reibekäse light, italienische Kräuter, Salz & Pfeffer"
+  ],
+  "steps": [
+    "Den Ofen auf 175 °C Ober-/Unterhitze vorheizen.",
+    "Eier trennen und das Eiweiss mit einer Prise Salz steif schlagen.",
+    "Mehl, Protein-Sahne-Pulver, Salz, Pfeffer und 50 ml Wasser zum Eigelb geben und den Eischnee unterheben.",
+    "Auf einer Backmatte ca. 30 × 20 cm ausstreichen und 10 Minuten backen.",
+    "Mit passierten Tomaten, Schinken, Salami und Käse belegen, würzen und weitere 5 Minuten backen.",
+    "Kurz abkühlen lassen, in 8 Stücke teilen und vorsichtig von der Matte lösen."
+  ],
+  "notes": "",
+  "source": "Femify (Rezept von Nadine)",
+  "nutrition": {
+    "kcal": 339,
+    "protein": 35,
+    "carbs": 12,
+    "fat": 17,
+    "fiber": 1
+  },
+  "createdAt": 1796299290002,
+  "updatedAt": 1796299290002
+}
