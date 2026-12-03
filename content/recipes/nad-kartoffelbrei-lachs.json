@@ -1,5 +1,5 @@
 {
-  "title": "Gestreckter Kartoffelbrei mit Lachs und Erbsen",
+  "title": "Gestreckter Kartoffelbrei mit Lachs, Blumenkohl und Erbsen",
   "category": "Hauptgerichte",
   "tags": [
     "herzhaft",
@@ -12,7 +12,7 @@
   "shelfLifeDays": 2,
   "ingredients": [
     "250 g mehlige Kartoffeln",
-    "250 g Knollensellerie",
+    "250 g Blumenkohl",
     "100 g TK-Erbsen",
     "150 g Wildlachs",
     "10 g Butter (fettreduziert)",
@@ -20,12 +20,12 @@
     "Salz"
   ],
   "steps": [
-    "Kartoffeln und Sellerie schälen, würfeln und mit den Erbsen in Salzwasser weich kochen (Erbsen erst die letzten 4 Minuten).",
+    "Kartoffeln schälen und würfeln, Blumenkohl in Röschen teilen und beides mit den Erbsen in Salzwasser weich kochen (Erbsen erst die letzten 4 Minuten).",
     "Den Lachs auf niedriger Flamme in der Pfanne braten.",
-    "Kartoffeln und Sellerie mit Butter und etwas Salz zu Püree stampfen.",
+    "Kartoffeln und Blumenkohl mit Butter und etwas Salz zu Püree stampfen oder pürieren.",
     "Mit Erbsen und Lachs anrichten und etwas Zitrone über den Lachs geben."
   ],
-  "notes": "Blumenkohl aus dem Original durch Knollensellerie ersetzt.",
+  "notes": "Originalrezept mit Blumenkohl (im Püree kaum herauszuschmecken, bewusst so gewünscht).",
   "source": "Femify (Rezept von Nadine)",
   "nutrition": {
     "kcal": 488,
@@ -35,5 +35,5 @@
     "fiber": 14
   },
   "createdAt": 1796299290002,
-  "updatedAt": 1796299290002
+  "updatedAt": 1796300000000
 }
